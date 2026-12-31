@@ -16,6 +16,9 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | KSEJ Speaking: 3 zadania, 6 kryteriów, sposób liczenia | procedura ULC, decyzja nr 1/2018 |
 | Teoria: przedmioty i próg 75% | rozporządzenie (UE) 2015/340 |
 | Teoria: 60 pytań, 75 minut, 4 odpowiedzi | założenie, brak publicznych danych |
+| Separacje, wake, sygnały świetlne, światła i znaki, readback, fazy alarmowe, SSR | porównane z tekstami ICAO: Doc 4444 (zmiana 13), załączniki 2, 3, 10, 11 i 14, stan na 31.12.2026 |
+| Kody METAR: FG, BR, FEW–OVC | źródła wtórne, bo PANS-MET (Doc 10157) nie był dostępny do wglądu |
+| Reguła ASSIST, okno CTOT, TSA/TRA, kategorie podejścia | źródła europejskie i polskie, nie ICAO |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 
