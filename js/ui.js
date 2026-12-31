@@ -1,8 +1,9 @@
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-// twarda spacja po jednoliterowych słowach i przed jednostkami
+// twarda spacja po jednoliterowych słowach i przed jednostkami oraz w tysiącach
 export const nb = (html) => html
+  .replace(/(\d) (?=000(?!\d))/g, '$1\u00a0')
   .replace(/(?<=[\s(>„])([aiouwzAIOUWZ]) (?=[^\s=])/g, '$1\u00a0')
   .replace(/(\d) (?=(NM|ft|hPa|kt|km|kg|m|min|MHz|dB|zł)(?![A-Za-zżźćńółęąś]))/g, '$1\u00a0');
 export const shuffle = (list) => {
