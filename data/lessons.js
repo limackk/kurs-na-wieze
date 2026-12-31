@@ -113,7 +113,7 @@ ${table(['Służba', 'Co daje', 'Czego nie daje'], [
 <h2>Pięć celów ATS</h2>
 <ol><li>Zapobiegać kolizjom statków powietrznych.</li><li>Zapobiegać kolizjom z przeszkodami i pojazdami na polu manewrowym.</li><li>Usprawniać ruch i utrzymywać jego uporządkowany przepływ.</li><li>Udzielać wskazówek i informacji.</li><li>Zawiadamiać służby ratownicze i im pomagać.</li></ol>
 <h2>Fazy alarmowe</h2>
-<ul><li><strong>INCERFA</strong> – niepewność: brak meldunku lub przylotu w oczekiwanym czasie, zwykle 30 minut.</li><li><strong>ALERFA</strong> – alarm: obawa o bezpieczeństwo, np. dalsze próby łączności zawiodły, samolot ze zgodą na lądowanie nie wylądował w 5 minut od przewidywanego czasu i nie ma z nim łączności albo doszło do bezprawnej ingerencji.</li><li><strong>DETRESFA</strong> – niebezpieczeństwo: uzasadniona pewność, że potrzebna jest natychmiastowa pomoc.</li></ul>
+<ul><li><strong>INCERFA</strong> – niepewność: brak meldunku lub przylotu w oczekiwanym czasie, zwykle 30 minut.</li><li><strong>ALERFA</strong> – alarm: obawa o bezpieczeństwo, np. dalsze próby łączności zawiodły, samolot ze zgodą na lądowanie nie wylądował w 5 minut od przewidywanego czasu i nie ma z nim łączności albo doszło do bezprawnej ingerencji.</li><li><strong>DETRESFA</strong> – niebezpieczeństwo: uzasadniona pewność, że potrzebna jest natychmiastowa pomoc, np. samolotowi musiało skończyć się paliwo.</li></ul>
 <h2>Przepustowość</h2>
 <p>Każdy sektor ma granicę lotów, które można bezpiecznie obsłużyć. Gdy prognoza ją przekracza, menedżer sieci w EUROCONTROL przydziela czasy startu (CTOT) albo proponuje inne trasy. Samolot czeka wtedy na ziemi, a nie w powietrzu.</p>
 <p>Start powinien nastąpić od 5 minut przed CTOT do 10 minut po nim. Ten zapas jest dla kontrolera, żeby mógł ułożyć kolejkę odlotów. Gdy kolejki nie ma, samolot ma wystartować dokładnie o CTOT. Przy dużych utrudnieniach na lotnisku menedżer sieci może czasowo poszerzyć okno.</p>
@@ -136,11 +136,15 @@ ${table(['Nastawa', 'Co pokazuje', 'Nazwa'], [['QNH', 'wysokość nad poziomem m
 <p>Samolot leci z wyżu do niżu bez zmiany nastawy. Wysokościomierz pokazuje ciągle to samo, a samolot jest coraz niżej. Dlatego kontroler podaje QNH, a pilot zawsze je powtarza.</p>`,
 key: ['Polska: TA 6500 ft, TL FL80 lub FL90.', '1 hPa ≈ 30 ft.', 'Niższe QNH = poziomy lotu leżą niżej.'] },
 
-{ id: 'atm3', module: 'atm', title: 'Separacja', min: 12, src: ['doc4444', 'atsreg', 'icao'], body: `
+{ id: 'atm3', module: 'atm', title: 'Separacja', min: 13, src: ['doc4444', 'atsreg', 'icao'], body: `
 <p>Separacja to minimalna odległość, której nie wolno naruszyć. Wystarczy jeden jej rodzaj: pionowa <em>albo</em> pozioma. Gdy jedną się traci, druga musi już być zapewniona.</p>
 ${d('separation')}
 <h2>Pionowa</h2>
 <ul><li>Do FL290: 1000 ft.</li><li>FL290–FL410 (RVSM): 1000 ft między samolotami zatwierdzonymi, 2000 ft, gdy jeden nie jest zatwierdzony.</li><li>Powyżej FL410: 2000 ft.</li></ul>
+<p>Poziom opuszczony przez jeden samolot możesz dać drugiemu, gdy pierwszy zgłosi, że go opuścił. Nie rób tego przy silnej turbulencji ani przy dużej różnicy osiągów: poczekaj, aż minie kolejny bezpieczny poziom.</p>
+<h2>Między odlotami</h2>
+<ul><li><strong>1 minuta:</strong> trasy rozchodzą się zaraz po starcie o co najmniej 45°.</li><li><strong>2 minuty:</strong> ta sama trasa, a pierwszy jest szybszy o co najmniej 40 kt.</li></ul>
+<p>Gdy ślad aerodynamiczny wymaga więcej, liczy się większa wartość.</p>
 <h2>Pozioma z dozorowaniem</h2>
 <ul><li>5 NM w kontroli obszaru.</li><li>3 NM w rejonie lotnisk, jeżeli pozwala na to system i zatwierdzenie.</li></ul>
 <h2>Turbulencja w śladzie</h2>
@@ -175,27 +179,30 @@ ${table(['Zapis', 'Jak mówimy'], [['kurs 090', 'heading zero niner zero'], ['FL
 <p>Na pytanie „how do you read” odpowiada się w skali od 1 do 5: 1 nieczytelna, 2 czytelna chwilami, 3 czytelna z trudem, 4 czytelna, 5 doskonale czytelna.</p>`,
 key: ['Zgoda, readback, hearback, poprawka.', 'Cyfry osobno. Równe setki i tysiące jako hundred i thousand.', 'ROGER nie znaczy „tak”.'] },
 
-{ id: 'atm5', module: 'atm', title: 'Zezwolenia i koordynacja', min: 8, src: ['sera', 'icao'], body: `
+{ id: 'atm5', module: 'atm', title: 'Zezwolenia, wektorowanie i koordynacja', min: 11, src: ['sera', 'icao', 'doc4444'], body: `
 <h2>Co zawiera zezwolenie</h2>
 <ol><li>Znak wywoławczy.</li><li>Granica zezwolenia, zwykle lotnisko docelowe.</li><li>Trasa lub procedura odlotu (SID).</li><li>Poziom.</li><li>Inne instrukcje: kod SSR, slot, łączność.</li></ol>
 <p class="rt"><span>LOT 3AB</span> <span>cleared to Gdańsk via SID as filed</span> <span>climb to 6000 feet</span> <span>squawk 2647</span></p>
 <p>Przykład jest uproszczony i służy do nauki kolejności.</p>
 <h2>Instrukcja a zezwolenie</h2>
-<p>Zezwolenie pozwala lecieć na określonych warunkach. Instrukcja nakazuje konkretne działanie: skręć, zniż się, utrzymaj prędkość. Pilot, który nie może jej wykonać, mówi „unable” i podaje powód.</p>
+<p>Zezwolenie pozwala lecieć na określonych warunkach. Instrukcja nakazuje konkretne działanie: skręć, zniż się, utrzymaj prędkość. Pilot, który nie może jej wykonać, mówi „unable” i podaje powód. Może też poprosić o inne zezwolenie.</p>
+<h2>Wektorowanie</h2>
+<ul><li>Podajesz kurs i mówisz, po co go zmieniasz.</li><li>Gdy sprowadzasz lot IFR z trasy, to Ty dbasz o wysokość nad przeszkodami.</li><li>Przy separacji 5 NM nie zbliżasz samolotu do granicy sektora bardziej niż na 2,5 NM, chyba że uzgodniono inaczej.</li><li>Do przestrzeni niekontrolowanej kierujesz tylko w sytuacji awaryjnej, przy omijaniu pogody lub na prośbę pilota.</li><li>Na koniec: „resume own navigation”, z podaniem pozycji.</li></ul>
 <h2>Koordynacja</h2>
 <p>Przestrzeń jest podzielona na sektory i jednostki. Zanim samolot przekroczy granicę, obie strony muszą znać warunki przekazania: punkt, poziom, czas i ograniczenia. Robi się to systemowo (OLDI), przez telefon albo na podstawie stałego porozumienia (LoA).</p>
 <ul><li><strong>Transfer of communication:</strong> pilot przechodzi na nową częstotliwość.</li><li><strong>Transfer of control:</strong> odpowiedzialność przechodzi na następnego kontrolera.</li></ul>
 <p>Te momenty mogą się różnić. Dopóki nie masz kontroli, nie zmieniasz lotu bez zgody poprzedniego kontrolera („released for climb”, „released for descent”).</p>`,
 key: ['Znak, granica, trasa, poziom, reszta.', 'Najpierw koordynacja, potem przekazanie.', 'Łączność i odpowiedzialność przechodzą osobno.'] },
 
-{ id: 'atm6', module: 'atm', title: 'Sieci bezpieczeństwa', min: 6, src: ['doc4444', 'icao'], body: `
+{ id: 'atm6', module: 'atm', title: 'Sieci bezpieczeństwa', min: 7, src: ['doc4444', 'icao'], body: `
 <p>Sieć bezpieczeństwa to ostatnia bariera. Nie służy do codziennej separacji, tylko ostrzega, gdy coś już poszło źle.</p>
 ${table(['System', 'Gdzie', 'Przed czym ostrzega'], [
 ['STCA', 'u kontrolera', 'przed naruszeniem separacji'], ['MSAW', 'u kontrolera', 'przed zejściem poniżej bezpiecznej wysokości'], ['APW', 'u kontrolera', 'przed wlotem w strefę'], ['ACAS / TCAS II', 'na pokładzie', 'przed zderzeniem z innym samolotem'], ['TAWS / GPWS', 'na pokładzie', 'przed zderzeniem z ziemią']])}
 <h2>TCAS krok po kroku</h2>
 <ul><li><strong>TA</strong> (traffic advisory): załoga szuka ruchu i przygotowuje się.</li><li><strong>RA</strong> (resolution advisory): pilot natychmiast wykonuje polecenie pionowe, np. „climb”, nawet wbrew instrukcji kontrolera.</li><li>Po zakończeniu: „Clear of conflict”, a samolot wraca do zezwolenia.</li></ul>
 <h2>Twoja rola podczas RA</h2>
-<p>Pilot mówi „TCAS RA”. Odpowiadasz „Roger” i <strong>nie wydajesz temu samolotowi instrukcji zmieniających lot</strong>, dopóki nie zgłosi „Clear of conflict”. Za separację odpowiadasz znowu, gdy potwierdzisz meldunek, że samolot wrócił do zezwolenia, albo gdy pilot potwierdzi nowe zezwolenie. Nad Überlingen w 2002 r. jedna załoga posłuchała kontrolera, a druga TCAS. Samoloty się zderzyły.</p>`,
+<p>Pilot mówi „TCAS RA”. Odpowiadasz „Roger” i <strong>nie wydajesz temu samolotowi instrukcji zmieniających lot</strong>, dopóki nie zgłosi „Clear of conflict”. Za separację odpowiadasz znowu, gdy potwierdzisz meldunek, że samolot wrócił do zezwolenia, albo gdy pilot potwierdzi nowe zezwolenie. Nad Überlingen w 2002 r. jedna załoga posłuchała kontrolera, a druga TCAS. Samoloty się zderzyły.</p>
+<p>TCAS nie zmienia zwykłych zasad. Samolotom, które go mają, dajesz taką samą separację jak innym.</p>`,
 key: ['RA ma pierwszeństwo przed kontrolerem.', 'STCA: samoloty. MSAW: teren. APW: strefy.', 'Alarm oznacza działanie od razu, a nie diagnozę.'] },
 
 { id: 'met1', module: 'met', title: 'Atmosfera, ciśnienie i fronty', min: 9, src: ['atco'], body: `
