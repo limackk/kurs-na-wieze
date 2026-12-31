@@ -24,6 +24,8 @@ export const SOURCES = {
   assist: { name: 'EUROCONTROL: European Action Plan for Air Ground Communications Safety (PDF, 2006)', url: 'https://www.eurocontrol.int/archive_download/all/node/11086', group: 'Do nauki', note: 'Reguła ASSIST: strona 31, pkt 7.9. Także zasady rozmów pilot–kontroler. Po angielsku.' },
   asm: { name: 'PAŻP: struktury przestrzeni (TSA, TRA)', url: 'https://www.pansa.pl/asm1/https-www-pansa-pl-en-asm1-know-how/', group: 'Do nauki', note: 'Definicje stref i zasady przelotu.' },
   slot: { name: 'EUROCONTROL: czym jest slot', url: 'https://www.eurocontrol.int/article/what-is-a-slot', group: 'Do nauki', note: 'Okno startu od 5 minut przed CTOT do 10 minut po nim.' },
+  atfcm: { name: 'EUROCONTROL: ATFCM Operations Manual, Wave 2.6 (PDF)', url: 'https://www.eurocontrol.int/sites/default/files/2026-11/eurocontrol-atfcm-operations-manual-wave-2-6.pdf', group: 'Do nauki', note: 'Po angielsku, ważny od 1.12.2026. Domyślne okno −5/+10 minut, przedłużanie slotu i poszerzanie okna.' },
+  atfcmum: { name: 'EUROCONTROL: ATFCM Users Manual (PDF)', url: 'https://www.public.nm.eurocontrol.int/PUBPORTAL/gateway/spec/PORTAL.30.0.0.1.186/_res/ATFCM_Users_Manual.pdf', group: 'Do nauki', note: 'Po angielsku, wydanie z 22.04.2026. Tolerancja slotu jest tylko dla ATC, do ułożenia kolejki odlotów.' },
   pytulc: { name: 'ULC: przykładowe pytania egzaminacyjne dla pilotów', url: 'https://ulc.gov.pl/personel-lotniczy/komisja-egzaminacyjna/egzaminy-teoretyczne/przykladowe-pytania-egzaminacyjne', group: 'Do nauki', note: 'To pytania na licencje pilota (PPL, SPL, BPL). Przydają się do prawa, meteorologii i nawigacji.' },
 };
 

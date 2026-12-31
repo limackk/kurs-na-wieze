@@ -97,7 +97,7 @@ ${table(['Magnetyczna linia drogi', 'IFR', 'VFR'], [['000°–179°', 'nieparzys
 <p>Składa się go m.in. przed lotem kontrolowanym, przed nocnym lotem poza sąsiedztwo lotniska i przed przekroczeniem granicy, o ile państwa nie ustaliły inaczej.</p>`,
 key: ['5 km poniżej 10 000 ft, 8 km od 10 000 ft w górę.', 'Na wschód nieparzyście, na zachód parzyście. VFR dodaje 500 ft.', 'Specjalny VFR: 1500 m i 600 ft.'] },
 
-{ id: 'atm1', module: 'atm', title: 'Służby ruchu lotniczego', min: 7, src: ['sera', 'icao', 'slot'], body: `
+{ id: 'atm1', module: 'atm', title: 'Służby ruchu lotniczego', min: 7, src: ['sera', 'icao', 'slot', 'atfcm', 'atfcmum'], body: `
 <p>Służby ruchu lotniczego (ATS) to trzy różne usługi. Ważne, żeby ich nie mylić, bo różnią się odpowiedzialnością.</p>
 ${table(['Służba', 'Co daje', 'Czego nie daje'], [
 ['Kontrola ruchu (ATC)', 'Zezwolenia, instrukcje, separację', '–'],
@@ -108,7 +108,8 @@ ${table(['Służba', 'Co daje', 'Czego nie daje'], [
 <h2>Fazy alarmowe</h2>
 <ul><li><strong>INCERFA</strong> – niepewność: brak meldunku lub przylotu w oczekiwanym czasie, zwykle 30 minut.</li><li><strong>ALERFA</strong> – alarm: obawa o bezpieczeństwo, np. dalsze próby łączności zawiodły, samolot ze zgodą na lądowanie nie wylądował w 5 minut od przewidywanego czasu i nie ma z nim łączności albo doszło do bezprawnej ingerencji.</li><li><strong>DETRESFA</strong> – niebezpieczeństwo: uzasadniona pewność, że potrzebna jest natychmiastowa pomoc.</li></ul>
 <h2>Przepustowość</h2>
-<p>Każdy sektor ma granicę lotów, które można bezpiecznie obsłużyć. Gdy prognoza ją przekracza, menedżer sieci w EUROCONTROL przydziela czasy startu (CTOT) albo proponuje inne trasy. Samolot czeka wtedy na ziemi, a nie w powietrzu.</p>`,
+<p>Każdy sektor ma granicę lotów, które można bezpiecznie obsłużyć. Gdy prognoza ją przekracza, menedżer sieci w EUROCONTROL przydziela czasy startu (CTOT) albo proponuje inne trasy. Samolot czeka wtedy na ziemi, a nie w powietrzu.</p>
+<p>Start powinien nastąpić od 5 minut przed CTOT do 10 minut po nim. Ten zapas jest dla kontrolera, żeby mógł ułożyć kolejkę odlotów. Gdy kolejki nie ma, samolot ma wystartować dokładnie o CTOT. Jeśli nie zdąży, wieża lub przewoźnik może poprosić o przedłużenie slotu, zwykle najwyżej o 10 minut. Przy dużych utrudnieniach na lotnisku menedżer sieci może czasowo poszerzyć okno.</p>`,
 key: ['FIS informuje, ATC separuje.', 'INCERFA → ALERFA → DETRESFA.', 'Slot CTOT chroni sektor przed przeciążeniem.'] },
 
 { id: 'atm2', module: 'atm', title: 'Wysokościomierz i poziomy lotu', min: 10, src: ['fis', 'sera'], body: `

@@ -22,7 +22,8 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Reguła ASSIST | porównana z EUROCONTROL European Action Plan for Air Ground Communications Safety (2006), s. 31 |
 | Zachowanie samolotu przy awariach | porównane z wytycznymi EUROCONTROL HRS/TSP-004-GUI-05, wyd. 2.0 (2003), załącznik B, czytanymi z kopii w SlideShare |
 | Kategorie podejścia A–E | porównane z ICAO Doc 8168, tom I (wyd. 6), pkt 1.4.3 |
-| Okno CTOT, TSA/TRA | źródła europejskie i polskie, nie ICAO |
+| Okno CTOT (−5/+10 min), przedłużanie slotu | EUROCONTROL: ATFCM Operations Manual Wave 2.6 (1.12.2026) i ATFCM Users Manual (22.04.2026) |
+| TSA/TRA | źródła europejskie i polskie, nie ICAO |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 

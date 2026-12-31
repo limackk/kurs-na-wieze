@@ -177,7 +177,7 @@ pen: [
 ['pen1','Dla lotów EMER i MEDEVAC kontroler co do zasady:',['Przyznaje pierwszeństwo','Stosuje kolejność zgłoszeń','Zawsze odmawia zmiany trasy','Kieruje do klasy G'],'Statek w sytuacji awaryjnej ma pierwszeństwo przed innymi, a loty medyczne traktuje się priorytetowo.'],
 ['pen1','Pilot szkolny gubi się w instrukcjach. Kontroler powinien:',['Mówić wolniej i dzielić polecenia na krótsze części','Mówić szybciej, by skrócić łączność','Przekazać go na inną częstotliwość','Odmówić obsługi'],'Dopasowanie tempa i długości wiadomości do użytkownika zwiększa bezpieczeństwo.'],
 ['pen1','W których miejscach w Polsce najłatwiej spotkać AFIS?',['Na małych lotniskach bez kontroli TWR','W sektorach powyżej FL285','Na Lotnisku Chopina całą dobę','W centrum meteorologicznym'],'AFIS informuje, ale nie wydaje zezwoleń.'],
-['pen1','Co oznacza slot CTOT?',['Obliczony czas startu wynikający z zarządzania przepływem','Miejsce parkowania','Numer drogi kołowania','Kanał radiowy'],'Calculated Take-Off Time. Start powinien mieścić się w oknie od −5 do +10 minut.'],
+['pen1','Co oznacza slot CTOT?',['Obliczony czas startu wynikający z zarządzania przepływem','Miejsce parkowania','Numer drogi kołowania','Kanał radiowy'],'Calculated Take-Off Time. Start powinien mieścić się w oknie od −5 do +10 minut. Ten zapas służy kontrolerowi do ułożenia kolejki odlotów.'],
 ['pen1','Procedury antyhałasowe wpływają na:',['Wybór tras odlotu i drogi startowej','Separację pionową na trasie','Kody transpondera','Klasę orzeczenia lekarskiego'],'Kontroler uwzględnia je, o ile pozwala na to bezpieczeństwo.'],
 ],
 adc: [
