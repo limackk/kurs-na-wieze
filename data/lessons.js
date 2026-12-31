@@ -43,7 +43,7 @@ ${table(['Poprawne', '0 powt.', '1', '2', '3', '4', '5'], [['24', '4', '4', '4',
 <ul><li>Codziennie słuchaj angielskiego w różnych akcentach.</li><li>Ćwicz parafrazę: gdy brakuje słowa, opisz je.</li><li>Opisuj na głos zdjęcia z lotniska: co widać, co się mogło stać, co będzie dalej.</li><li>Dopytuj, gdy nie rozumiesz. „Say again” to plus w kryterium interakcji, a nie wpadka.</li></ul>`,
 key: ['Listening: 6 nagrań × 4 pytania, trzy odpowiedzi do wyboru.', 'Bezpieczny cel: co najmniej 21 z 24 i najwyżej jedna powtórka.', 'Najsłabsze kryterium wyznacza wynik całego egzaminu.'] },
 
-{ id: 'law1', module: 'law', title: 'Organizacje, przepisy i licencja', min: 10, src: ['atco', 'pl2017'], body: `
+{ id: 'law1', module: 'law', title: 'Organizacje, przepisy i licencja', min: 12, src: ['atco', 'pl2017'], body: `
 <p>Prawo lotnicze ma trzy piętra. Na górze są standardy światowe ICAO, pod nimi rozporządzenia UE, które obowiązują wprost, a na dole przepisy krajowe.</p>
 <h2>Kto jest kim</h2>
 ${table(['Organizacja', 'Rola'], [
@@ -57,11 +57,14 @@ ${table(['Organizacja', 'Rola'], [
 <ul><li>Załącznik 1 licencje, 2 przepisy ruchu, 3 meteorologia, 10 łączność, 11 służby ruchu lotniczego, 14 lotniska, 19 bezpieczeństwo.</li><li>Doc 4444 (PANS-ATM): procedury kontrolera, w tym minima separacji i frazeologia.</li><li>UE 923/2012 (SERA): przepisy ruchu. UE 2015/340: licencje ATCO. UE 2017/373: instytucje ATM/ANS. UE 376/2014: zgłaszanie zdarzeń.</li></ul>
 <h2>Licencja praktykanta (S-ATCL)</h2>
 <p>ATCO.B.001 wymaga: ukończonych 18 lat, szkolenia wstępnego ukończonego w ciągu 12 miesięcy przed wnioskiem, ważnego orzeczenia lekarskiego i odpowiedniego poziomu języka. Polskie przepisy dodają polski na poziomie 4. Egzaminy teoretyczne ze szkolenia zalicza się od <strong>75% punktów</strong>.</p>
+<p>Z tą licencją kontrolujesz ruch pod nadzorem instruktora.</p>
+<h2>Licencja kontrolera i jej uprawnienia</h2>
+<ul><li><strong>ADC:</strong> lotnisko. <strong>APP</strong> i <strong>ACP:</strong> zbliżanie i obszar proceduralnie, bez radaru. <strong>APS</strong> i <strong>ACS:</strong> to samo z użyciem dozorowania.</li><li><strong>Uprawnienie w jednostce</strong> dotyczy konkretnego lotniska lub sektora i jest ważne najwyżej 3 lata. Po zmianie miejsca pracy zdobywa się nowe.</li></ul>
 <h2>Terminy ważności</h2>
 ${table(['Co', 'Jak długo'], [['Orzeczenie klasy 3 przed 40. rokiem życia', '24 miesiące'], ['Orzeczenie klasy 3 po 40. roku życia', '12 miesięcy'], ['Angielski, poziom 4', '3 lata'], ['Angielski, poziom 5', '6 lat'], ['Angielski, poziom 6', '9 lat']])}`,
 key: ['PAŻP szkoli, a licencję wydaje Prezes ULC.', 'Próg egzaminu teoretycznego: 75%.', 'Doc 4444 to podstawowa książka kontrolera, SERA to kodeks drogowy nieba.'] },
 
-{ id: 'law2', module: 'law', title: 'Klasy przestrzeni powietrznej', min: 9, src: ['sera', 'fis', 'asm'], body: `
+{ id: 'law2', module: 'law', title: 'Klasy przestrzeni powietrznej', min: 10, src: ['sera', 'fis', 'asm'], body: `
 <p>Klasa przestrzeni mówi, kto może w niej latać, czy potrzebuje zezwolenia i od kogo jest separowany. SERA definiuje klasy od A do G. <strong>W Polsce używa się tylko C, D i G.</strong></p>
 ${d('airspace')}
 <h2>Kto od kogo jest separowany</h2>
@@ -73,18 +76,19 @@ ${table(['Klasa', 'Loty', 'Separacja', 'Zezwolenie ATC'], [
 ['E', 'IFR i VFR', 'IFR od IFR', 'tylko IFR'],
 ['F', 'IFR i VFR', 'służba doradcza dla IFR', 'nikt'],
 ['<strong>G</strong>', 'IFR i VFR', 'brak, dostępny FIS', 'nikt']])}
-<p>W klasach C i D każdy musi mieć łączność radiową. Poniżej 10 000 ft w klasach D–G obowiązuje ograniczenie do 250 kt IAS, a w klasie C dotyczy ono lotów VFR.</p>
+<p>W klasach C i D każdy musi mieć łączność radiową. Poniżej 10 000 ft w klasach D–G obowiązuje ograniczenie do 250 kt IAS, a w klasie C dotyczy ono lotów VFR. Powyżej FL195 w całej UE jest klasa C, a w Polsce już powyżej FL095.</p>
 <h2>Skróty, które usłyszysz</h2>
-<ul><li><strong>CTR:</strong> strefa kontrolowana lotniska, zaczyna się od ziemi.</li><li><strong>TMA:</strong> rejon kontrolowany węzła, zaczyna się powyżej ziemi.</li><li><strong>TSA:</strong> strefa czasowo wydzielona, na wyłączność jednego użytkownika, często wojska.</li><li><strong>TRA:</strong> strefa czasowo rezerwowana, inni mogą przelecieć za zgodą.</li><li><strong>EP R, EP P, EP D:</strong> strefy ograniczone, zakazane i niebezpieczne.</li></ul>`,
+<ul><li><strong>CTR:</strong> strefa kontrolowana lotniska, zaczyna się od ziemi.</li><li><strong>TMA:</strong> rejon kontrolowany węzła, zaczyna się powyżej ziemi.</li><li><strong>TSA:</strong> strefa czasowo wydzielona, na wyłączność jednego użytkownika, często wojska.</li><li><strong>TRA:</strong> strefa czasowo rezerwowana, inni mogą przelecieć za zgodą.</li><li><strong>RMZ:</strong> strefa obowiązkowej łączności radiowej.</li><li><strong>TMZ:</strong> strefa obowiązkowego transpondera.</li><li><strong>EP R, EP P, EP D:</strong> strefy ograniczone, zakazane i niebezpieczne.</li></ul>`,
 key: ['Polska: C, D i G. Powyżej FL095 wszędzie C.', 'C separuje IFR od VFR, a D już nie.', 'CTR sięga ziemi, TMA nie.'] },
 
-{ id: 'law3', module: 'law', title: 'Przepisy ruchu lotniczego', min: 10, src: ['sera'], body: `
+{ id: 'law3', module: 'law', title: 'Przepisy ruchu lotniczego', min: 12, src: ['sera'], body: `
 <h2>Kiedy wolno lecieć z widocznością</h2>
 ${table(['Wysokość', 'Klasa', 'Widzialność', 'Od chmur'], [
 ['10 000 ft AMSL i wyżej', 'wszystkie', '8 km', '1500 m poziomo, 1000 ft pionowo'],
 ['Poniżej 10 000 ft', 'wszystkie', '5 km', '1500 m poziomo, 1000 ft pionowo'],
 ['Do 3000 ft AMSL lub 1000 ft nad terenem', 'F i G', '5 km*', 'z dala od chmur, z widocznością ziemi']])}
 <p>* Państwo może dopuścić mniej, np. 1500 m przy prędkości do 140 kt. Minima w klasie A są tylko wskazówką, bo loty VFR nie są tam dozwolone.</p>
+<p>Żeby wystartować lub wylądować VFR w CTR, potrzeba pułapu 1500 ft i widzialności 5 km. Poniżej tych wartości zostaje lot specjalny VFR.</p>
 <h2>Lot specjalny VFR</h2>
 <p>Gdy w CTR nie ma VMC, kontroler może wydać zezwolenie specjalne VFR. Warunki: widzialność przy ziemi co najmniej 1500 m (800 m dla śmigłowców), pułap co najmniej 600 ft, z dala od chmur, zasadniczo w dzień.</p>
 <h2>Pierwszeństwo</h2>
@@ -94,7 +98,10 @@ ${table(['Magnetyczna linia drogi', 'IFR', 'VFR'], [['000°–179°', 'nieparzys
 <h2>Wysokości minimalne</h2>
 <p>VFR nad miastem: 1000 ft nad najwyższą przeszkodą w promieniu 600 m. Poza nim: 500 ft. IFR: 1000 ft nad przeszkodami w promieniu 8 km, a w górach 2000 ft.</p>
 <h2>Plan lotu</h2>
-<p>Składa się go m.in. przed lotem kontrolowanym, przed nocnym lotem poza sąsiedztwo lotniska i przed przekroczeniem granicy, o ile państwa nie ustaliły inaczej.</p>`,
+<p>Składa się go m.in. przed lotem kontrolowanym, przed nocnym lotem poza sąsiedztwo lotniska i przed przekroczeniem granicy, o ile państwa nie ustaliły inaczej.</p>
+<ul><li>Najwcześniej 120 godzin przed odblokowaniem.</li><li>Co najmniej 3 godziny wcześniej, gdy lot może podlegać regulacji przepływu, a 60 minut w pozostałych przypadkach.</li><li>W powietrzu: tak, by ATS dostał go co najmniej 10 minut przed wlotem do przestrzeni kontrolowanej.</li></ul>
+<h2>Kto o czym decyduje</h2>
+<p>Ostateczna decyzja w sprawach samolotu należy do pilota dowódcy. Także przejście z IFR na VFR zaczyna pilot słowami „Cancelling my IFR flight”. Kontroler go nie proponuje.</p>`,
 key: ['5 km poniżej 10 000 ft, 8 km od 10 000 ft w górę.', 'Na wschód nieparzyście, na zachód parzyście. VFR dodaje 500 ft.', 'Specjalny VFR: 1500 m i 600 ft.'] },
 
 { id: 'atm1', module: 'atm', title: 'Służby ruchu lotniczego', min: 9, src: ['sera', 'icao', 'slot', 'atfcm', 'atfcmum', 'lssip', 'nop'], body: `
