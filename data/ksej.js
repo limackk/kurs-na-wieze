@@ -3,7 +3,7 @@
 export const LISTENING = [
 { id: 'l1', name: 'Zestaw A', tracks: [
 { title: 'ATIS', lines: [
-['a', 'This is Warsaw Chopin arrival information Kilo. Time one two three zero. Expect I L S approach runway three three. Runway three three is wet, braking action medium. Transition level eight zero. Wind three one zero degrees, one four knots, gusting two six. Visibility three thousand metres in light rain. Cloud broken at niner hundred feet. Temperature six, dew point five. Q N H one zero zero four. Taxiway Alfa closed between Echo and Delta due to work in progress. Bird activity reported in the vicinity of the aerodrome. Acknowledge information Kilo on first contact.']],
+['a', 'This is Warsaw Chopin arrival information Kilo. Time one two three zero. Expect I L S approach runway three three. Runway three three surface condition wet. Transition level eight zero. Wind three one zero degrees, one four knots, gusting two six. Visibility three thousand metres in light rain. Cloud broken at niner hundred feet. Temperature six, dew point five. Q N H one zero zero four. Taxiway Alfa closed between Echo and Delta due to work in progress. Bird activity reported in the vicinity of the aerodrome. Acknowledge information Kilo on first contact.']],
  q: [
 ['What is the condition of the runway?', ['It is wet.', 'It is covered with snow.', 'It is dry.']],
 ['What is the visibility?', ['3,000 metres', '900 metres', '5,000 metres']],
@@ -26,7 +26,7 @@ export const LISTENING = [
 ['p', 'Warszawa Control, Polar seven three three, we have a medical problem on board.'],
 ['c', 'Polar seven three three, go ahead.'],
 ['p', 'A male passenger, about sixty years old, has severe chest pain. A doctor on board suspects a heart attack. We would like to divert to Poznan.'],
-['c', 'Polar seven three three, roger. Turn left heading two eight zero, descend to flight level one two zero. Do you wish to declare an emergency?'],
+['c', 'Polar seven three three, roger. Turn left heading two eight zero, descend flight level one two zero. Do you wish to declare an emergency?'],
 ['p', 'Left two eight zero, descending flight level one two zero. Negative at this time, but we request priority and an ambulance on arrival.'],
 ['c', 'Priority approved. The ambulance will meet you at the stand. Is the passenger conscious?'],
 ['p', 'Affirm, he is conscious and receiving oxygen.']],
@@ -110,7 +110,7 @@ export const LISTENING = [
 { title: 'Koordynacja', lines: [
 ['c', 'Poznan Approach, Warszawa Control, good morning. I am calling about Nordic five five two.'],
 ['q', 'Good morning, go ahead.'],
-['c', 'It was planned to enter your area at flight level one zero zero, but the crew has reported a pressurisation problem. They are descending to niner thousand feet now. Can you accept them early?'],
+['c', 'It was planned to enter your area at flight level one zero zero, but the crew has reported a pressurisation problem. They are descending altitude niner thousand feet now. Can you accept them early?'],
 ['q', 'Yes, I can. I have one glider area active to the west, up to six thousand feet, so please keep them east of the river.'],
 ['c', 'East of the river, understood. They will contact you on one two eight decimal niner two five in about three minutes.'],
 ['q', 'Thank you. Are they going to land in Poznan?'],
@@ -135,11 +135,11 @@ export const LISTENING = [
 ['What does the crew ask for?', ['A doctor after landing', 'A longer approach', 'A different runway']]] },
 { title: 'Zmiana drogi startowej', lines: [
 ['c', 'Jetline eight zero four, the wind has changed. Runway in use is now one five. Are you able to accept a new approach?'],
-['p', 'Stand by. What is the wind?'],
+['p', 'Standby. What is the wind?'],
 ['c', 'One seven zero degrees, one eight knots.'],
 ['p', 'Jetline eight zero four, affirm, but we need ten more track miles to prepare.'],
-['c', 'No problem. Turn right heading zero four zero, maintain six thousand feet, reduce speed two two zero knots.'],
-['p', 'Right heading zero four zero, maintain six thousand, speed two one zero knots.'],
+['c', 'No problem. Turn right heading zero four zero, maintain altitude six thousand feet, reduce speed two two zero knots.'],
+['p', 'Right heading zero four zero, maintain altitude six thousand feet, speed two one zero knots.'],
 ['c', 'Negative, speed two two zero knots.'],
 ['p', 'Speed two two zero knots, sorry about that, Jetline eight zero four.']],
  q: [
@@ -160,16 +160,16 @@ export function listeningLevel(correct, repeats) {
 export const SPEAKING = [
 { id: 's1', name: 'Zestaw 1', scene: 'apron', warm: ['Could you introduce yourself?', 'Why do you want to become an air traffic controller?', 'What was the weather like on your way here?'],
  t1: { role: 'Jesteś kontrolerką wieży w Gdańsku (Gdansk Tower).', facts: ['Droga w użyciu: 29', 'Wiatr: 270°, 10 kt', 'Baltic 214 czeka przed drogą 29', 'Inny samolot jest na 6. mili do lądowania'],
-  cues: ['Baltic 214: “Gdansk Tower, Baltic two one four, holding point runway two niner, ready for departure.”', 'Baltic 214: “Cleared for take-off runway two one, Baltic two one four.” (błąd w powtórzeniu)', 'Baltic 214: “Airborne, passing one thousand feet.”'],
-  model: ['Baltic two one four, wind two seven zero degrees, one zero knots, runway two niner, cleared for take-off.', 'Baltic two one four, negative, I say again, runway two niner, cleared for take-off.', 'Baltic two one four, contact Gdansk Approach, one two seven decimal two eight zero, goodbye.'] },
+  cues: ['Baltic 214: “Gdansk Tower, Baltic two one four, holding point runway two niner, ready for departure.”', 'Baltic 214: “Cleared for take-off runway two one, Baltic two one four.” (błąd w powtórzeniu)', 'Baltic 214: “Airborne, passing altitude one thousand feet.”'],
+  model: ['Baltic two one four, wind two seven zero degrees, one zero knots, runway two niner, cleared for take-off.', 'Baltic two one four, negative, runway two niner, cleared for take-off.', 'Baltic two one four, contact Gdansk Approach, one two seven decimal two eight zero, goodbye.'] },
  t2: { role: 'Ten sam lot, dwie minuty później.', facts: ['Pilot zgłasza dym w kuchni pokładowej', 'Chce wrócić', 'Na lotnisku jest straż pożarna i karetka'],
   cues: ['Pilot: “We have smoke in the galley, we would like to come back.”', 'Pilot: “One of the cabin crew has burned her hand.”', 'Pilot: “We are not sure if the fire is out. What can you offer us?”'],
   points: ['Potwierdź i upewnij się, że rozumiesz, co się pali i gdzie', 'Zaproponuj najkrótszą drogę i pierwszeństwo', 'Zapytaj o liczbę osób i paliwo, gdy załoga ma czas', 'Powiedz, jaka pomoc będzie czekać'] },
  t3: ['Describe the picture in as much detail as you can.', 'What do you think has just happened, and what will happen next?', 'Who works on the apron, and why is it a dangerous place?', 'How can airports reduce delays in bad weather?', 'Would you like to live close to an airport? Why?'] },
 { id: 's2', name: 'Zestaw 2', scene: 'storm', warm: ['Tell me about your current job.', 'What do you do to relax?', 'Have you ever visited a control tower?'],
  t1: { role: 'Jesteś kontrolerką zbliżania w Poznaniu (Poznan Approach).', facts: ['QNH 998', 'Podejście ILS, droga 28', 'Nordic 552 schodzi do 4000 ft', 'Przed nim leci ATR, 7 NM z przodu'],
-  cues: ['Nordic 552: “Poznan Approach, Nordic five five two, descending flight level one zero zero, information Mike.”', 'Nordic 552: “Descending four thousand feet, QNH niner eight niner.” (błąd w powtórzeniu)', 'Nordic 552: “Do you want us to reduce speed?”'],
-  model: ['Nordic five five two, Poznan Approach, identified, descend to altitude four thousand feet, QNH niner niner eight, expect ILS approach runway two eight.', 'Nordic five five two, negative, QNH niner niner eight.', 'Nordic five five two, affirm, reduce speed one eight zero knots, traffic ahead, an ATR, seven miles.'] },
+  cues: ['Nordic 552: “Poznan Approach, Nordic five five two, descending flight level one zero zero, information Mike.”', 'Nordic 552: “Descending altitude four thousand feet, QNH niner eight niner.” (błąd w powtórzeniu)', 'Nordic 552: “Do you want us to reduce speed?”'],
+  model: ['Nordic five five two, Poznan Approach, identified, descend altitude four thousand feet, QNH niner niner eight, expect ILS approach runway two eight.', 'Nordic five five two, negative, QNH niner niner eight.', 'Nordic five five two, affirm, reduce speed one eight zero knots, traffic ahead, an ATR, seven miles.'] },
  t2: { role: 'Ten sam lot przed podejściem.', facts: ['Burza nad lotniskiem', 'Pilot trafił w grad, przednia szyba jest pęknięta', 'Lotnisko zapasowe: Bydgoszcz, dobra pogoda'],
   cues: ['Pilot: “We have flown through hail and our windshield is cracked.”', 'Pilot: “We can hardly see anything through it.”', 'Pilot: “How long will the storm stay over the airport?”'],
   points: ['Zapytaj, czy pilot widzi wystarczająco dużo, żeby lądować', 'Opisz pogodę własnymi słowami', 'Zaproponuj lądowanie automatyczne, oczekiwanie albo Bydgoszcz', 'Potwierdź decyzję załogi i streść plan'] },

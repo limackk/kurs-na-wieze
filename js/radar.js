@@ -2,6 +2,7 @@ import { $, $$, esc, int, pick, mmss } from './ui.js';
 import { store } from './store.js';
 import { Sim, SIZE, GATES, norm, hdg3, turnDelta, bearing } from './sim.js';
 
+const level100 = (fl) => (fl % 100 ? digits(fl) : `${digits(fl / 100)} hundred`); // AIP Polska GEN 1.7: pełne setki jako „hundred”
 const digits = (s) => String(s).split('').map((d) => ({ 0: 'zero', 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'niner' })[d]).join(' ');
 const sums = [
   () => { const a = 10 * int(29, 37), b = 10 * int(1, 9); return [`FL${a} minus ${b}`, a - b]; },
@@ -46,7 +47,7 @@ export function radarView(main) {
   function command(c) {
     if (!sel || !sim.ac.includes(sel) || paused) return;
     const a = sel, n = Number(c.slice(1));
-    if (c === 'dct') { a.direct = true; say(`${a.tel}, proceed direct ${GATES[a.exit].name}.`); }
+    if (c === 'dct') { say(`${a.tel}, ${a.direct ? 'proceed' : 'resume own navigation'} direct ${GATES[a.exit].name}.`); a.direct = true; }
     else if (c === 'xfl') level(a, a.exitFl);
     else if (c[0] === 'h') { a.direct = false; const t = norm(Math.round((norm(a.tHdg) + n) / 5) * 5); a.tHdg = t; say(`${a.tel}, turn ${turnDelta(a.hdg, t) < 0 ? 'left' : 'right'} heading ${digits(hdg3(t))}.`); }
     else if (c[0] === 'f') level(a, Math.min(410, Math.max(250, a.tFl + n)));
@@ -55,7 +56,7 @@ export function radarView(main) {
   }
   function level(a, fl) {
     if (fl === a.tFl) return;
-    a.tFl = fl; say(`${a.tel}, ${fl > a.fl ? 'climb' : 'descend'} flight level ${digits(fl)}.`);
+    a.tFl = fl; say(`${a.tel}, ${fl > a.fl ? 'climb' : 'descend'} flight level ${level100(fl)}.`);
   }
 
   function ui(force) {

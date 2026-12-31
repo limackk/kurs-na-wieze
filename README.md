@@ -34,6 +34,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Fazy alarmowe, separacja odlotów, wektorowanie, przekazanie kontroli, ACAS | porównane z załącznikiem 11 (pkt 5.2) i ICAO Doc 4444 (pkt 5.3, 5.6, 8.6.5, 10.1.2 i 15.7.3) |
 | STCA, MSAW, TA, RA, TAWS/GPWS | porównane z ICAO Doc 4444 (pkt 12.3.1.2 i 15.7), Doc 8168 tom III (część o ACAS), załącznikiem 6 (pkt 6.15), załącznikiem 10 tom IV i SERA.11014 |
 | APW | nie ma w sprawdzonych tekstach ICAO; porównane z EUROCONTROL-GUID-161, część I |
+| Zwroty radiowe w lekcjach, fiszkach, nagraniach i symulatorze | polski Doc 4444, rozdział 12 (obwieszczenie nr 22/2025 Prezesa ULC) i różnice polskie z AIP Polska GEN 1.7 (AIRAC 26.11.2026): bez „to” przed liczbą, „altitude” przed wysokością, pełne setki jako „hundred”. Zwrotu „deviation approved” nie ma w rozdziale 12 |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 

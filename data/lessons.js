@@ -158,19 +158,22 @@ ${table(['Leci pierwszy', 'Leci za nim', 'Odległość', 'Start z tego samego mi
 <p>Podstawowa zasada brzmi: jedna droga startowa, jeden użytkownik. Zmniejszone minima są możliwe tylko w określonych warunkach.</p>`,
 key: ['1000 ft lub 5 NM (3 NM przy lotnisku).', 'HEAVY przed MEDIUM 5 NM, przed LIGHT 6 NM.', 'Najpierw zapewnij nową separację, dopiero potem oddaj starą.'] },
 
-{ id: 'atm4', module: 'atm', title: 'Radiotelefonia', min: 13, src: ['sera', 'doc4444', 'icao'], body: `
+{ id: 'atm4', module: 'atm', title: 'Radiotelefonia', min: 15, src: ['sera', 'doc4444', 'doc4444pl', 'gen17', 'icao'], body: `
 <p>Na częstotliwości mówi jedna osoba naraz. Dlatego wiadomości są krótkie, w stałej kolejności i ze stałych słów.</p>
 <h2>Budowa wiadomości</h2>
-<p class="rt"><span>LOT 3AB</span> <span>descend to altitude 4000 feet</span> <span>QNH 1015</span></p>
+<p class="rt"><span>LOT 3AB</span> <span>descend altitude 4000 feet</span> <span>QNH 1015</span></p>
 <p>Kontroler: znak wywoławczy, potem treść. Pilot powtarza treść i kończy swoim znakiem.</p>
 <h2>Pętla bezpieczeństwa</h2>
 <ol><li>Zezwolenie kontrolera.</li><li>Powtórzenie pilota (readback).</li><li>Sprawdzenie powtórzenia (hearback).</li><li>Natychmiastowa poprawka, jeśli coś się nie zgadza: „Negative, …”.</li></ol>
 <h2>Co pilot powtarza zawsze</h2>
 <ul><li>zezwolenia na lot,</li><li>zgody dotyczące drogi startowej: zajęcie, start, lądowanie, przecięcie, oczekiwanie przed nią,</li><li>drogę w użyciu, nastawę wysokościomierza, kod SSR, nowy kanał,</li><li>poziom, kurs i prędkość,</li><li>poziom przejściowy.</li></ul>
 <h2>Liczby</h2>
-${table(['Zapis', 'Jak mówimy'], [['kurs 090', 'heading zero niner zero'], ['FL180', 'flight level one eight zero'], ['FL200', 'flight level two hundred'], ['4000 ft', 'four thousand feet'], ['118,305', 'one one eight decimal three zero five'], ['QNH 1000', 'QNH one thousand'], ['squawk 2647', 'squawk two six four seven']])}
+${table(['Zapis', 'Jak mówimy'], [['kurs 090', 'heading zero niner zero'], ['FL180', 'flight level one eight zero'], ['FL200', 'flight level two hundred'], ['4000 ft', 'four thousand feet'], ['118,305', 'one one eight decimal three zero five'], ['QNH 1000', 'QNH one thousand'], ['squawk 2647', 'squawk two six four seven'], ['squawk 7000', 'squawk seven thousand']])}
+<h2>Zasady, które obowiązują w Polsce</h2>
+<p>AIP Polska (GEN 1.7) podaje różnice wobec frazeologii ICAO:</p>
+<ul><li>Po angielsku nie mówisz „to” przed liczbą poziomu, wysokości ani prędkości, bo brzmi jak „two”: „climb flight level 180”, „reduce speed 220 knots”. Teksty EASA mają tu „climb to”, więc możesz usłyszeć obie wersje.</li><li>Przed wysokością bezwzględną mówisz „altitude”, także po polsku: „zniżaj altitude cztery tysiące stóp”.</li><li>FL100 to „flight level one hundred”, po polsku „poziom sto”. „One zero zero” łatwo pomylić z „one one zero”.</li><li>„Go around” („drugi krąg”) mówisz tylko wtedy, gdy każesz odejść. Gdy tylko uprzedzasz, mówisz „missed approach” („nieudane podejście”).</li><li>Błędne powtórzenie poprawiasz słowem „negative” („nieprawidłowo”) i od razu podajesz właściwą treść, bez „I say again”.</li></ul>
 <h2>Słowa, których nie wolno mylić</h2>
-<ul><li><strong>ROGER</strong>: odebrałem. To nie jest zgoda ani odpowiedź „tak”.</li><li><strong>WILCO</strong>: zrozumiałem i wykonam.</li><li><strong>AFFIRM / NEGATIVE</strong>: tak / nie.</li><li><strong>STANDBY</strong>: czekaj.</li><li><strong>APPROVED / UNABLE</strong>: zgoda / nie mogę.</li><li><strong>TAKE-OFF</strong>: tylko przy samej zgodzie na start lub jej odwołaniu. Poza tym „departure”.</li><li><strong>CONTACT / MONITOR</strong>: zgłoś się / tylko słuchaj.</li><li><strong>SAY AGAIN / READ BACK</strong>: powtórz swoją wiadomość / powtórz moją wiadomość.</li><li><strong>CORRECTION / DISREGARD</strong>: pomyłka, poprawnie jest… / zignoruj.</li></ul>
+<ul><li><strong>ROGER</strong>: odebrałem. To nie jest zgoda ani odpowiedź „tak”.</li><li><strong>WILCO</strong>: zrozumiałem i wykonam.</li><li><strong>AFFIRM / NEGATIVE</strong>: tak / nie.</li><li><strong>STANDBY</strong>: czekaj.</li><li><strong>APPROVED / UNABLE</strong>: zgoda / nie mogę.</li><li><strong>TAKE-OFF</strong>: tylko przy samej zgodzie na start lub jej odwołaniu. Poza tym „departure”.</li><li><strong>CONTACT / MONITOR</strong>: zmień częstotliwość i zgłoś się / zmień częstotliwość i czekaj, aż Cię wywołają.</li><li><strong>SAY AGAIN / READ BACK</strong>: powtórz swoją wiadomość / powtórz moją wiadomość.</li><li><strong>CORRECTION / DISREGARD</strong>: pomyłka, poprawnie jest… / zignoruj.</li></ul>
 <h2>Zatrzymanie startu</h2>
 <ul><li>Samolot jeszcze stoi: „hold position, cancel take-off, I say again, cancel take-off”, a potem powód.</li><li>Samolot już się rozpędza: „stop immediately”, powtórzone ze znakiem wywoławczym.</li></ul>
 <h2>Pojazdy</h2>
@@ -182,8 +185,8 @@ key: ['Zgoda, readback, hearback, poprawka.', 'Cyfry osobno. Równe setki i tysi
 { id: 'atm5', module: 'atm', title: 'Zezwolenia, wektorowanie i koordynacja', min: 11, src: ['sera', 'icao', 'doc4444'], body: `
 <h2>Co zawiera zezwolenie</h2>
 <ol><li>Znak wywoławczy.</li><li>Granica zezwolenia, zwykle lotnisko docelowe.</li><li>Trasa lub procedura odlotu (SID).</li><li>Poziom.</li><li>Inne instrukcje: kod SSR, slot, łączność.</li></ol>
-<p class="rt"><span>LOT 3AB</span> <span>cleared to Gdańsk via SID as filed</span> <span>climb to 6000 feet</span> <span>squawk 2647</span></p>
-<p>Przykład jest uproszczony i służy do nauki kolejności.</p>
+<p class="rt"><span>LOT 3AB</span> <span>cleared to Gdańsk</span> <span>flight planned route</span> <span>climb altitude 6000 feet</span> <span>squawk 2647</span></p>
+<p>Przykład jest uproszczony i służy do nauki kolejności. „Flight planned route” znaczy: trasą z planu lotu. Tego zwrotu nie używa się, gdy zmieniasz wydane już zezwolenie.</p>
 <h2>Instrukcja a zezwolenie</h2>
 <p>Zezwolenie pozwala lecieć na określonych warunkach. Instrukcja nakazuje konkretne działanie: skręć, zniż się, utrzymaj prędkość. Pilot, który nie może jej wykonać, mówi „unable” i podaje powód. Może też poprosić o inne zezwolenie.</p>
 <h2>Wektorowanie</h2>
@@ -440,7 +443,7 @@ ${d('circuit')}
 <h2>Kiedy droga jest wolna do startu</h2>
 <p>Poprzedni odlatujący minął koniec drogi lub zaczął zakręt, a lądujący ją zwolnił. Samolot zwolnił drogę dopiero wtedy, gdy cały minął miejsce oczekiwania. Osobno sprawdzasz ślad aerodynamiczny.</p>
 <h2>Kołowanie</h2>
-<p>Gdy trasa przecina drogę startową, mówisz wprost: „cross runway 29” albo „hold short of runway 29”. Pilot, który się zgubił, zatrzymuje się i zgłasza to. Jeśli stoi na drodze startowej, najpierw z niej zjeżdża.</p>
+<p>Gdy trasa przecina drogę startową, mówisz wprost: „cross runway 29” albo „hold short of runway 29”. Na polecenie zatrzymania pilot odpowiada „holding short”. Samo „roger” albo „wilco” nie wystarczy. Pilot, który się zgubił, zatrzymuje się i zgłasza to. Jeśli stoi na drodze startowej, najpierw z niej zjeżdża.</p>
 <h2>Zgoda na lądowanie</h2>
 <p>Doc 4444 stawia dwa warunki. Poprzedni lądujący przeciął już próg, a Ty masz uzasadnioną pewność, że droga będzie wolna, zanim następny samolot doleci do progu. Instrukcja jednostki może wymagać więcej, np. całkowicie wolnej drogi.</p>
 <p>Jeśli nie zdąży: „Go around”. Drugi krąg to normalny manewr, a nie porażka.</p>
@@ -448,7 +451,7 @@ ${d('circuit')}
 <p>Bez pomiaru odległości stosujesz czas. LIGHT ląduje najwcześniej 3 minuty za HEAVY lub MEDIUM, a 4 minuty za SUPER. MEDIUM ląduje 2 minuty za HEAVY i 3 minuty za SUPER, a HEAVY 2 minuty za SUPER.</p>
 <p>Wobec lotu VFR nie musisz stosować tych minimów, ale musisz ostrzec: „caution wake turbulence”. Za odstęp odpowiada wtedy pilot. Tak samo jest przy podejściu z widocznością, gdy załoga widzi poprzednika i dostała polecenie utrzymywania własnej separacji.</p>
 <h2>Zgoda warunkowa</h2>
-<p class="rt"><span>LOT 3AB</span> <span>behind the landing Boeing 737</span> <span>line up runway 29 behind</span></p>
+<p class="rt"><span>LOT 3AB</span> <span>behind Boeing 737 on short final</span> <span>line up behind</span></p>
 <p>Warunek powtarza się na początku i na końcu, a samolot, którego dotyczy, musi być widoczny i dla kontrolera, i dla pilota, który dostaje zgodę. Musi to być też pierwszy samolot, który przed nim przejedzie lub przeleci.</p>
 <h2>Skanowanie drogi</h2>
 <p>Przed każdą zgodą na start, lądowanie, zajęcie lub przecięcie przebiegasz wzrokiem całą drogę i oba podejścia. Zawsze, nawet gdy „nikogo tam nie ma”.</p>`,
