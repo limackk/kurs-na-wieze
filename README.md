@@ -19,6 +19,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Separacje, wake, sygnały świetlne, światła i znaki, readback, fazy alarmowe, SSR | porównane z tekstami ICAO: Doc 4444 (zmiana 13), załączniki 2, 3, 10, 11 i 14, stan na 31.12.2026 |
 | Kody METAR: FG, BR, HZ, FEW–OVC, CAVOK, wiatr | porównane z PANS-MET (Doc 10157, wydanie 1 z 2025 r.) |
 | Reguła ASSIST | porównana z EUROCONTROL European Action Plan for Air Ground Communications Safety (2006), s. 31 |
+| Zachowanie samolotu przy awariach | porównane z wytycznymi EUROCONTROL HRS/TSP-004-GUI-05, wyd. 2.0 (2003), załącznik B, czytanymi z kopii w SlideShare |
 | Okno CTOT, TSA/TRA, kategorie podejścia | źródła europejskie i polskie, nie ICAO |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |

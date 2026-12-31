@@ -276,7 +276,7 @@ ${table(['Kat.', 'Prędkość nad progiem'], [['A', 'poniżej 91 kt'], ['B', '91
 <h2>Przyrządy i ich awarie</h2>
 <ul><li>Prędkościomierz: ciśnienie całkowite (Pitot) i statyczne.</li><li>Wysokościomierz i wariometr: tylko statyczne.</li><li>Zablokowany Pitot oznacza „unreliable airspeed”. Pomagasz, podając GS i dając spokój.</li></ul>
 <h2>Dekompresja</h2>
-<p>Załoga zniża się szybko do około 10 000 ft, często z zakrętem, i może nie zdążyć zapytać. Zwalniasz przestrzeń pod samolotem i informujesz pozostałych.</p>`,
+<p>Załoga zniża się szybko, zwykle do około 10 000 ft, czasem z zakrętem. Może nie zdążyć uprzedzić ani ustawić kodu 7700. Zwalniasz przestrzeń pod samolotem i informujesz pozostałych.</p>`,
 key: ['Granice masy: 7 t i 136 t.', 'Kategorie A–E zależą od prędkości nad progiem.', 'Emergency descent: oczyść poziomy poniżej.'] },
 
 { id: 'hum1', module: 'hum', title: 'Człowiek, błąd i zmęczenie', min: 9, src: ['atco'], body: `
@@ -403,7 +403,7 @@ ${table(['Sygnał', 'Samolot w locie', 'Samolot na ziemi'], [
 <p>Sprawdź najpierw, czy pilot Cię słyszy: „If you read, squawk ident” albo „turn left heading…”. Jeśli reaguje, prowadzisz go dalej, bo zepsuty jest tylko nadajnik. Jeśli nie, chronisz jego przewidywaną trasę i uprzedzasz następne organy.</p>`,
 key: ['Ciągłe zielone: ląduj lub startuj.', 'Zielone błyski: jeszcze nie teraz.', 'Najpierw sprawdź, czy pilot słyszy.'] },
 
-{ id: 'adc4', module: 'adc', title: 'Sytuacje awaryjne', min: 9, src: ['sera', 'icao', 'assist'], body: `
+{ id: 'adc4', module: 'adc', title: 'Sytuacje awaryjne', min: 9, src: ['sera', 'icao', 'assist', 'awarie'], body: `
 <h2>Dwa słowa</h2>
 <ul><li><strong>MAYDAY</strong> (×3): poważne i bezpośrednie zagrożenie, potrzebna natychmiastowa pomoc.</li><li><strong>PAN PAN</strong> (×3): sytuacja pilna, bez potrzeby natychmiastowej pomocy.</li></ul>
 <h2>Reguła ASSIST</h2>
@@ -412,7 +412,8 @@ ${table(['Litera', 'Co robisz'], [
 ['A – acknowledge', 'potwierdzasz zgłoszenie i upewniasz się, że rozumiesz problem'], ['S – separate', 'separujesz samolot od reszty ruchu i dajesz mu miejsce na manewr'], ['S – silence', 'uciszasz częstotliwość: resztę ruchu przenosisz na inną albo dajesz załodze osobną'], ['I – inform', 'informujesz tych, którzy muszą wiedzieć, i tych, którzy mogą pomóc: kierownika, sąsiadów, służby'], ['S – support', 'pomagasz załodze: inna trasa, lotnisko, pogoda, długość drogi'], ['T – time', 'dajesz załodze czas na myślenie i nie zasypujesz jej pytaniami']])}
 <h2>Czego spodziewać się po samolocie</h2>
 ${table(['Problem', 'Prawdopodobne zachowanie'], [
-['Awaria silnika', 'zejście z trasy, zniżanie, powrót lub lądowanie zapobiegawcze'], ['Dekompresja', 'szybkie zniżanie do około 10 000 ft, słabo zrozumiała mowa w masce'], ['Dym lub pożar', 'najbliższe lotnisko, jak najszybciej'], ['Hydraulika', 'większa prędkość lądowania, może zostać na drodze'], ['Zderzenie z ptakami', 'przerwany start lub powrót, kontrola drogi'], ['Mało paliwa', '„minimum fuel” to informacja, „MAYDAY FUEL” to niebezpieczeństwo']])}
+['Awaria silnika', 'zejście z trasy lub z SID, przerwane wznoszenie, zniżanie, czasem kłopoty z hermetyzacją; załoga jest bardzo zajęta'], ['Dekompresja', 'przerwane wznoszenie, nagłe zniżanie (zwykle do około 10 000 ft), nieraz bez uprzedzenia i bez kodu 7700, możliwy skręt z trasy, słabo zrozumiała mowa w masce'], ['Dym lub pożar', 'najkrótsza droga do najbliższego odpowiedniego lotniska z dużą prędkością, słaba łączność lub jej brak, ewakuacja, zablokowana droga startowa'], ['Hydraulika', 'ograniczone manewry i przechylenie, długa prosta, większa prędkość podejścia (bez klap nawet 220 kt), słabsze hamowanie, możliwe wypadnięcie z drogi lub jej zablokowanie'], ['Zderzenie z ptakami', 'przerwany start, natychmiastowy powrót lub najbliższe odpowiednie lotnisko, gorsza widoczność z kabiny; po starcie sprawdź drogę startową'], ['Mało paliwa', '„minimum fuel” to informacja, „MAYDAY FUEL” to niebezpieczeństwo; dopytaj, który to przypadek']])}
+<p class="note">Zachowania według wytycznych EUROCONTROL z 2003 r. Dwa wyjątki: poziom 10 000 ft to ogólna praktyka, a zwroty o paliwie są według aktualnego Doc 4444. Listy nie są wyczerpujące.</p>
 <h2>Pytania, gdy załoga ma chwilę</h2>
 <p>Zamiary, liczba osób na pokładzie, paliwo w minutach, materiały niebezpieczne. Pytasz raz i krótko.</p>
 <h2>Bezprawna ingerencja</h2>
