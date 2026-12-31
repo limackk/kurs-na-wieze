@@ -412,7 +412,7 @@ ${table(['Sygnał', 'Samolot w locie', 'Samolot na ziemi'], [
 <p>Sprawdź najpierw, czy pilot Cię słyszy: „If you read, squawk ident” albo „turn left heading…”. Jeśli reaguje, prowadzisz go dalej, bo zepsuty jest tylko nadajnik. Jeśli nie, chronisz jego przewidywaną trasę i uprzedzasz następne organy.</p>`,
 key: ['Ciągłe zielone: ląduj lub startuj.', 'Zielone błyski: jeszcze nie teraz.', 'Najpierw sprawdź, czy pilot słyszy.'] },
 
-{ id: 'adc4', module: 'adc', title: 'Sytuacje awaryjne', min: 11, src: ['sera', 'icao', 'assist', 'awarie'], body: `
+{ id: 'adc4', module: 'adc', title: 'Sytuacje awaryjne', min: 12, src: ['sera', 'icao', 'assist', 'awarie'], body: `
 <h2>Dwa słowa</h2>
 <ul><li><strong>MAYDAY</strong> (×3): poważne i bezpośrednie zagrożenie, potrzebna natychmiastowa pomoc.</li><li><strong>PAN PAN</strong> (×3): sytuacja pilna, bez potrzeby natychmiastowej pomocy.</li></ul>
 <h2>Reguła ASSIST</h2>
@@ -429,6 +429,8 @@ ${table(['Problem', 'Prawdopodobne zachowanie'], [
 ['Alarm bombowy', 'przerwane wznoszenie, prośba o natychmiastową zmianę poziomu, najbliższe odpowiednie lotnisko, wczesna konfiguracja do lądowania. Postój z dala od budynków i innych samolotów']])}
 <p class="note">Zachowania według wytycznych EUROCONTROL z 2003 r. Dwa wyjątki: poziom 10 000 ft to praktyka związana z przepisami o tlenie (załącznik 6 ICAO), a zwroty o paliwie są według aktualnego Doc 4444. Listy nie są wyczerpujące.</p>
 <p>Przy alarmie bombowym Doc 4444 dodaje dwie zasady. Prośbę o zmianę poziomu, która ma wyrównać ciśnienie w kabinie, zatwierdzasz jak najszybciej. Nie doradzasz załodze, co zrobić z ładunkiem.</p>
+<h2>Trzy zasady z Doc 4444</h2>
+<ul><li>Po zgłoszeniu „minimum fuel” od razu mówisz załodze, czy spodziewasz się opóźnień.</li><li>Samolotowi z awarią silnika wydajesz tylko niezbędne polecenia manewrowe.</li><li>Częstotliwość i kod samolotu w niebezpieczeństwie zmieniasz tylko wtedy, gdy to mu pomoże.</li></ul>
 <h2>Pytania, gdy załoga ma chwilę</h2>
 <p>Zamiary, liczba osób na pokładzie, paliwo w minutach, materiały niebezpieczne. Pytasz raz i krótko.</p>
 <h2>Bezprawna ingerencja</h2>
