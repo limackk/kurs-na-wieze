@@ -1,0 +1,38 @@
+# Kurs na wieżę
+
+Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotniczego w Polsce: https://limackk.github.io/kurs-na-wieze/
+
+- **Droga do licencji**: dziewięć etapów z listami zadań i źródłami.
+- **Lekcje**: 28 lekcji według przedmiotów szkolenia podstawowego (rozporządzenie UE 2015/340) i podstaw uprawnienia ADC.
+- **Egzaminy**: KSEJ Listening i Speaking w formie z procedury ULC oraz egzaminy z teorii z progiem 75%.
+- **Trening**: symulator radaru i pięć krótkich ćwiczeń.
+- **Fiszki**: alfabet, frazeologia, skróty, lotniska, kody.
+
+## Co jest oficjalne, a co przyjęte
+
+| Element | Status |
+|---|---|
+| KSEJ Listening: 6 nagrań, 4 pytania, 3 odpowiedzi, czasy 30/10/40 s, tabela wyników | procedura ULC, decyzja nr 1/2018 |
+| KSEJ Speaking: 3 zadania, 6 kryteriów, sposób liczenia | procedura ULC, decyzja nr 1/2018 |
+| Teoria: przedmioty i próg 75% | rozporządzenie (UE) 2015/340 |
+| Teoria: 60 pytań, 75 minut, 4 odpowiedzi | założenie, brak publicznych danych |
+| Treść pytań i nagrań | autorska |
+| Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
+
+Projekt nie jest powiązany z PAŻP, ULC ani EUROCONTROL.
+
+## Uruchomienie
+
+Bez budowania i bez zależności: HTML, CSS i moduły JS.
+
+```bash
+npm start
+```
+
+```bash
+npm test
+```
+
+Treść jest w `data/` (`lessons.js`, `questions.js`, `ksej.js`, `path.js`). W pytaniach pierwsza odpowiedź jest zawsze poprawna, a strona losuje kolejność. Po zmianie przepisów zaktualizuj też `CHECKED` w `data/path.js`.
+
+Postęp zapisuje się tylko w przeglądarce (localStorage).

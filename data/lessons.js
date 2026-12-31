@@ -1,0 +1,424 @@
+// Lekcje. `d('nazwa')` wstawia diagram z js/diagrams.js.
+const d = (name) => `<figure class="diagram" data-diagram="${name}"></figure>`;
+const table = (head, rows) => `<div class="scroll"><table><thead><tr>${head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+export const MODULES = [
+  { id: 'start', name: 'Zanim zaczniesz', note: 'Praca i egzamin z angielskiego' },
+  { id: 'law', name: 'Prawo lotnicze', note: 'LAWB' },
+  { id: 'atm', name: 'Zarządzanie ruchem', note: 'ATMB' },
+  { id: 'met', name: 'Meteorologia', note: 'METB' },
+  { id: 'nav', name: 'Nawigacja', note: 'NAVB' },
+  { id: 'acft', name: 'Statki powietrzne', note: 'ACFTB' },
+  { id: 'hum', name: 'Czynniki ludzkie', note: 'HUMB' },
+  { id: 'eqps', name: 'Urządzenia i systemy', note: 'EQPSB' },
+  { id: 'pen', name: 'Środowisko zawodowe', note: 'PENB' },
+  { id: 'adc', name: 'Kontrola lotniska', note: 'uprawnienie ADC' },
+];
+
+export const LESSONS = [
+{ id: 'job1', module: 'start', title: 'Na czym polega ta praca', min: 8, src: ['pazp', 'atco'], body: `
+<p>Kontroler pilnuje, żeby samoloty nie zbliżyły się do siebie za bardzo, i układa je w płynną kolejność. Robi to głosem przez radio, patrząc na ekran dozorowania albo przez okna wieży. Decyzje podejmuje co kilka sekund, a każda ma skutki za kilka minut.</p>
+<h2>Trzy miejsca pracy</h2>
+${table(['Organ', 'Co kontroluje', 'Uprawnienie w licencji', 'Charakter pracy'], [
+['TWR, wieża', 'Drogi startowe, drogi kołowania, krąg nadlotniskowy, strefę CTR', 'ADC', 'Obserwacja wzrokowa, szybkie tempo, dużo kontaktu z lotniskiem'],
+['APP, zbliżanie', 'Doloty i odloty w TMA, ustawianie kolejki do lądowania', 'APS (z dozorowaniem) lub APP (proceduralne)', 'Wektorowanie, prędkości, gęsty ruch na małej przestrzeni'],
+['ACC, obszar', 'Loty w przelocie', 'ACS (z dozorowaniem) lub ACP (proceduralne)', 'Planowanie z wyprzedzeniem, praca w parze w sektorze']])}
+<p>Po licencji pracuje się na konkretnych stanowiskach. Prawo do pracy w danym sektorze daje <strong>uprawnienie uzupełniające w jednostce</strong>, które trzeba regularnie odnawiać.</p>
+<h2>Jak wygląda dyżur</h2>
+<ul><li>Praca zmianowa, także w nocy, w weekendy i święta.</li><li>Krótkie okresy intensywnej pracy przy stanowisku przeplatane przerwami.</li><li>Formalne przejęcie stanowiska: pogoda, urządzenia, ruch, konflikty, uzgodnienia.</li><li>Rozmowy są nagrywane, a zdarzenia zgłasza się, żeby wyciągnąć z nich wnioski.</li></ul>
+<h2>Czego będziesz potrzebować na co dzień</h2>
+<ul><li><strong>Podzielności uwagi:</strong> słuchasz jednego pilota, planujesz drugiego, zapisujesz trzeciego.</li><li><strong>Pamięci roboczej</strong> i wyobraźni przestrzennej.</li><li><strong>Dyscypliny słownej:</strong> standardowa frazeologia, bez ozdobników.</li><li><strong>Angielskiego</strong> także poza frazeologią, gdy dzieje się coś nietypowego.</li><li><strong>Uczciwości wobec siebie:</strong> gdy nie czujesz się na siłach, zgłaszasz to i nie siadasz do pracy.</li><li><strong>Zdrowia i snu.</strong> Orzeczenie klasy 3 odnawia się przez całą karierę.</li></ul>`,
+key: ['TWR = lotnisko, APP = dolot i odlot, ACC = przelot.', 'Licencja to za mało: potrzebne jest uprawnienie w konkretnej jednostce.', 'Wątpliwość co do własnej formy oznacza zgłoszenie, a nie „jakoś to będzie”.'] },
+
+{ id: 'ksej1', module: 'start', title: 'Egzamin z angielskiego KSEJ', min: 7, src: ['ksej', 'ksejproc', 'atco'], body: `
+<p>Zanim ULC wyda licencję praktykanta, trzeba wykazać angielski co najmniej na <strong>poziomie 4 ICAO</strong>. Jedną z dróg jest państwowy egzamin KSEJ w siedzibie ULC. To jedyny element tej ścieżki, którego format jest dokładnie opublikowany.</p>
+<h2>Część Listening dla kandydatek</h2>
+<ul><li>6 nagrań, do każdego <strong>4 pytania</strong> z odpowiedziami a, b, c. Razem 24.</li><li>Pytania widać 30 sekund przed nagraniem i przez cały czas jego trwania.</li><li>Po nagraniu jest 40 sekund na odpowiedzi. W pierwszych 10 sekundach można poprosić o powtórkę.</li><li>Powtórki kosztują. Bez utraty punktów można użyć jednej.</li></ul>
+<h2>Ile trzeba mieć punktów</h2>
+${table(['Poprawne', '0 powt.', '1', '2', '3', '4', '5'], [['24', '4', '4', '4', '4', '4', '3'], ['23', '4', '4', '4', '4', '3', '3'], ['22', '4', '4', '4', '3', '3', '3'], ['21', '4', '4', '3', '3', '3', '3'], ['20 i mniej', '3', '3', '3', '3', '3', '3']])}
+<p class="note"><strong>Źródła się różnią.</strong> Tabela pochodzi z procedury KSEJ ATC (decyzja Prezesa ULC nr 1 z 2018 r.). Strona ULC podaje, że w teście S-ATCL wystarcza 14 z 24 przy najwyżej jednej powtórce. Ta aplikacja liczy według surowszej tabeli. Przed egzaminem zapytaj o próg w ULC.</p>
+<h2>Część Speaking</h2>
+<p>Trwa około 20 minut i jest nagrywana. Rozgrzewka nie jest oceniana. Potem są trzy zadania: korespondencja rutynowa, sytuacja nietypowa wymagająca wyjścia poza frazeologię oraz opis fotografii z rozmową o lotnictwie. Oceniane jest sześć kryteriów: rozumienie, słownictwo, wymowa, płynność, struktury i interakcja. <strong>O wyniku decyduje najniższa ocena.</strong></p>
+<h2>Jak się przygotować</h2>
+<ul><li>Codziennie słuchaj angielskiego w różnych akcentach.</li><li>Ćwicz parafrazę: gdy brakuje słowa, opisz je.</li><li>Opisuj na głos zdjęcia z lotniska: co widać, co się mogło stać, co będzie dalej.</li><li>Dopytuj, gdy nie rozumiesz. „Say again” to plus w kryterium interakcji, a nie wpadka.</li></ul>`,
+key: ['Listening: 6 nagrań × 4 pytania, trzy odpowiedzi do wyboru.', 'Bezpieczny cel: co najmniej 21 z 24 i najwyżej jedna powtórka.', 'Najsłabsze kryterium wyznacza wynik całego egzaminu.'] },
+
+{ id: 'law1', module: 'law', title: 'Organizacje, przepisy i licencja', min: 10, src: ['atco', 'pl2017'], body: `
+<p>Prawo lotnicze ma trzy piętra. Na górze są standardy światowe ICAO, pod nimi rozporządzenia UE, które obowiązują wprost, a na dole przepisy krajowe.</p>
+<h2>Kto jest kim</h2>
+${table(['Organizacja', 'Rola'], [
+['ICAO', 'Agenda ONZ z siedzibą w Montrealu. Powstała na mocy konwencji chicagowskiej z 1944 r. Wydaje załączniki i dokumenty PANS.'],
+['EASA', 'Agencja UE w Kolonii. Przygotowuje przepisy, wydaje AMC i GM, nadzoruje ich stosowanie.'],
+['EUROCONTROL', 'Organizacja w Brukseli. Menedżer sieci europejskiej, właściciel testów FEAST.'],
+['ULC', 'Polski właściwy organ. Prezes ULC wydaje licencje.'],
+['PAŻP', 'Zapewnia służby żeglugi powietrznej w FIR Warszawa. Szkoli i zatrudnia kontrolerów.'],
+['PKBWL', 'Bada wypadki i poważne incydenty, żeby im zapobiegać. Nie orzeka o winie.']])}
+<h2>Dokumenty, które warto kojarzyć po numerze</h2>
+<ul><li>Załącznik 1 licencje, 2 przepisy ruchu, 3 meteorologia, 10 łączność, 11 służby ruchu lotniczego, 14 lotniska, 19 bezpieczeństwo.</li><li>Doc 4444 (PANS-ATM): procedury kontrolera, w tym minima separacji i frazeologia.</li><li>UE 923/2012 (SERA): przepisy ruchu. UE 2015/340: licencje ATCO. UE 2017/373: instytucje ATM/ANS. UE 376/2014: zgłaszanie zdarzeń.</li></ul>
+<h2>Licencja praktykanta (S-ATCL)</h2>
+<p>ATCO.B.001 wymaga: ukończonych 18 lat, szkolenia wstępnego ukończonego w ciągu 12 miesięcy przed wnioskiem, ważnego orzeczenia lekarskiego i odpowiedniego poziomu języka. Polskie przepisy dodają polski na poziomie 4. Egzaminy teoretyczne ze szkolenia zalicza się od <strong>75% punktów</strong>.</p>
+<h2>Terminy ważności</h2>
+${table(['Co', 'Jak długo'], [['Orzeczenie klasy 3 przed 40. rokiem życia', '24 miesiące'], ['Orzeczenie klasy 3 po 40. roku życia', '12 miesięcy'], ['Angielski, poziom 4', '3 lata'], ['Angielski, poziom 5', '6 lat'], ['Angielski, poziom 6', '9 lat']])}`,
+key: ['PAŻP szkoli, a licencję wydaje Prezes ULC.', 'Próg egzaminu teoretycznego: 75%.', 'Doc 4444 to podstawowa książka kontrolera, SERA to kodeks drogowy nieba.'] },
+
+{ id: 'law2', module: 'law', title: 'Klasy przestrzeni powietrznej', min: 9, src: ['sera', 'fis'], body: `
+<p>Klasa przestrzeni mówi, kto może w niej latać, czy potrzebuje zezwolenia i od kogo jest separowany. SERA definiuje klasy od A do G. <strong>W Polsce używa się tylko C, D i G.</strong></p>
+${d('airspace')}
+<h2>Kto od kogo jest separowany</h2>
+${table(['Klasa', 'Loty', 'Separacja', 'Zezwolenie ATC'], [
+['A', 'tylko IFR', 'wszystkie od wszystkich', 'wszyscy'],
+['B', 'IFR i VFR', 'wszystkie od wszystkich', 'wszyscy'],
+['<strong>C</strong>', 'IFR i VFR', 'IFR od IFR, IFR od VFR', 'wszyscy'],
+['<strong>D</strong>', 'IFR i VFR', 'IFR od IFR', 'wszyscy'],
+['E', 'IFR i VFR', 'IFR od IFR', 'tylko IFR'],
+['F', 'IFR i VFR', 'służba doradcza dla IFR', 'nikt'],
+['<strong>G</strong>', 'IFR i VFR', 'brak, dostępny FIS', 'nikt']])}
+<p>W klasach C i D każdy musi mieć łączność radiową. Poniżej 10 000 ft w klasach D–G obowiązuje ograniczenie do 250 kt IAS, a w klasie C dotyczy ono lotów VFR.</p>
+<h2>Skróty, które usłyszysz</h2>
+<ul><li><strong>CTR:</strong> strefa kontrolowana lotniska, zaczyna się od ziemi.</li><li><strong>TMA:</strong> rejon kontrolowany węzła, zaczyna się powyżej ziemi.</li><li><strong>TSA, TRA:</strong> strefy czasowo wydzielane, często dla wojska.</li><li><strong>EP R, EP P, EP D:</strong> strefy ograniczone, zakazane i niebezpieczne.</li></ul>`,
+key: ['Polska: C, D i G. Powyżej FL095 wszędzie C.', 'C separuje IFR od VFR, a D już nie.', 'CTR sięga ziemi, TMA nie.'] },
+
+{ id: 'law3', module: 'law', title: 'Przepisy ruchu lotniczego', min: 10, src: ['sera'], body: `
+<h2>Kiedy wolno lecieć z widocznością</h2>
+${table(['Wysokość', 'Klasa', 'Widzialność', 'Od chmur'], [
+['10 000 ft AMSL i wyżej', 'wszystkie', '8 km', '1500 m poziomo, 1000 ft pionowo'],
+['Poniżej 10 000 ft', 'wszystkie', '5 km', '1500 m poziomo, 1000 ft pionowo'],
+['Do 3000 ft AMSL lub 1000 ft nad terenem', 'F i G', '5 km*', 'z dala od chmur, z widocznością ziemi']])}
+<p>* Państwo może dopuścić mniej, np. 1500 m przy prędkości do 140 kt. Minima w klasie A są tylko wskazówką, bo loty VFR nie są tam dozwolone.</p>
+<h2>Lot specjalny VFR</h2>
+<p>Gdy w CTR nie ma VMC, kontroler może wydać zezwolenie specjalne VFR. Warunki: widzialność przy ziemi co najmniej 1500 m (800 m dla śmigłowców), pułap co najmniej 600 ft, z dala od chmur, zasadniczo w dzień.</p>
+<h2>Pierwszeństwo</h2>
+<ul><li>Z przeciwka: <strong>obaj w prawo</strong>.</li><li>Kursy zbieżne: ustępuje ten, kto ma drugiego <strong>po swojej prawej</strong>.</li><li>Wyprzedzanie: wyprzedzający omija z prawej.</li><li>Napęd silnikowy ustępuje sterowcom, szybowcom i balonom.</li><li>Lądujący ma pierwszeństwo przed lecącymi i kołującymi, a niżej lecący na podejściu przed wyżej lecącym.</li></ul>
+<h2>Poziomy przelotu</h2>
+${table(['Magnetyczna linia drogi', 'IFR', 'VFR'], [['000°–179°', 'nieparzyste: FL070, 090, 110…', 'nieparzyste + 500: FL075, 095…'], ['180°–359°', 'parzyste: FL080, 100, 120…', 'parzyste + 500: FL085, 105…']])}
+<h2>Wysokości minimalne</h2>
+<p>VFR nad miastem: 1000 ft nad najwyższą przeszkodą w promieniu 600 m. Poza nim: 500 ft. IFR: 1000 ft nad przeszkodami w promieniu 8 km, a w górach 2000 ft.</p>
+<h2>Plan lotu</h2>
+<p>Składa się go m.in. przed lotem kontrolowanym, przed nocnym lotem poza sąsiedztwo lotniska i przed przekroczeniem granicy, o ile państwa nie ustaliły inaczej.</p>`,
+key: ['5 km poniżej 10 000 ft, 8 km od 10 000 ft w górę.', 'Na wschód nieparzyście, na zachód parzyście. VFR dodaje 500 ft.', 'Specjalny VFR: 1500 m i 600 ft.'] },
+
+{ id: 'atm1', module: 'atm', title: 'Służby ruchu lotniczego', min: 7, src: ['sera'], body: `
+<p>Służby ruchu lotniczego (ATS) to trzy różne usługi. Ważne, żeby ich nie mylić, bo różnią się odpowiedzialnością.</p>
+${table(['Służba', 'Co daje', 'Czego nie daje'], [
+['Kontrola ruchu (ATC)', 'Zezwolenia, instrukcje, separację', '–'],
+['Informacja powietrzna (FIS)', 'Pogodę, ostrzeżenia, stan lotnisk, informację o ruchu', 'Separacji i zezwoleń'],
+['Służba alarmowa', 'Powiadomienie i wsparcie ratownictwa', 'Prowadzenia akcji ratowniczej']])}
+<h2>Pięć celów ATS</h2>
+<ol><li>Zapobiegać kolizjom statków powietrznych.</li><li>Zapobiegać kolizjom z przeszkodami i pojazdami na polu manewrowym.</li><li>Usprawniać ruch i utrzymywać jego uporządkowany przepływ.</li><li>Udzielać wskazówek i informacji.</li><li>Zawiadamiać służby ratownicze i im pomagać.</li></ol>
+<h2>Fazy alarmowe</h2>
+<ul><li><strong>INCERFA</strong> – niepewność: brak meldunku lub przylotu w oczekiwanym czasie, zwykle 30 minut.</li><li><strong>ALERFA</strong> – alarm: obawa o bezpieczeństwo, np. dalsze próby łączności zawiodły.</li><li><strong>DETRESFA</strong> – niebezpieczeństwo: uzasadniona pewność, że potrzebna jest natychmiastowa pomoc.</li></ul>
+<h2>Przepustowość</h2>
+<p>Każdy sektor ma granicę lotów, które można bezpiecznie obsłużyć. Gdy prognoza ją przekracza, menedżer sieci w EUROCONTROL przydziela czasy startu (CTOT) albo proponuje inne trasy. Samolot czeka wtedy na ziemi, a nie w powietrzu.</p>`,
+key: ['FIS informuje, ATC separuje.', 'INCERFA → ALERFA → DETRESFA.', 'Slot CTOT chroni sektor przed przeciążeniem.'] },
+
+{ id: 'atm2', module: 'atm', title: 'Wysokościomierz i poziomy lotu', min: 10, src: ['fis', 'sera'], body: `
+<p>Wysokościomierz to barometr wyskalowany w stopach. Pokazuje wysokość nad miejscem, w którym panuje ustawione ciśnienie. Żeby samoloty były odseparowane pionowo, muszą korzystać z tej samej nastawy.</p>
+${d('altimetry')}
+${table(['Nastawa', 'Co pokazuje', 'Nazwa'], [['QNH', 'wysokość nad poziomem morza', 'altitude, wysokość bezwzględna'], ['QFE', 'wysokość nad lotniskiem', 'height, wysokość względna'], ['1013,2 hPa', 'poziom w atmosferze standardowej', 'flight level, FL']])}
+<h2>Przejście w Polsce</h2>
+<p>W FIR Warszawa wysokość przejściowa to <strong>6500 ft</strong>. Podczas wznoszenia pilot zmienia na niej nastawę z QNH na 1013. Podczas zniżania wraca do QNH na poziomie przejściowym: <strong>FL80</strong>, a przy bardzo niskim ciśnieniu <strong>FL90</strong>.</p>
+<h2>Policz sama</h2>
+<p>1 hPa to około 30 ft. QNH wynosi 983. Różnica do 1013 to 30 hPa, czyli około 900 ft. FL80 leży więc naprawdę na 7100 ft, tylko 600 ft nad wysokością przejściową. To za mało, dlatego poziom przejściowy rośnie do FL90.</p>
+<h2>Pułapka</h2>
+<p>Samolot leci z wyżu do niżu bez zmiany nastawy. Wysokościomierz pokazuje ciągle to samo, a samolot jest coraz niżej. Dlatego kontroler podaje QNH, a pilot zawsze je powtarza.</p>`,
+key: ['Polska: TA 6500 ft, TL FL80 lub FL90.', '1 hPa ≈ 30 ft.', 'Niższe QNH = poziomy lotu leżą niżej.'] },
+
+{ id: 'atm3', module: 'atm', title: 'Separacja', min: 11, src: ['doc4444', 'atsreg'], body: `
+<p>Separacja to minimalna odległość, której nie wolno naruszyć. Wystarczy jeden jej rodzaj: pionowa <em>albo</em> pozioma. Gdy jedną się traci, druga musi już być zapewniona.</p>
+${d('separation')}
+<h2>Pionowa</h2>
+<ul><li>Do FL290: 1000 ft.</li><li>FL290–FL410 (RVSM): 1000 ft między samolotami zatwierdzonymi, 2000 ft, gdy jeden nie jest zatwierdzony.</li><li>Powyżej FL410: 2000 ft.</li></ul>
+<h2>Pozioma z dozorowaniem</h2>
+<ul><li>5 NM w kontroli obszaru.</li><li>3 NM w rejonie lotnisk, jeżeli pozwala na to system i zatwierdzenie.</li></ul>
+<h2>Turbulencja w śladzie</h2>
+<p>Każde skrzydło wytwarzające siłę nośną zostawia za sobą dwa wiry. Opadają i dryfują z wiatrem. Najsilniejsze są za samolotem ciężkim, wolnym i lecącym bez klap.</p>
+${table(['Leci pierwszy', 'Leci za nim', 'Odległość', 'Start z tego samego miejsca'], [
+['SUPER (A380)', 'HEAVY', '5 NM', '2 min'], ['SUPER', 'MEDIUM', '7 NM', '3 min'], ['SUPER', 'LIGHT', '8 NM', '3 min'],
+['HEAVY', 'HEAVY', '4 NM', '–'], ['HEAVY', 'MEDIUM', '5 NM', '2 min'], ['HEAVY', 'LIGHT', '6 NM', '2 min'], ['MEDIUM', 'LIGHT', '5 NM', '2 min']])}
+<p>Przy starcie następnego samolotu ze środkowej części drogi dodaje się minutę. Na niektórych lotniskach działa dokładniejszy podział RECAT-EU, dlatego w pracy zawsze obowiązuje instrukcja operacyjna jednostki.</p>
+<h2>Na lotnisku</h2>
+<p>Podstawowa zasada brzmi: jedna droga startowa, jeden użytkownik. Zmniejszone minima są możliwe tylko w określonych warunkach.</p>`,
+key: ['1000 ft lub 5 NM (3 NM przy lotnisku).', 'HEAVY przed MEDIUM 5 NM, przed LIGHT 6 NM.', 'Najpierw zapewnij nową separację, dopiero potem oddaj starą.'] },
+
+{ id: 'atm4', module: 'atm', title: 'Radiotelefonia', min: 10, src: ['sera'], body: `
+<p>Na częstotliwości mówi jedna osoba naraz. Dlatego wiadomości są krótkie, w stałej kolejności i ze stałych słów.</p>
+<h2>Budowa wiadomości</h2>
+<p class="rt"><span>LOT 3AB</span> <span>descend to altitude 4000 feet</span> <span>QNH 1015</span></p>
+<p>Kontroler: znak wywoławczy, potem treść. Pilot powtarza treść i kończy swoim znakiem.</p>
+<h2>Pętla bezpieczeństwa</h2>
+<ol><li>Zezwolenie kontrolera.</li><li>Powtórzenie pilota (readback).</li><li>Sprawdzenie powtórzenia (hearback).</li><li>Natychmiastowa poprawka, jeśli coś się nie zgadza: „Negative, …”.</li></ol>
+<h2>Co pilot powtarza zawsze</h2>
+<ul><li>zezwolenia na lot,</li><li>zgody dotyczące drogi startowej: zajęcie, start, lądowanie, przecięcie, oczekiwanie przed nią,</li><li>drogę w użyciu, nastawę wysokościomierza, kod SSR, nowy kanał,</li><li>poziom, kurs i prędkość,</li><li>poziom przejściowy.</li></ul>
+<h2>Liczby</h2>
+${table(['Zapis', 'Jak mówimy'], [['kurs 090', 'heading zero niner zero'], ['FL180', 'flight level one eight zero'], ['FL200', 'flight level two hundred'], ['4000 ft', 'four thousand feet'], ['118,305', 'one one eight decimal three zero five'], ['QNH 1000', 'QNH one thousand'], ['squawk 2647', 'squawk two six four seven']])}
+<h2>Słowa, których nie wolno mylić</h2>
+<ul><li><strong>ROGER</strong>: odebrałem. To nie jest zgoda ani odpowiedź „tak”.</li><li><strong>WILCO</strong>: zrozumiałem i wykonam.</li><li><strong>AFFIRM / NEGATIVE</strong>: tak / nie.</li><li><strong>STANDBY</strong>: czekaj.</li><li><strong>APPROVED / UNABLE</strong>: zgoda / nie mogę.</li><li><strong>TAKE-OFF</strong>: tylko przy samej zgodzie na start lub jej odwołaniu. Poza tym „departure”.</li></ul>`,
+key: ['Zgoda, readback, hearback, poprawka.', 'Cyfry osobno. Równe setki i tysiące jako hundred i thousand.', 'ROGER nie znaczy „tak”.'] },
+
+{ id: 'atm5', module: 'atm', title: 'Zezwolenia i koordynacja', min: 8, src: ['sera'], body: `
+<h2>Co zawiera zezwolenie</h2>
+<ol><li>Znak wywoławczy.</li><li>Granica zezwolenia, zwykle lotnisko docelowe.</li><li>Trasa lub procedura odlotu (SID).</li><li>Poziom.</li><li>Inne instrukcje: kod SSR, slot, łączność.</li></ol>
+<p class="rt"><span>LOT 3AB</span> <span>cleared to Gdańsk via SID as filed</span> <span>climb to 6000 feet</span> <span>squawk 2647</span></p>
+<p>Przykład jest uproszczony i służy do nauki kolejności.</p>
+<h2>Instrukcja a zezwolenie</h2>
+<p>Zezwolenie pozwala lecieć na określonych warunkach. Instrukcja nakazuje konkretne działanie: skręć, zniż się, utrzymaj prędkość. Pilot, który nie może jej wykonać, mówi „unable” i podaje powód.</p>
+<h2>Koordynacja</h2>
+<p>Przestrzeń jest podzielona na sektory i jednostki. Zanim samolot przekroczy granicę, obie strony muszą znać warunki przekazania: punkt, poziom, czas i ograniczenia. Robi się to systemowo (OLDI), przez telefon albo na podstawie stałego porozumienia (LoA).</p>
+<ul><li><strong>Transfer of communication:</strong> pilot przechodzi na nową częstotliwość.</li><li><strong>Transfer of control:</strong> odpowiedzialność przechodzi na następnego kontrolera.</li></ul>
+<p>Te momenty mogą się różnić. Dopóki nie masz kontroli, nie zmieniasz lotu bez zgody poprzedniego kontrolera („released for turns”).</p>`,
+key: ['Znak, granica, trasa, poziom, reszta.', 'Najpierw koordynacja, potem przekazanie.', 'Łączność i odpowiedzialność przechodzą osobno.'] },
+
+{ id: 'atm6', module: 'atm', title: 'Sieci bezpieczeństwa', min: 6, src: ['doc4444'], body: `
+<p>Sieć bezpieczeństwa to ostatnia bariera. Nie służy do codziennej separacji, tylko ostrzega, gdy coś już poszło źle.</p>
+${table(['System', 'Gdzie', 'Przed czym ostrzega'], [
+['STCA', 'u kontrolera', 'przed naruszeniem separacji'], ['MSAW', 'u kontrolera', 'przed zejściem poniżej bezpiecznej wysokości'], ['APW', 'u kontrolera', 'przed wlotem w strefę'], ['ACAS / TCAS II', 'na pokładzie', 'przed zderzeniem z innym samolotem'], ['TAWS / GPWS', 'na pokładzie', 'przed zderzeniem z ziemią']])}
+<h2>TCAS krok po kroku</h2>
+<ul><li><strong>TA</strong> (traffic advisory): załoga szuka ruchu i przygotowuje się.</li><li><strong>RA</strong> (resolution advisory): pilot natychmiast wykonuje polecenie pionowe, np. „climb”, nawet wbrew instrukcji kontrolera.</li><li>Po zakończeniu: „Clear of conflict”, a samolot wraca do zezwolenia.</li></ul>
+<h2>Twoja rola podczas RA</h2>
+<p>Pilot mówi „TCAS RA”. Odpowiadasz „Roger” i <strong>nie wydajesz temu samolotowi instrukcji zmieniających lot</strong>, dopóki nie zgłosi powrotu do zezwolenia. Nad Überlingen w 2002 r. jedna załoga posłuchała kontrolera, a druga TCAS. Samoloty się zderzyły.</p>`,
+key: ['RA ma pierwszeństwo przed kontrolerem.', 'STCA: samoloty. MSAW: teren. APW: strefy.', 'Alarm oznacza działanie od razu, a nie diagnozę.'] },
+
+{ id: 'met1', module: 'met', title: 'Atmosfera, ciśnienie i fronty', min: 9, src: ['atco'], body: `
+<h2>Atmosfera wzorcowa (ISA)</h2>
+<ul><li>Na poziomie morza 15°C i 1013,25 hPa.</li><li>Temperatura spada o około 2°C na 1000 ft.</li><li>Tropopauza leży na około 36 000 ft, gdzie jest −56,5°C.</li></ul>
+<p>Prawie cała pogoda dzieje się pod tropopauzą, w troposferze.</p>
+<h2>Wyż i niż</h2>
+<p>Na półkuli północnej powietrze krąży wokół niżu przeciwnie do wskazówek zegara, a wokół wyżu zgodnie z nimi. Gdy stoisz tyłem do wiatru, niż masz po lewej.</p>
+<h2>Fronty</h2>
+${table(['', 'Ciepły', 'Chłodny'], [['Chmury', 'warstwowe, coraz niższe: Ci, Cs, As, Ns', 'kłębiaste: TCU, CB'], ['Opad', 'długi, jednostajny', 'krótki, intensywny'], ['Problem dla ATC', 'niski pułap, mgła, oblodzenie', 'burze, porywy, zmiana kierunku drogi'], ['Po przejściu', 'cieplej', 'chłodniej, wiatr skręca w prawo, ciśnienie rośnie']])}
+<h2>Mgła</h2>
+<ul><li><strong>Radiacyjna:</strong> pogodna noc, słaby wiatr, wilgoć. Znika po wschodzie słońca.</li><li><strong>Adwekcyjna:</strong> ciepłe, wilgotne powietrze nad zimnym podłożem. Może trwać całą dobę i przychodzić z wiatrem.</li></ul>
+<h2>Po co to kontrolerowi</h2>
+<p>Zmiana wiatru to zmiana drogi startowej i przebudowa całej kolejki. Spadek widzialności to większe odstępy i mniejsza przepustowość. Dobry kontroler planuje to przed pierwszą prośbą pilota.</p>`,
+key: ['ISA: 15°C, 1013 hPa, −2°C na 1000 ft.', 'Front chłodny: CB, porywy, wiatr skręca w prawo.', 'Z wysokiego w niskie: wysokościomierz zawyża.'] },
+
+{ id: 'met2', module: 'met', title: 'Zagrożenia pogodowe', min: 8, src: ['sera'], body: `
+${table(['Zjawisko', 'Dlaczego groźne', 'Co robi kontroler'], [
+['Burza (CB)', 'turbulencja, grad, oblodzenie, piorun', 'daje miejsce na omijanie, przekazuje meldunki innych załóg, ostrzega sąsiedni sektor'],
+['Uskok wiatru, microburst', 'nagła utrata prędkości przy ziemi', 'natychmiast ostrzega o zgłoszonym uskoku'],
+['Oblodzenie', 'gorszy profil skrzydła, większa masa', 'umożliwia zmianę poziomu'],
+['Turbulencja', 'urazy, trudności w utrzymaniu poziomu', 'zbiera meldunki, daje inny poziom'],
+['Pył wulkaniczny', 'gaśnięcie silników', 'prowadzi z dala od chmury pyłu'],
+['Mgła, niski pułap', 'nie widać drogi startowej', 'procedury przy małej widzialności, większe odstępy']])}
+<h2>Oblodzenie</h2>
+<p>Najgroźniejsza jest przechłodzona woda, zwykle od 0 do −20°C. Duże krople (marznący deszcz) tworzą przezroczysty lód na dużej powierzchni skrzydła.</p>
+<h2>Microburst</h2>
+<p>Prąd zstępujący uderza w ziemię i rozchodzi się na boki. Samolot najpierw dostaje wiatr czołowy i zyskuje siłę nośną, a kilka sekund później wiatr tylny odbiera mu prędkość.</p>
+<h2>Kiedy pilot prosi o ominięcie</h2>
+<p>Pytasz o potrzebny kurs i odległość, sprawdzasz ruch i sąsiedni sektor, a potem wydajesz zgodę: „Deviation left approved, report clear of weather”. Jeśli nie możesz, proponujesz inną możliwość. Pilot widzi chmurę na radarze pogodowym, a Ty możesz jej nie widzieć.</p>`,
+key: ['CB oznacza wszystkie zagrożenia naraz.', 'Uskok wiatru przekazujesz natychmiast.', 'Oblodzenie: od 0 do −20°C w chmurze.'] },
+
+{ id: 'met3', module: 'met', title: 'METAR, TAF i SIGMET', min: 9, src: ['atco'], body: `
+<h2>Rozkodujmy razem</h2>
+<p class="code">EPWA 311200Z 24012G25KT 4000 -SNRA BKN008 OVC015 01/M00 Q0998</p>
+${table(['Grupa', 'Znaczenie'], [
+['EPWA', 'Warszawa, Lotnisko Chopina'], ['311200Z', '31. dzień miesiąca, 12:00 UTC'], ['24012G25KT', 'wiatr z 240°, 12 węzłów, w porywach 25'], ['4000', 'widzialność 4000 m'], ['-SNRA', 'słaby śnieg z deszczem'], ['BKN008', '5–7 oktantów na 800 ft'], ['OVC015', 'pełne pokrycie na 1500 ft'], ['01/M00', 'temperatura 1°C, punkt rosy nieco poniżej zera'], ['Q0998', 'QNH 998 hPa']])}
+<h2>Kody do zapamiętania</h2>
+<ul><li>FEW 1–2, SCT 3–4, BKN 5–7, OVC 8 oktantów.</li><li>FG mgła poniżej 1000 m, BR zamglenie 1000–5000 m, HZ zmętnienie.</li><li>RA deszcz, SN śnieg, DZ mżawka, GR grad, TS burza, SH przelotny, FZ marznący.</li><li>Minus słabe, plus silne, brak znaku umiarkowane.</li><li>CAVOK: co najmniej 10 km, bez istotnych chmur i pogody.</li></ul>
+<p>Pułap to najniższa warstwa BKN lub OVC. W przykładzie wynosi 800 ft.</p>
+<h2>Trzy depesze, trzy zadania</h2>
+<ul><li><strong>METAR / SPECI:</strong> co jest teraz.</li><li><strong>TAF:</strong> co będzie na lotnisku. BECMG to trwała zmiana, TEMPO przejściowa.</li><li><strong>SIGMET:</strong> groźne zjawiska w całym FIR.</li></ul>
+<p class="note">Wiatr w METAR podaje się względem północy geograficznej. Wieża podaje go względem magnetycznej, tak jak oznaczenia dróg startowych.</p>`,
+key: ['Wiatr: skąd wieje, w węzłach.', 'Wysokość chmur w setkach stóp.', 'METAR to teraźniejszość, TAF to prognoza.'] },
+
+{ id: 'nav1', module: 'nav', title: 'Kurs, wiatr i rachunek w głowie', min: 10, src: ['atco'], body: `
+<h2>Jednostki</h2>
+<ul><li>1 NM = 1852 m, czyli jedna minuta szerokości geograficznej.</li><li>1 węzeł (kt) = 1 NM na godzinę.</li><li>1 ft = 0,3048 m.</li></ul>
+<h2>Cztery prędkości</h2>
+<p><strong>IAS</strong> widzi pilot na przyrządzie. <strong>TAS</strong> to prędkość względem powietrza, rośnie z wysokością przy stałej IAS. <strong>GS</strong> to prędkość względem ziemi, czyli TAS z wiatrem, i to ją widzisz na radarze. <strong>Mach</strong> to ułamek prędkości dźwięku, używany wysoko.</p>
+<h2>Rachunek kontrolera</h2>
+${table(['GS', 'Mil na minutę'], [['120 kt', '2'], ['180 kt', '3'], ['240 kt', '4'], ['300 kt', '5'], ['360 kt', '6'], ['420 kt', '7'], ['480 kt', '8']])}
+<p>Samolot z GS 420 ma 35 NM do punktu: 35 ÷ 7 = 5 minut. Ćwicz to codziennie. Pojawia się i w selekcji, i przy pracy.</p>
+<h2>Wiatr</h2>
+<p>Wiatr boczny znosi samolot. Pilot skręca nos <strong>pod wiatr</strong>, żeby utrzymać linię drogi. Dlatego heading (gdzie patrzy nos) i track (gdzie samolot naprawdę leci) to różne wartości.</p>
+<h2>Kursy</h2>
+<ul><li>Przeciwny: do 180° dodaj 180, powyżej odejmij.</li><li>Północ geograficzna i magnetyczna różnią się o deklinację. Wschodnią odejmujesz od kursu geograficznego, żeby dostać magnetyczny.</li></ul>
+<h2>Zegar</h2>
+${d('clock')}
+<p>Informację o ruchu podajesz względem lotu samolotu: „Traffic, two o’clock, five miles, crossing right to left, flight level one one zero”.</p>`,
+key: ['GS ÷ 60 = mile na minutę.', 'Nos pod wiatr.', 'Zegar liczysz od nosa samolotu, a nie od północy.'] },
+
+{ id: 'nav2', module: 'nav', title: 'Pomoce nawigacyjne, ILS i PBN', min: 9, src: ['atco'], body: `
+${table(['Pomoc', 'Co daje', 'Zakres'], [['NDB', 'kierunek do stacji (przez ADF)', 'LF/MF'], ['VOR', 'radial, czyli namiar od stacji', 'VHF'], ['DME', 'odległość skośną', 'UHF'], ['ILS', 'prowadzenie do drogi startowej', 'VHF i UHF'], ['GNSS', 'pozycję, prędkość i czas', 'satelity']])}
+<h2>ILS</h2>
+<p><strong>Localizer</strong> prowadzi w osi drogi, <strong>glide path</strong> po ścieżce, zwykle 3°. Kontroler wektoruje tak, żeby samolot przeciął localizer pod kątem do 45° i poniżej ścieżki.</p>
+<h2>Dwie reguły na 3°</h2>
+<ul><li>Wysokość nad progiem ≈ odległość × 300 ft. Na 8 NM to 2400 ft.</li><li>Prędkość zniżania ≈ GS × 5. Przy 140 kt to 700 ft/min.</li></ul>
+<h2>Kategorie podejścia precyzyjnego</h2>
+<p>CAT I: decyzja nie niżej niż 200 ft, RVR co najmniej 550 m. CAT II i III pozwalają lądować przy gorszej widzialności, ale wymagają wyposażenia, przeszkolonej załogi i procedur LVP na lotnisku.</p>
+<h2>GNSS i PBN</h2>
+<p>Do pozycji trójwymiarowej potrzeba 4 satelitów. Nawigacja oparta na charakterystykach (PBN) mówi, jak dokładnie samolot ma lecieć, a nie z jakiego urządzenia korzysta.</p>
+<ul><li><strong>RNAV 5, RNAV 1:</strong> dokładność w milach przez 95% czasu.</li><li><strong>RNP:</strong> to samo, a dodatkowo samolot sam pilnuje dokładności i alarmuje załogę.</li></ul>
+<p>Zakłócenia GNSS zdarzają się coraz częściej. Pilot zgłasza „GPS jamming”, a kontroler ma wtedy gotowe wektorowanie lub pomoce naziemne.</p>`,
+key: ['VOR: radial. DME: odległość skośna. ILS: oś i ścieżka.', '300 ft na milę i GS × 5.', 'RNP = RNAV z samokontrolą i alarmem.'] },
+
+{ id: 'acft1', module: 'acft', title: 'Jak lata samolot', min: 8, src: ['atco'], body: `
+<h2>Cztery siły</h2>
+<p>W locie poziomym siła nośna równoważy ciężar, a ciąg opór. Siła nośna rośnie z kwadratem prędkości i z kątem natarcia, ale tylko do kąta krytycznego. Po jego przekroczeniu skrzydło się <strong>przeciąga</strong>, niezależnie od prędkości.</p>
+<h2>Sterowanie</h2>
+<ul><li>Lotki: przechylenie, czyli zakręt.</li><li>Ster wysokości: pochylenie.</li><li>Ster kierunku: odchylenie.</li><li>Klapy i sloty: większa siła nośna przy małej prędkości.</li><li>Hamulce aerodynamiczne: szybsze zniżanie lub zwalnianie.</li></ul>
+<h2>Czego nie poprosisz</h2>
+<ul><li><strong>Zniż się i zwolnij jednocześnie.</strong> Odrzutowiec zwykle zrobi dobrze tylko jedno. Podaj kolejność: „reduce speed, then descend”.</li><li><strong>Zwolnij do 160 kt na 20 NM.</strong> Za wcześnie na klapy i podwozie.</li><li><strong>Wznoś się 3000 ft/min na FL370</strong> pełnym samolotem. Blisko pułapu zapas ciągu jest mały.</li></ul>
+<h2>Start i lądowanie</h2>
+<p>Rozbieg wydłużają: duża masa, wysoka temperatura, wysoko położone lotnisko, wiatr tylny, mokra nawierzchnia i droga pod górę. Pod wiatr samolot osiąga potrzebną prędkość powietrzną szybciej.</p>
+<h2>Zakręt standardowy</h2>
+<p>3° na sekundę, czyli pełne koło w 2 minuty. Przy dużej prędkości samoloty skręcają wolniej, więc konflikt trzeba rozwiązywać wcześniej.</p>`,
+key: ['Przeciągnięcie to kwestia kąta, a nie prędkości.', 'Zwolnij albo zniż się, rzadko jedno i drugie naraz.', 'Zakręt standardowy: 3° na sekundę.'] },
+
+{ id: 'acft2', module: 'acft', title: 'Typy, kategorie i przyrządy', min: 8, src: ['doc4444'], body: `
+<h2>Kategorie turbulencji w śladzie</h2>
+${table(['Kategoria', 'Masa startowa (MTOW)', 'Przykłady'], [['LIGHT (L)', 'do 7000 kg', 'C172, DA42'], ['MEDIUM (M)', 'ponad 7000 i poniżej 136 000 kg', 'A320, B738, E190, AT76'], ['HEAVY (H)', '136 000 kg i więcej', 'B77W, B788, A333'], ['SUPER (J)', 'według Doc 8643', 'A388']])}
+<h2>Kategorie podejścia</h2>
+${table(['Kat.', 'Prędkość nad progiem'], [['A', 'poniżej 91 kt'], ['B', '91–120 kt'], ['C', '121–140 kt'], ['D', '141–165 kt'], ['E', '166–210 kt']])}
+<p>To dwie niezależne klasyfikacje. Pierwsza decyduje o odstępach, druga o minimach i promieniach zakrętów w procedurach.</p>
+<h2>Napęd a sekwencja</h2>
+<ul><li><strong>Tłokowe:</strong> wolne, niskie, często VFR.</li><li><strong>Turbośmigłowe:</strong> np. ATR. Dobrze zwalniają i wznoszą się nisko, ale w przelocie są wolniejsze.</li><li><strong>Turbowentylatorowe:</strong> szybkie, najekonomiczniejsze wysoko, źle znoszą długi lot nisko.</li></ul>
+<h2>Przyrządy i ich awarie</h2>
+<ul><li>Prędkościomierz: ciśnienie całkowite (Pitot) i statyczne.</li><li>Wysokościomierz i wariometr: tylko statyczne.</li><li>Zablokowany Pitot oznacza „unreliable airspeed”. Pomagasz, podając GS i dając spokój.</li></ul>
+<h2>Dekompresja</h2>
+<p>Załoga zniża się szybko do około 10 000 ft, często z zakrętem, i może nie zdążyć zapytać. Zwalniasz przestrzeń pod samolotem i informujesz pozostałych.</p>`,
+key: ['Granice masy: 7 t i 136 t.', 'Kategorie A–E zależą od prędkości nad progiem.', 'Emergency descent: oczyść poziomy poniżej.'] },
+
+{ id: 'hum1', module: 'hum', title: 'Człowiek, błąd i zmęczenie', min: 9, src: ['atco'], body: `
+<h2>Świadomość sytuacyjna</h2>
+<ol><li><strong>Widzę:</strong> dwa samoloty na FL340.</li><li><strong>Rozumiem:</strong> ich tory się przecinają.</li><li><strong>Przewiduję:</strong> za 6 minut będą 2 NM od siebie.</li></ol>
+<p>Kontrolerzy nazywają to „obrazem”. Gdy czujesz, że go tracisz, powiedz o tym na głos i poproś o pomoc.</p>
+<h2>Rodzaje błędów</h2>
+<ul><li><strong>Slip:</strong> dobry zamiar, złe wykonanie, np. przejęzyczenie.</li><li><strong>Lapse:</strong> zapomnienie.</li><li><strong>Mistake:</strong> zły plan mimo dobrego wykonania.</li><li><strong>Violation:</strong> świadome złamanie zasady.</li></ul>
+<h2>Ser szwajcarski</h2>
+<p>Każda bariera ma dziury: procedura, szkolenie, system, człowiek. Wypadek zdarza się, gdy dziury ustawią się w linii. Dlatego dokładasz barier, zamiast liczyć na bezbłędność.</p>
+<h2>Just culture</h2>
+<p>Za uczciwy błąd zgodny z wyszkoleniem się nie karze, a rażące zaniedbanie pociąga odpowiedzialność. Dzięki temu ludzie zgłaszają zdarzenia. Zdarzenia objęte obowiązkiem zgłasza się w ciągu 72 godzin (rozporządzenie 376/2014).</p>
+<h2>Stres i zmęczenie</h2>
+<ul><li>Wydajność jest najlepsza przy średnim obciążeniu. Nuda też jest groźna.</li><li>Najtrudniejsze godziny to 2–6 rano.</li><li>Sen przed nocną zmianą działa lepiej niż kawa po niej.</li><li>Leki, alkohol, choroba i kryzys osobisty to powody, żeby zgłosić niezdolność.</li></ul>`,
+key: ['Widzę, rozumiem, przewiduję.', 'Bariery są ważniejsze niż bezbłędność.', 'Zmęczenie leczy sen.'] },
+
+{ id: 'hum2', module: 'hum', title: 'Zespół i komunikacja', min: 7, src: ['atco'], body: `
+<h2>Dlaczego słyszymy to, czego oczekujemy</h2>
+<p>Mózg uzupełnia braki. Gdy spodziewasz się „flight level one hundred”, usłyszysz je nawet wtedy, gdy pilot powie „one one zero”. To bias potwierdzenia i najczęstsza przyczyna przeoczonych readbacków. Słuchaj liczb tak, jakbyś ich nie znała.</p>
+<h2>Podobne znaki wywoławcze</h2>
+<p>LOT 3AB i LOT 3AP na jednej częstotliwości to proszenie się o kłopot. Ostrzeż obie załogi, mów pełne znaki i akcentuj różnicę. ATC może też polecić czasową zmianę znaku.</p>
+<h2>Przekazanie stanowiska</h2>
+<ol><li>Pogoda i droga w użyciu.</li><li>Urządzenia i awarie.</li><li>Sytuacja: strefy, sektory, ograniczenia.</li><li>Ruch: każdy samolot, jego zezwolenie i konflikty.</li><li>Uzgodnienia z sąsiadami.</li><li>Jasne „przejmuję” i kilka minut wspólnej obserwacji.</li></ol>
+<h2>Zasady TRM</h2>
+<ul><li>Zauważ przeciążenie u siebie i u innych.</li><li>Mów konkretnie: „Weź telefony, ja zostaję na radiu”.</li><li>Zgłaszaj wątpliwość, niezależnie od stażu.</li><li>Po trudnej zmianie porozmawiaj. Program CISM istnieje właśnie po to.</li></ul>
+<h2>Nauka z instruktorem</h2>
+<p>Dobra informacja zwrotna jest konkretna, szybka i dotyczy zachowania. Pytaj: „Co powinnam była zobaczyć wcześniej?”. To pytanie uczy więcej niż „Czy było dobrze?”.</p>`,
+key: ['Słuchaj liczb, jakbyś ich nie znała.', 'Stanowisko przekazujesz według listy.', 'O pomoc prosi się wcześnie.'] },
+
+{ id: 'eqps1', module: 'eqps', title: 'Łączność', min: 7, src: ['sera'], body: `
+<h2>VHF</h2>
+<ul><li>Pasmo 118–137 MHz, modulacja AM. Dzięki AM słychać, że dwie osoby nadają naraz.</li><li>Kanały co 8,33 kHz. Podaje się wszystkie sześć cyfr, np. „one three two decimal zero one zero”. Gdy dwie ostatnie to zera, wystarczą cztery cyfry.</li><li>Zasięg to linia widzenia: 1,23 × √wysokości w stopach. Na 10 000 ft około 123 NM.</li><li>121,500 MHz: częstotliwość alarmowa.</li></ul>
+<h2>Inne środki</h2>
+${table(['Środek', 'Do czego'], [['HF', 'oceany i tereny bez VHF'], ['UHF', 'lotnictwo wojskowe'], ['CPDLC', 'depesze tekstowe między kontrolerem a pilotem, wysoko nad Europą'], ['Telefon operacyjny', 'koordynacja między stanowiskami, zawsze nagrywana'], ['VDF', 'namiar na nadającą radiostację'], ['ATIS', 'nagrana lub cyfrowa informacja lotniskowa, oznaczana literą']])}
+<h2>Dobre nawyki</h2>
+<ul><li>Posłuchaj, zanim naciśniesz przycisk. Zacznij mówić chwilę po naciśnięciu.</li><li>Stałe tempo, około 100 słów na minutę.</li><li>Nie łącz wielu poleceń. Trzy liczby w jednej wiadomości to granica.</li><li>Gdy dwie osoby nadały naraz, powiedz „Two stations transmitting” i poproś o powtórzenie po kolei.</li></ul>
+<h2>Zablokowana częstotliwość</h2>
+<p>Ktoś trzyma przycisk nadawania. Próbujesz innej radiostacji lub częstotliwości zapasowej, 121,5 i sąsiednich sektorów, a ruch, którego nie możesz przestawić, chroni separacja zaplanowana wcześniej.</p>`,
+key: ['VHF: 118–137 MHz, zasięg wzrokowy.', 'Alarmowa: 121,500.', 'Najwyżej trzy liczby w jednej wiadomości.'] },
+
+{ id: 'eqps2', module: 'eqps', title: 'Dozorowanie: radar, Mode S, ADS-B', min: 9, src: ['sera'], body: `
+${table(['System', 'Jak działa', 'Co wymaga samolot', 'Słabość'], [
+['PSR, pierwotny', 'odbicie fali od kadłuba', 'nic', 'brak wysokości i znaku, echa od pogody i ptaków'],
+['SSR, wtórny', 'pytanie 1030, odpowiedź 1090 MHz', 'transponder', 'nie widzi samolotu bez transpondera'],
+['Mode S', 'pytanie adresowane do jednego samolotu', 'transponder Mode S', 'jak SSR'],
+['ADS-B', 'samolot sam nadaje pozycję', 'nadajnik i GNSS', 'wrażliwość na zakłócenia GNSS'],
+['MLAT', 'różnica czasu odbioru w wielu stacjach', 'transponder', 'wymaga wielu odbiorników']])}
+<h2>Co transponder mówi</h2>
+<ul><li><strong>Mode A:</strong> czterocyfrowy kod, cyfry 0–7, razem 4096 kombinacji.</li><li><strong>Mode C:</strong> wysokość ciśnieniowa względem 1013.</li><li><strong>Mode S:</strong> stały adres 24-bitowy, znak lotu, a także wybrany poziom, kurs i prędkość.</li></ul>
+<h2>Kody specjalne</h2>
+${table(['Kod', 'Znaczenie'], [['7500', 'bezprawna ingerencja'], ['7600', 'utrata łączności'], ['7700', 'sytuacja awaryjna'], ['7000', 'brak służb ATS (VFR), o ile państwo nie ustali inaczej'], ['2000', 'brak instrukcji co do kodu']])}
+<h2>Zanim użyjesz separacji radarowej</h2>
+<p>Musisz <strong>zidentyfikować</strong> samolot: rozpoznać znak w etykiecie, widzieć ustawienie nadanego kodu albo IDENT, albo zmianę kursu na polecenie. Potem mówisz „identified” lub „radar contact”. Weryfikujesz też wskazanie Mode C: w przestrzeni RVSM różnica nie powinna przekraczać 200 ft, w pozostałej 300 ft.</p>`,
+key: ['PSR odbija, SSR pyta, ADS-B samo nadaje.', '7500, 7600, 7700.', 'Bez identyfikacji nie ma separacji radarowej.'] },
+
+{ id: 'eqps3', module: 'eqps', title: 'Stanowisko pracy i systemy', min: 7, src: ['atco'], body: `
+<h2>Co masz przed sobą</h2>
+<ul><li><strong>Ekran sytuacji powietrznej</strong> z etykietami: znak, poziom, prędkość, punkt wyjścia.</li><li><strong>Paski postępu lotu</strong>, papierowe lub elektroniczne: plan i wydane zezwolenia.</li><li><strong>Radio i telefon</strong> z szybkim wybieraniem.</li><li><strong>Pogoda i dane lotniskowe:</strong> wiatr, RVR, QNH, ATIS, NOTAM.</li><li>Na wieży także: okna, lornetka, lampa sygnalizacyjna, panel świateł.</li></ul>
+${d('strip')}
+<h2>Po co wciąż są paski</h2>
+<p>Pasek to pamięć zewnętrzna. Zapisujesz zezwolenie w chwili jego wydania. Ułożenie pasków pokazuje kolejność, a przesunięty pasek przypomina o konflikcie. Zasada brzmi: powiedziałaś, zapisz.</p>
+<h2>Systemy w tle</h2>
+<ul><li><strong>FDPS:</strong> przetwarza plany lotu.</li><li><strong>SDPS:</strong> łączy dane z wielu radarów w jeden ślad.</li><li><strong>OLDI:</strong> przekazuje dane koordynacyjne sąsiadom.</li><li><strong>AFTN / AMHS:</strong> przesyła plany lotu, NOTAM i depesze.</li><li><strong>A-SMGCS:</strong> pokazuje ruch na ziemi, ważny we mgle.</li></ul>
+<h2>Gdy coś przestaje działać</h2>
+<p>Najpierw bezpieczeństwo: większe odstępy, ograniczenie dopływu ruchu, informacja dla sąsiadów i kierownika. Po awarii radaru przechodzi się na separację pionową i proceduralną. Dlatego uczysz się jej, choć na co dzień używasz ekranu.</p>`,
+key: ['Powiedziałaś, zapisz.', 'OLDI: dane między ośrodkami. AFTN: depesze.', 'Awaria: większe odstępy i mniej ruchu.'] },
+
+{ id: 'pen1', module: 'pen', title: 'Użytkownicy nieba i środowisko', min: 6, src: ['fis'], body: `
+<h2>Kto lata w Twoim sektorze</h2>
+<ul><li><strong>Linie lotnicze:</strong> liczy się czas i paliwo.</li><li><strong>Biznes i air taxi:</strong> nietypowe trasy, dużo zmian.</li><li><strong>General aviation:</strong> różne doświadczenie, często VFR. Mów wolniej i prościej.</li><li><strong>Szkoły:</strong> uczeń może nie zrozumieć za pierwszym razem.</li><li><strong>Wojsko:</strong> GAT według zasad cywilnych, OAT według własnych.</li><li><strong>Ratownictwo, policja, loty państwowe:</strong> pierwszeństwo.</li><li><strong>Bezzałogowce:</strong> coraz częściej, w wyznaczonych strefach.</li></ul>
+<h2>Elastyczne użytkowanie przestrzeni</h2>
+<p>Przestrzeń nie należy na stałe do cywilów ani wojska. Strefy, takie jak TSA i TRA, włącza się na zaplanowany czas. Przez aktywną TRA można przelecieć za wcześniejszą zgodą, a TSA trzeba ominąć.</p>
+<h2>Środowisko</h2>
+<ul><li><strong>CDO i CCO:</strong> ciągłe zniżanie i wznoszenie, mniej paliwa i hałasu.</li><li><strong>Trasy antyhałasowe:</strong> omijają zabudowę.</li><li><strong>Skróty:</strong> „direct” oszczędza paliwo, o ile nie psuje pracy następnemu sektorowi.</li></ul>
+<p>Kolejność jest stała: bezpieczeństwo, potem płynność, a dopiero potem paliwo i hałas.</p>`,
+key: ['Dopasuj tempo mówienia do pilota.', 'TRA można przeciąć za zgodą, TSA się omija.', 'Bezpieczeństwo, płynność, środowisko, w tej kolejności.'] },
+
+{ id: 'adc1', module: 'adc', title: 'Lotnisko: drogi, światła, znaki', min: 9, src: ['atco'], body: `
+<p>Od tego miejsca wchodzisz w szkolenie do uprawnienia ADC, czyli kontroli lotniska.</p>
+<h2>Obszary</h2>
+<ul><li><strong>Pole manewrowe:</strong> drogi startowe i kołowania, bez płyt. Tu wjazd wymaga zgody wieży.</li><li><strong>Pole ruchu naziemnego:</strong> pole manewrowe i płyty.</li></ul>
+<h2>Oznaczenia dróg startowych</h2>
+<p>Numer to magnetyczny kierunek zaokrąglony do 10° i bez zera: 293° daje 29. Drugi koniec różni się o 18, czyli 11. Drogi równoległe mają litery L, C, R.</p>
+<h2>Światła</h2>
+${table(['Co', 'Kolor'], [['Krawędź drogi startowej', 'białe (na końcu żółte)'], ['Próg', 'zielone'], ['Koniec drogi startowej', 'czerwone'], ['Krawędź drogi kołowania', 'niebieskie'], ['Oś drogi kołowania', 'zielone'], ['Poprzeczka zatrzymania', 'czerwone']])}
+<p>Czerwonej poprzeczki nikt nie przejeżdża, nawet po głosowej zgodzie. Kontroler najpierw ją gasi.</p>
+<h2>PAPI</h2>
+<p>Cztery światła obok drogi. Dwa białe i dwa czerwone: na ścieżce. Cztery czerwone: za nisko. Cztery białe: za wysoko.</p>
+<h2>Znaki</h2>
+<ul><li><strong>Czerwone z białym napisem:</strong> nakaz, np. „29–11” przed drogą startową.</li><li><strong>Żółte na czarnym:</strong> gdzie jesteś.</li><li><strong>Czarne na żółtym:</strong> dokąd prowadzi droga.</li></ul>
+<h2>RVR i mała widzialność</h2>
+<p>Zasięg widzenia wzdłuż drogi mierzą transmisometry. Podaje się go, gdy widzialność lub RVR spada poniżej 1500 m. Procedury LVP chronią strefy ILS przed zakłóceniami od samolotów i pojazdów, więc odstępy rosną.</p>`,
+key: ['Pole manewrowe nie obejmuje płyt.', 'Drugi koniec drogi: ±18.', 'Czerwona poprzeczka: stop, zawsze.'] },
+
+{ id: 'adc2', module: 'adc', title: 'Praca wieży', min: 9, src: ['doc4444'], body: `
+<h2>Krąg nadlotniskowy</h2>
+${d('circuit')}
+<p>Krąg jest standardowo lewy. Meldunki „downwind”, „base” i „final” pozwalają budować kolejkę bez radaru.</p>
+<h2>Wybór drogi startowej</h2>
+<p>Zwykle ta, która jest najbliżej kierunku wiatru. Liczą się też długość drogi, pomoce do podejścia, hałas, słońce i ruch na lotnisku. Przy wietrze 320/12 lepsza jest 33 (10° różnicy) niż 29 (30°).</p>
+<h2>Typowa sekwencja odlotu</h2>
+<ol><li>Delivery: zezwolenie na lot.</li><li>Ground: wypychanie i kołowanie do punktu oczekiwania.</li><li>Tower: „line up and wait”, potem „cleared for take-off” z wiatrem.</li><li>Przekazanie do APP.</li></ol>
+<p class="rt"><span>LOT 3AB</span> <span>wind 280 degrees 8 knots</span> <span>runway 29</span> <span>cleared for take-off</span></p>
+<h2>Zgoda na lądowanie</h2>
+<p>Standardowo wydajesz ją, gdy poprzedni samolot zwolnił drogę albo gdy masz pewność, że zwolni ją, zanim następny przetnie próg i pozwalają na to przepisy jednostki.</p>
+<p>Jeśli nie zdąży: „Go around”. Drugi krąg to normalny manewr, a nie porażka.</p>
+<h2>Zgoda warunkowa</h2>
+<p class="rt"><span>LOT 3AB</span> <span>behind the landing Boeing 737</span> <span>line up runway 29 behind</span></p>
+<p>Warunek powtarza się na początku i na końcu, a oba samoloty muszą widzieć siebie nawzajem i być widoczne dla kontrolera.</p>
+<h2>Skanowanie drogi</h2>
+<p>Przed każdą zgodą na start, lądowanie, zajęcie lub przecięcie przebiegasz wzrokiem całą drogę i oba podejścia. Zawsze, nawet gdy „nikogo tam nie ma”.</p>`,
+key: ['Skan drogi przed każdą zgodą.', 'Zgoda warunkowa: „behind … behind”.', 'Nie zdąży? Go around.'] },
+
+{ id: 'adc3', module: 'adc', title: 'Sygnały świetlne i lot bez radia', min: 6, src: ['sera'], body: `
+<p>Lampa sygnalizacyjna to zapasowe radio wieży. Kierujesz wąski promień na konkretny samolot.</p>
+${table(['Sygnał', 'Samolot w locie', 'Samolot na ziemi'], [
+['Zielone ciągłe', 'możesz lądować', 'możesz startować'], ['Czerwone ciągłe', 'ustąp i krąż dalej', 'zatrzymaj się'], ['Zielone błyski', 'wróć do lądowania', 'możesz kołować'], ['Czerwone błyski', 'lotnisko niebezpieczne, nie ląduj', 'opuść używaną drogę startową'], ['Białe błyski', 'wyląduj tutaj i kołuj na płytę', 'wróć do punktu wyjścia']])}
+<p>Zielone błyski nie są zgodą na lądowanie. Po nich dopiero przychodzi zielone ciągłe.</p>
+<h2>Pojazdy</h2>
+<ul><li>Zielone błyski: możesz przejechać.</li><li>Czerwone ciągłe: stój.</li><li>Czerwone błyski: zjedź z pola wzlotów i uważaj na samoloty.</li><li>Białe błyski: opuść pole manewrowe.</li></ul>
+<h2>Jak pilot potwierdza</h2>
+<ul><li>W dzień w locie: przechyla skrzydła. Nie robi tego po trzecim i czwartym zakręcie.</li><li>W dzień na ziemi: rusza lotkami lub sterem kierunku.</li><li>W nocy: dwa razy błyska światłami lądowania.</li></ul>
+<h2>Kod 7600</h2>
+<p>Sprawdź najpierw, czy pilot Cię słyszy: „If you read, squawk ident” albo „turn left heading…”. Jeśli reaguje, prowadzisz go dalej, bo zepsuty jest tylko nadajnik. Jeśli nie, chronisz jego przewidywaną trasę i uprzedzasz następne organy.</p>`,
+key: ['Ciągłe zielone: ląduj lub startuj.', 'Zielone błyski: jeszcze nie teraz.', 'Najpierw sprawdź, czy pilot słyszy.'] },
+
+{ id: 'adc4', module: 'adc', title: 'Sytuacje awaryjne', min: 9, src: ['sera'], body: `
+<h2>Dwa słowa</h2>
+<ul><li><strong>MAYDAY</strong> (×3): poważne i bezpośrednie zagrożenie, potrzebna natychmiastowa pomoc.</li><li><strong>PAN PAN</strong> (×3): sytuacja pilna, bez potrzeby natychmiastowej pomocy.</li></ul>
+<h2>Reguła ASSIST</h2>
+${table(['Litera', 'Co robisz'], [
+['A – acknowledge', 'potwierdzasz, upewniasz się, że rozumiesz problem i że kod jest ustawiony'], ['S – separate', 'zapewniasz i utrzymujesz separację'], ['S – silence', 'uciszasz częstotliwość lub przenosisz resztę ruchu'], ['I – inform', 'informujesz kierownika, sąsiadów i służby'], ['S – support', 'pomagasz załodze: lotnisko, pogoda, długość drogi'], ['T – time', 'dajesz załodze czas na pracę']])}
+<h2>Czego spodziewać się po samolocie</h2>
+${table(['Problem', 'Prawdopodobne zachowanie'], [
+['Awaria silnika', 'zejście z trasy, zniżanie, powrót lub lądowanie zapobiegawcze'], ['Dekompresja', 'szybkie zniżanie do około 10 000 ft, słabo zrozumiała mowa w masce'], ['Dym lub pożar', 'najbliższe lotnisko, jak najszybciej'], ['Hydraulika', 'większa prędkość lądowania, może zostać na drodze'], ['Zderzenie z ptakami', 'przerwany start lub powrót, kontrola drogi'], ['Mało paliwa', '„minimum fuel” to informacja, „MAYDAY FUEL” to niebezpieczeństwo']])}
+<h2>Pytania, gdy załoga ma chwilę</h2>
+<p>Zamiary, liczba osób na pokładzie, paliwo w minutach, materiały niebezpieczne. Pytasz raz i krótko.</p>
+<h2>Bezprawna ingerencja</h2>
+<p>Kod 7500 potwierdzasz dyskretnie: „Confirm squawking assigned code”. Nie rozmawiasz o tym otwarcie, spełniasz prośby lotu, zachowujesz duże odstępy i uruchamiasz procedury.</p>
+<h2>Wtargnięcie na drogę</h2>
+<p>Najpierw usuwasz zagrożenie: „go around” albo „stop immediately”, powtórzone. Dopiero potem ustalasz, co się stało.</p>`,
+key: ['ASSIST: potwierdź, separuj, ucisz, informuj, wspieraj, daj czas.', '„Minimum fuel” to nie awaria, „MAYDAY FUEL” tak.', 'Najpierw zagrożenie, potem wyjaśnianie.'] },
+];
+
+export const lessonById = new Map(LESSONS.map((l) => [l.id, l]));
