@@ -16,7 +16,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | KSEJ Speaking: 3 zadania, 6 kryteriów, sposób liczenia | procedura ULC, decyzja nr 1/2018 |
 | Teoria: przedmioty i próg 75% | rozporządzenie (UE) 2015/340 |
 | Teoria: 60 pytań, 75 minut, 4 odpowiedzi | założenie, brak publicznych danych |
-| Separacje, wake, sygnały świetlne, światła i znaki, readback, fazy alarmowe, SSR | porównane z tekstami ICAO: Doc 4444 (zmiana 13), załączniki 2, 3, 10, 11 i 14, stan na 31.12.2026 |
+| Separacje, wake, sygnały świetlne, światła i znaki, readback, fazy alarmowe, SSR | porównane z tekstami ICAO: Doc 4444 (zmiana 13), załączniki 2, 3, 10, 11 i 14, w wersjach z tabeli niżej |
 | Zniżanie do około 10 000 ft po dekompresji | praktyka; ICAO nie podaje poziomu docelowego, próg tlenowy 700 hPa jest w załączniku 6, cz. I, pkt 4.3.9; sprawdzone też w Doc 4444 i Doc 8168, tomy I i III |
 | Kody METAR: FG, BR, HZ, FEW–OVC, CAVOK, wiatr | porównane z PANS-MET (Doc 10157, wydanie 1 z 2025 r.) |
 | Reguła ASSIST | porównana z EUROCONTROL European Action Plan for Air Ground Communications Safety (2006), s. 31 |
@@ -36,6 +36,19 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | APW | nie ma w sprawdzonych tekstach ICAO; porównane z EUROCONTROL-GUID-161, część I |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
+
+### Wersje tekstów ICAO
+
+Porównano z tekstami, które 31.12.2026 udostępniał szwajcarski urząd lotnictwa (BAZL). ICAO wydało już nowsze zmiany, ale są płatne i ich treści nie sprawdzono.
+
+| Dokument | Użyta wersja | Najnowsza według katalogu ICAO |
+|---|---|---|
+| Załącznik 6, część I | wyd. 12, zmiana 50 | zmiana 51 (2026) |
+| Doc 8168, tom I | wyd. 6, zmiana 11 | zmiana 12 (26.11.2026) |
+| Doc 8168, tom III | wyd. 1, zmiana 3 | zmiana 4 (26.11.2026) |
+| Doc 4444 | wyd. 16, zmiana 13 | zmiana 14 (26.11.2026) |
+
+W 2026 roku wyszły też zmiany do załączników 2 i 11 oraz szóste wydanie załącznika 10, tom IV.
 
 Projekt nie jest powiązany z PAŻP, ULC ani EUROCONTROL.
 
