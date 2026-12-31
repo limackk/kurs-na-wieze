@@ -30,6 +30,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Transponder, Mode C, CPDLC, nagrania, awarie radaru i radia, MSAW | porównane z ICAO Doc 4444 (pkt 8.5, 8.8, 12.4.3, 14.3 i 15.7) i załącznikiem 11 (pkt 6.1.1) |
 | Hałas a wybór drogi startowej, współpraca z wojskiem i przewoźnikami | porównane z ICAO Doc 4444 (pkt 7.2) i załącznikiem 11 (pkt 2.17 i 2.18) |
 | Prawo: uprawnienia kontrolera, klasy przestrzeni, pierwszeństwo, plan lotu, minima | rozporządzenia (UE) 2015/340 (tekst z 24.09.2026) i 923/2012 (SERA, tekst z 1.05.2025) |
+| Praca wieży: kolejność, wolna droga, kołowanie, pojazdy; światła i oznaczenia dróg | porównane z ICAO Doc 4444 (rozdział 7) i załącznikiem 14, tom I |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 

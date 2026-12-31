@@ -398,24 +398,24 @@ key: ['Powiedziałaś, zapisz.', 'OLDI: dane między ośrodkami. AFTN: depesze.'
 <ul><li><strong>Zarządzający lotniskiem</strong> odpowiada za stan dróg, odśnieżanie i usuwanie przedmiotów. Ty wstrzymujesz ruch i wpuszczasz pojazdy.</li><li><strong>Linie lotnicze</strong> mogą prosić o informacje o swoich lotach. Załodze krótko podajesz powód i długość opóźnienia.</li><li><strong>Wojsko</strong> dostaje dane o lotach cywilnych, żeby nie musiało ich przechwytywać.</li><li><strong>Media</strong> odsyłasz do rzecznika.</li></ul>`,
 key: ['Dopasuj tempo mówienia do pilota.', 'TRA można przeciąć za zgodą, TSA się omija.', 'Bezpieczeństwo, płynność, środowisko, w tej kolejności.'] },
 
-{ id: 'adc1', module: 'adc', title: 'Lotnisko: drogi, światła, znaki', min: 9, src: ['atco', 'icao'], body: `
+{ id: 'adc1', module: 'adc', title: 'Lotnisko: drogi, światła, znaki', min: 10, src: ['atco', 'icao'], body: `
 <p>Od tego miejsca wchodzisz w szkolenie do uprawnienia ADC, czyli kontroli lotniska.</p>
 <h2>Obszary</h2>
 <ul><li><strong>Pole manewrowe:</strong> drogi startowe i kołowania, bez płyt. Tu wjazd wymaga zgody wieży.</li><li><strong>Pole ruchu naziemnego:</strong> pole manewrowe i płyty.</li></ul>
 <h2>Oznaczenia dróg startowych</h2>
 <p>Numer to magnetyczny kierunek zaokrąglony do 10° i bez ostatniego zera: 293° daje 29, a 52° daje 05. Drugi koniec różni się o 18, czyli 11. Drogi równoległe mają litery L, C, R.</p>
 <h2>Światła</h2>
-${table(['Co', 'Kolor'], [['Krawędź drogi startowej', 'białe (na końcu żółte)'], ['Próg', 'zielone'], ['Koniec drogi startowej', 'czerwone'], ['Krawędź drogi kołowania', 'niebieskie'], ['Oś drogi kołowania', 'zielone'], ['Poprzeczka zatrzymania', 'czerwone']])}
+${table(['Co', 'Kolor'], [['Krawędź drogi startowej', 'białe (na końcu żółte)'], ['Próg', 'zielone'], ['Koniec drogi startowej', 'czerwone'], ['Oś drogi startowej', 'białe, od 900 m przed końcem na przemian z czerwonymi, ostatnie 300 m czerwone'], ['Krawędź drogi kołowania', 'niebieskie'], ['Oś drogi kołowania', 'zielone'], ['Poprzeczka zatrzymania', 'czerwone']])}
 <p>Czerwonej poprzeczki nikt nie przejeżdża, nawet po głosowej zgodzie. Kontroler najpierw ją gasi.</p>
 <h2>PAPI</h2>
-<p>Cztery światła obok drogi. Dwa białe i dwa czerwone: na ścieżce. Cztery czerwone: za nisko. Cztery białe: za wysoko.</p>
+<p>Cztery światła obok drogi. Dwa białe i dwa czerwone: na ścieżce. Cztery czerwone: za nisko. Cztery białe: za wysoko. Trzy białe i jedno czerwone: trochę za wysoko, a odwrotnie: trochę za nisko.</p>
 <h2>Znaki</h2>
-<ul><li><strong>Czerwone z białym napisem:</strong> nakaz, np. „29–11” przed drogą startową.</li><li><strong>Żółte na czarnym:</strong> gdzie jesteś.</li><li><strong>Czarne na żółtym:</strong> dokąd prowadzi droga.</li></ul>
+<ul><li><strong>Czerwone z białym napisem:</strong> nakaz, np. „29–11” przed drogą startową.</li><li><strong>Żółte na czarnym:</strong> gdzie jesteś.</li><li><strong>Czarne na żółtym:</strong> dokąd prowadzi droga.</li><li><strong>Biały X na drodze startowej:</strong> droga zamknięta.</li></ul>
 <h2>RVR i mała widzialność</h2>
 <p>Zasięg widzenia wzdłuż drogi mierzą transmisometry. Podaje się go, gdy widzialność lub RVR spada poniżej 1500 m. Procedury LVP chronią strefy ILS przed zakłóceniami od samolotów i pojazdów, więc odstępy rosną.</p>`,
 key: ['Pole manewrowe nie obejmuje płyt.', 'Drugi koniec drogi: ±18.', 'Czerwona poprzeczka: stop, zawsze.'] },
 
-{ id: 'adc2', module: 'adc', title: 'Praca wieży', min: 10, src: ['doc4444', 'icao'], body: `
+{ id: 'adc2', module: 'adc', title: 'Praca wieży', min: 13, src: ['doc4444', 'icao'], body: `
 <h2>Krąg nadlotniskowy</h2>
 ${d('circuit')}
 <p>Krąg jest standardowo lewy. Meldunki „downwind”, „base” i „final” pozwalają budować kolejkę bez radaru.</p>
@@ -424,6 +424,12 @@ ${d('circuit')}
 <h2>Typowa sekwencja odlotu</h2>
 <ol><li>Delivery: zezwolenie na lot.</li><li>Ground: wypychanie i kołowanie do punktu oczekiwania.</li><li>Tower: „line up and wait”, potem „cleared for take-off” z wiatrem.</li><li>Przekazanie do APP.</li></ol>
 <p class="rt"><span>LOT 3AB</span> <span>wind 280 degrees 8 knots</span> <span>runway 29</span> <span>cleared for take-off</span></p>
+<h2>Kto pierwszy</h2>
+<ul><li>Lądujący ma zwykle pierwszeństwo przed startującym.</li><li>Odloty idą w kolejności gotowości. Zmieniasz ją, gdy skraca to łączne opóźnienie.</li><li>Pierwszeństwo do lądowania mają samoloty z awarią, z chorymi na pokładzie i w akcji ratowniczej.</li></ul>
+<h2>Kiedy droga jest wolna do startu</h2>
+<p>Poprzedni odlatujący minął koniec drogi lub zaczął zakręt, a lądujący ją zwolnił. Samolot zwolnił drogę dopiero wtedy, gdy cały minął miejsce oczekiwania. Osobno sprawdzasz ślad aerodynamiczny.</p>
+<h2>Kołowanie</h2>
+<p>Gdy trasa przecina drogę startową, mówisz wprost: „cross runway 29” albo „hold short of runway 29”. Pilot, który się zgubił, zatrzymuje się i zgłasza to. Jeśli stoi na drodze startowej, najpierw z niej zjeżdża.</p>
 <h2>Zgoda na lądowanie</h2>
 <p>Doc 4444 stawia dwa warunki. Poprzedni lądujący przeciął już próg, a Ty masz uzasadnioną pewność, że droga będzie wolna, zanim następny samolot doleci do progu. Instrukcja jednostki może wymagać więcej, np. całkowicie wolnej drogi.</p>
 <p>Jeśli nie zdąży: „Go around”. Drugi krąg to normalny manewr, a nie porażka.</p>
@@ -437,13 +443,13 @@ ${d('circuit')}
 <p>Przed każdą zgodą na start, lądowanie, zajęcie lub przecięcie przebiegasz wzrokiem całą drogę i oba podejścia. Zawsze, nawet gdy „nikogo tam nie ma”.</p>`,
 key: ['Skan drogi przed każdą zgodą.', 'Zgoda warunkowa: „behind … behind”.', 'Nie zdąży? Go around.'] },
 
-{ id: 'adc3', module: 'adc', title: 'Sygnały świetlne i lot bez radia', min: 6, src: ['sera', 'icao'], body: `
+{ id: 'adc3', module: 'adc', title: 'Sygnały świetlne i lot bez radia', min: 7, src: ['sera', 'icao'], body: `
 <p>Lampa sygnalizacyjna to zapasowe radio wieży. Kierujesz wąski promień na konkretny samolot.</p>
 ${table(['Sygnał', 'Samolot w locie', 'Samolot na ziemi'], [
 ['Zielone ciągłe', 'możesz lądować', 'możesz startować'], ['Czerwone ciągłe', 'ustąp i krąż dalej', 'zatrzymaj się'], ['Zielone błyski', 'wróć do lądowania', 'możesz kołować'], ['Czerwone błyski', 'lotnisko niebezpieczne, nie ląduj', 'opuść używaną drogę startową'], ['Białe błyski', 'wyląduj tutaj i kołuj na płytę', 'wróć do punktu wyjścia']])}
 <p>Zielone błyski nie są zgodą na lądowanie. Po nich dopiero przychodzi zielone ciągłe.</p>
 <h2>Pojazdy</h2>
-<ul><li>Zielone błyski: możesz przeciąć pole wzlotów lub wjechać na drogę kołowania.</li><li>Czerwone ciągłe: stój.</li><li>Czerwone błyski: zjedź z pola wzlotów lub drogi kołowania i uważaj na samoloty.</li><li>Białe błyski: opuść pole manewrowe zgodnie z lokalnymi zasadami.</li></ul>
+<ul><li>Zielone błyski: możesz przeciąć pole wzlotów lub wjechać na drogę kołowania.</li><li>Czerwone ciągłe: stój.</li><li>Czerwone błyski: zjedź z pola wzlotów lub drogi kołowania i uważaj na samoloty.</li><li>Białe błyski: opuść pole manewrowe zgodnie z lokalnymi zasadami.</li><li>Migają światła drogi startowej lub kołowania: zjedź z drogi startowej i patrz na wieżę.</li></ul>
 <h2>Jak pilot potwierdza</h2>
 <ul><li>W dzień w locie: przechyla skrzydła. Nie robi tego po trzecim i czwartym zakręcie.</li><li>W dzień na ziemi: rusza lotkami lub sterem kierunku.</li><li>W nocy: dwa razy błyska światłami lądowania, a gdy ich nie ma, nawigacyjnymi.</li></ul>
 <h2>Kod 7600</h2>
