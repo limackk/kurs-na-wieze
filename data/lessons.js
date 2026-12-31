@@ -147,7 +147,7 @@ ${table(['Leci pierwszy', 'Leci za nim', 'Odległość', 'Start z tego samego mi
 <p>Podstawowa zasada brzmi: jedna droga startowa, jeden użytkownik. Zmniejszone minima są możliwe tylko w określonych warunkach.</p>`,
 key: ['1000 ft lub 5 NM (3 NM przy lotnisku).', 'HEAVY przed MEDIUM 5 NM, przed LIGHT 6 NM.', 'Najpierw zapewnij nową separację, dopiero potem oddaj starą.'] },
 
-{ id: 'atm4', module: 'atm', title: 'Radiotelefonia', min: 10, src: ['sera', 'icao'], body: `
+{ id: 'atm4', module: 'atm', title: 'Radiotelefonia', min: 13, src: ['sera', 'doc4444', 'icao'], body: `
 <p>Na częstotliwości mówi jedna osoba naraz. Dlatego wiadomości są krótkie, w stałej kolejności i ze stałych słów.</p>
 <h2>Budowa wiadomości</h2>
 <p class="rt"><span>LOT 3AB</span> <span>descend to altitude 4000 feet</span> <span>QNH 1015</span></p>
@@ -159,7 +159,13 @@ key: ['1000 ft lub 5 NM (3 NM przy lotnisku).', 'HEAVY przed MEDIUM 5 NM, przed 
 <h2>Liczby</h2>
 ${table(['Zapis', 'Jak mówimy'], [['kurs 090', 'heading zero niner zero'], ['FL180', 'flight level one eight zero'], ['FL200', 'flight level two hundred'], ['4000 ft', 'four thousand feet'], ['118,305', 'one one eight decimal three zero five'], ['QNH 1000', 'QNH one thousand'], ['squawk 2647', 'squawk two six four seven']])}
 <h2>Słowa, których nie wolno mylić</h2>
-<ul><li><strong>ROGER</strong>: odebrałem. To nie jest zgoda ani odpowiedź „tak”.</li><li><strong>WILCO</strong>: zrozumiałem i wykonam.</li><li><strong>AFFIRM / NEGATIVE</strong>: tak / nie.</li><li><strong>STANDBY</strong>: czekaj.</li><li><strong>APPROVED / UNABLE</strong>: zgoda / nie mogę.</li><li><strong>TAKE-OFF</strong>: tylko przy samej zgodzie na start lub jej odwołaniu. Poza tym „departure”.</li></ul>`,
+<ul><li><strong>ROGER</strong>: odebrałem. To nie jest zgoda ani odpowiedź „tak”.</li><li><strong>WILCO</strong>: zrozumiałem i wykonam.</li><li><strong>AFFIRM / NEGATIVE</strong>: tak / nie.</li><li><strong>STANDBY</strong>: czekaj.</li><li><strong>APPROVED / UNABLE</strong>: zgoda / nie mogę.</li><li><strong>TAKE-OFF</strong>: tylko przy samej zgodzie na start lub jej odwołaniu. Poza tym „departure”.</li><li><strong>CONTACT / MONITOR</strong>: zgłoś się / tylko słuchaj.</li><li><strong>SAY AGAIN / READ BACK</strong>: powtórz swoją wiadomość / powtórz moją wiadomość.</li><li><strong>CORRECTION / DISREGARD</strong>: pomyłka, poprawnie jest… / zignoruj.</li></ul>
+<h2>Zatrzymanie startu</h2>
+<ul><li>Samolot jeszcze stoi: „hold position, cancel take-off, I say again, cancel take-off”, a potem powód.</li><li>Samolot już się rozpędza: „stop immediately”, powtórzone ze znakiem wywoławczym.</li></ul>
+<h2>Pojazdy</h2>
+<p>Z kierowcami na polu manewrowym rozmawiasz tymi samymi zwrotami co z pilotami. Jedyna różnica: zamiast „taxi” mówisz „proceed”.</p>
+<h2>Czytelność</h2>
+<p>Na pytanie „how do you read” odpowiada się w skali od 1 do 5: 1 nieczytelna, 2 czytelna chwilami, 3 czytelna z trudem, 4 czytelna, 5 doskonale czytelna.</p>`,
 key: ['Zgoda, readback, hearback, poprawka.', 'Cyfry osobno. Równe setki i tysiące jako hundred i thousand.', 'ROGER nie znaczy „tak”.'] },
 
 { id: 'atm5', module: 'atm', title: 'Zezwolenia i koordynacja', min: 8, src: ['sera', 'icao'], body: `
@@ -320,7 +326,9 @@ key: ['Słuchaj liczb, jakbyś ich nie znała.', 'Stanowisko przekazujesz wedłu
 <h2>Inne środki</h2>
 ${table(['Środek', 'Do czego'], [['HF', 'oceany i tereny bez VHF'], ['UHF', 'lotnictwo wojskowe'], ['CPDLC', 'depesze tekstowe między kontrolerem a pilotem, wysoko nad Europą'], ['Telefon operacyjny', 'koordynacja między stanowiskami, zawsze nagrywana'], ['VDF', 'namiar na nadającą radiostację'], ['ATIS', 'nagrana lub cyfrowa informacja lotniskowa, oznaczana literą']])}
 <h2>Dobre nawyki</h2>
-<ul><li>Posłuchaj, zanim naciśniesz przycisk. Zacznij mówić chwilę po naciśnięciu.</li><li>Stałe tempo, około 100 słów na minutę.</li><li>Nie łącz wielu poleceń. Trzy liczby w jednej wiadomości to granica.</li><li>Gdy dwie osoby nadały naraz, powiedz to i poproś o powtórzenie po kolei.</li></ul>
+<ul><li>Posłuchaj, zanim naciśniesz przycisk. Zacznij mówić chwilę po naciśnięciu.</li><li>Stałe tempo, najwyżej 100 słów na minutę.</li><li>Nie łącz wielu poleceń. Trzy liczby w jednej wiadomości to granica.</li><li>Gdy dwie osoby nadały naraz, powiedz to i poproś o powtórzenie po kolei.</li></ul>
+<h2>Nadawanie na ślepo</h2>
+<p>Załoga, która nie może nawiązać łączności albo nie słyszy odpowiedzi, mówi „transmitting blind” i podaje, co zamierza zrobić. Ty możesz ją słyszeć, choć ona nie słyszy ciebie.</p>
 <h2>Zablokowana częstotliwość</h2>
 <p>Ktoś trzyma przycisk nadawania. Próbujesz innej radiostacji lub częstotliwości zapasowej, 121,5 i sąsiednich sektorów, a ruch, którego nie możesz przestawić, chroni separacja zaplanowana wcześniej.</p>`,
 key: ['VHF: 118–137 MHz, zasięg wzrokowy.', 'Alarmowa: 121,500.', 'Najwyżej trzy liczby w jednej wiadomości.'] },
