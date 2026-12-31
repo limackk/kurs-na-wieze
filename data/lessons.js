@@ -265,7 +265,7 @@ key: ['VOR: radial. DME: odległość skośna. ILS: oś i ścieżka.', '300 ft n
 <p>3° na sekundę, czyli pełne koło w 2 minuty. Przy dużej prędkości samoloty skręcają wolniej, więc konflikt trzeba rozwiązywać wcześniej.</p>`,
 key: ['Przeciągnięcie to kwestia kąta, a nie prędkości.', 'Zwolnij albo zniż się, rzadko jedno i drugie naraz.', 'Zakręt standardowy: 3° na sekundę.'] },
 
-{ id: 'acft2', module: 'acft', title: 'Typy, kategorie i przyrządy', min: 9, src: ['doc4444', 'icao', 'airops'], body: `
+{ id: 'acft2', module: 'acft', title: 'Typy, kategorie i przyrządy', min: 9, src: ['doc4444', 'icao', 'doc8168'], body: `
 <h2>Kategorie turbulencji w śladzie</h2>
 ${table(['Kategoria', 'Masa startowa (MTOW)', 'Przykłady'], [['LIGHT (L)', 'do 7000 kg', 'C172, DA42'], ['MEDIUM (M)', 'ponad 7000 i poniżej 136 000 kg', 'A320, B738, E190, AT76'], ['HEAVY (H)', '136 000 kg i więcej', 'B77W, B788, A333'], ['SUPER (J)', 'według Doc 8643', 'A388']])}
 <h2>Kategorie podejścia</h2>
