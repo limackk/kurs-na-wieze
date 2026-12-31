@@ -235,7 +235,7 @@ ${table(['Grupa', 'Znaczenie'], [
 <p class="note">Wiatr w METAR podaje się względem północy geograficznej. Wieża podaje go względem magnetycznej, tak jak oznaczenia dróg startowych.</p>`,
 key: ['Wiatr: skąd wieje, w węzłach.', 'Wysokość chmur w setkach stóp.', 'METAR to teraźniejszość, TAF to prognoza.'] },
 
-{ id: 'nav1', module: 'nav', title: 'Kurs, wiatr i rachunek w głowie', min: 10, src: ['atco'], body: `
+{ id: 'nav1', module: 'nav', title: 'Kurs, wiatr i rachunek w głowie', min: 11, src: ['atco'], body: `
 <h2>Jednostki</h2>
 <ul><li>1 NM = 1852 m, czyli jedna minuta szerokości geograficznej.</li><li>1 węzeł (kt) = 1 NM na godzinę.</li><li>1 ft = 0,3048 m.</li></ul>
 <h2>Cztery prędkości</h2>
@@ -243,21 +243,23 @@ key: ['Wiatr: skąd wieje, w węzłach.', 'Wysokość chmur w setkach stóp.', '
 <h2>Rachunek kontrolera</h2>
 ${table(['GS', 'Mil na minutę'], [['120 kt', '2'], ['180 kt', '3'], ['240 kt', '4'], ['300 kt', '5'], ['360 kt', '6'], ['420 kt', '7'], ['480 kt', '8']])}
 <p>Samolot z GS 420 ma 35 NM do punktu: 35 ÷ 7 = 5 minut. Ćwicz to codziennie. Pojawia się i w selekcji, i przy pracy.</p>
+<ul><li><strong>Doganianie:</strong> liczy się różnica prędkości. 480 za 420 to 60 kt, czyli 1 NM na minutę.</li><li><strong>Lot na wprost:</strong> prędkości się dodają. 480 i 420 to 900 kt, czyli 15 NM na minutę.</li><li><strong>Wznoszenie:</strong> najpierw minuty (różnica wysokości ÷ ft/min), potem mile (minuty × mile na minutę).</li></ul>
 <h2>Wiatr</h2>
 <p>Wiatr boczny znosi samolot. Pilot skręca nos <strong>pod wiatr</strong>, żeby utrzymać linię drogi. Dlatego heading (gdzie patrzy nos) i track (gdzie samolot naprawdę leci) to różne wartości.</p>
 <h2>Kursy</h2>
-<ul><li>Przeciwny: do 180° dodaj 180, powyżej odejmij.</li><li>Północ geograficzna i magnetyczna różnią się o deklinację. Wschodnią odejmujesz od kursu geograficznego, żeby dostać magnetyczny.</li></ul>
+<ul><li>Przeciwny: do 180° dodaj 180, powyżej odejmij.</li><li>Północ geograficzna i magnetyczna różnią się o deklinację. Wschodnią odejmujesz od kursu geograficznego, żeby dostać magnetyczny, a zachodnią dodajesz.</li></ul>
 <h2>Zegar</h2>
 ${d('clock')}
 <p>Informację o ruchu podajesz względem lotu samolotu: „Traffic, two o’clock, five miles, crossing right to left, flight level one one zero”.</p>`,
 key: ['GS ÷ 60 = mile na minutę.', 'Nos pod wiatr.', 'Zegar liczysz od nosa samolotu, a nie od północy.'] },
 
-{ id: 'nav2', module: 'nav', title: 'Pomoce nawigacyjne, ILS i PBN', min: 9, src: ['atco', 'icao'], body: `
+{ id: 'nav2', module: 'nav', title: 'Pomoce nawigacyjne, ILS i PBN', min: 10, src: ['atco', 'icao', 'doc4444'], body: `
 ${table(['Pomoc', 'Co daje', 'Zakres'], [['NDB', 'kierunek do stacji (przez ADF)', 'LF/MF'], ['VOR', 'radial, czyli namiar od stacji', 'VHF'], ['DME', 'odległość skośną', 'UHF'], ['ILS', 'prowadzenie do drogi startowej', 'VHF i UHF'], ['GNSS', 'pozycję, prędkość i czas', 'satelity']])}
+<p>Radial liczy się od stacji: na radialu 090 samolot jest na wschód od niej, bez względu na kurs. Nad samą stacją DME pokazuje wysokość w milach, a nie zero.</p>
 <h2>ILS</h2>
 <p><strong>Localizer</strong> prowadzi w osi drogi, <strong>glide path</strong> po ścieżce, zwykle 3°. Kontroler wektoruje tak, żeby samolot przeciął localizer pod kątem do 45° i poniżej ścieżki.</p>
 <h2>Dwie reguły na 3°</h2>
-<ul><li>Wysokość nad progiem ≈ odległość × 300 ft. Na 8 NM to 2400 ft.</li><li>Prędkość zniżania ≈ GS × 5. Przy 140 kt to 700 ft/min.</li></ul>
+<ul><li>Wysokość nad progiem ≈ odległość × 300 ft. Na 8 NM to 2400 ft. Odwrotnie: zniżenie o 12 000 ft wymaga 40 NM.</li><li>Prędkość zniżania ≈ GS × 5. Przy 140 kt to 700 ft/min.</li></ul>
 <h2>Kategorie podejścia precyzyjnego</h2>
 <p>CAT I: decyzja nie niżej niż 200 ft, RVR co najmniej 550 m. CAT II i III pozwalają lądować przy gorszej widzialności, ale wymagają wyposażenia, przeszkolonej załogi i procedur LVP na lotnisku.</p>
 <h2>GNSS i PBN</h2>
