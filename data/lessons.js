@@ -268,13 +268,15 @@ ${table(['Pomoc', 'Co daje', 'Zakres'], [['NDB', 'kierunek do stacji (przez ADF)
 <p>Zakłócenia GNSS zdarzają się coraz częściej. Pilot zgłasza „GPS jamming”, a kontroler ma wtedy gotowe wektorowanie lub pomoce naziemne.</p>`,
 key: ['VOR: radial. DME: odległość skośna. ILS: oś i ścieżka.', '300 ft na milę i GS × 5.', 'RNP = RNAV z samokontrolą i alarmem.'] },
 
-{ id: 'acft1', module: 'acft', title: 'Jak lata samolot', min: 8, src: ['atco'], body: `
+{ id: 'acft1', module: 'acft', title: 'Jak lata samolot', min: 10, src: ['atco', 'doc4444'], body: `
 <h2>Cztery siły</h2>
 <p>W locie poziomym siła nośna równoważy ciężar, a ciąg opór. Siła nośna rośnie z kwadratem prędkości i z kątem natarcia, ale tylko do kąta krytycznego. Po jego przekroczeniu skrzydło się <strong>przeciąga</strong>, niezależnie od prędkości.</p>
 <h2>Sterowanie</h2>
 <ul><li>Lotki: przechylenie, czyli zakręt.</li><li>Ster wysokości: pochylenie.</li><li>Ster kierunku: odchylenie.</li><li>Klapy i sloty: większa siła nośna przy małej prędkości.</li><li>Hamulce aerodynamiczne: szybsze zniżanie lub zwalnianie.</li></ul>
 <h2>Czego nie poprosisz</h2>
 <ul><li><strong>Zniż się i zwolnij jednocześnie.</strong> Odrzutowiec zwykle zrobi dobrze tylko jedno. Podaj kolejność: „reduce speed, then descend”.</li><li><strong>Zwolnij do 160 kt na 20 NM.</strong> Za wcześnie na klapy i podwozie.</li><li><strong>Wznoś się 3000 ft/min na FL370</strong> pełnym samolotem. Blisko pułapu zapas ciągu jest mały.</li></ul>
+<h2>Jak sterować prędkością</h2>
+<ul><li>Na FL250 i wyżej podajesz liczbę Macha w krokach po 0,01. Niżej podajesz IAS w krokach po 10 kt.</li><li>„Minimum clean speed” to najmniejsza prędkość bez klap, hamulców aerodynamicznych i podwozia. Dla odrzutowców to zwykle blisko 220 kt.</li><li>Na podejściu pośrednim i końcowym zmieniasz prędkość najwyżej o 20 kt.</li><li>Od 4 NM przed progiem i w holdingu nie sterujesz prędkością.</li><li>Przy tej samej IAS samolot lecący niżej ma mniejszą TAS. Podczas zniżania drugi samolot dogania więc pierwszy.</li></ul>
 <h2>Start i lądowanie</h2>
 <p>Rozbieg wydłużają: duża masa, wysoka temperatura, wysoko położone lotnisko, wiatr tylny, mokra nawierzchnia i droga pod górę. Pod wiatr samolot osiąga potrzebną prędkość powietrzną szybciej.</p>
 <h2>Zakręt standardowy</h2>
@@ -286,11 +288,11 @@ key: ['Przeciągnięcie to kwestia kąta, a nie prędkości.', 'Zwolnij albo zni
 ${table(['Kategoria', 'Masa startowa (MTOW)', 'Przykłady'], [['LIGHT (L)', 'do 7000 kg', 'C172, DA42'], ['MEDIUM (M)', 'ponad 7000 i poniżej 136 000 kg', 'A320, B738, E190, AT76'], ['HEAVY (H)', '136 000 kg i więcej', 'B77W, B788, A333'], ['SUPER (J)', 'według Doc 8643', 'A388']])}
 <h2>Kategorie podejścia</h2>
 ${table(['Kat.', 'Prędkość nad progiem'], [['A', 'poniżej 91 kt'], ['B', '91–120 kt'], ['C', '121–140 kt'], ['D', '141–165 kt'], ['E', '166–210 kt']])}
-<p>To dwie niezależne klasyfikacje. Pierwsza decyduje o odstępach, druga o minimach i promieniach zakrętów w procedurach.</p>
+<p>To dwie niezależne klasyfikacje. Liczy się typ samolotu, a nie jego masa danego dnia. Pierwsza decyduje o odstępach, druga o minimach i promieniach zakrętów w procedurach.</p>
 <h2>Napęd a sekwencja</h2>
 <ul><li><strong>Tłokowe:</strong> wolne, niskie, często VFR.</li><li><strong>Turbośmigłowe:</strong> np. ATR. Dobrze zwalniają i wznoszą się nisko, ale w przelocie są wolniejsze.</li><li><strong>Turbowentylatorowe:</strong> szybkie, najekonomiczniejsze wysoko, źle znoszą długi lot nisko.</li></ul>
 <h2>Przyrządy i ich awarie</h2>
-<ul><li>Prędkościomierz: ciśnienie całkowite (Pitot) i statyczne.</li><li>Wysokościomierz i wariometr: tylko statyczne.</li><li>Zablokowany Pitot oznacza „unreliable airspeed”. Pomagasz, podając GS i dając spokój.</li></ul>
+<ul><li>Prędkościomierz: ciśnienie całkowite (Pitot) i statyczne.</li><li>Wysokościomierz i wariometr: tylko statyczne. Gdy otwory statyczne się zatkają, wysokościomierz zamarza, a transponder może nadawać błędną wysokość.</li><li>Zablokowany Pitot oznacza „unreliable airspeed”. Pomagasz, podając GS i dając spokój.</li></ul>
 <h2>Dekompresja</h2>
 <p>Załoga zniża się szybko, zwykle do około 10 000 ft, czasem z zakrętem. Może nie zdążyć uprzedzić ani ustawić kodu 7700. Zwalniasz przestrzeń pod samolotem, informujesz pozostałych i podajesz minimalną wysokość lotu oraz QNH.</p>
 <p>Skąd 10 000 ft? ICAO nie wyznacza poziomu, do którego trzeba się zniżyć. Załącznik 6 wymaga jednak zapasu tlenu na czas, gdy ciśnienie w kabinie jest niższe niż 700 hPa, a to odpowiada około 10 000 ft. Nad górami samolot może zatrzymać się wyżej.</p>`,
