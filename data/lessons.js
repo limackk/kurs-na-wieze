@@ -129,7 +129,7 @@ ${table(['Nastawa', 'Co pokazuje', 'Nazwa'], [['QNH', 'wysokość nad poziomem m
 <p>Samolot leci z wyżu do niżu bez zmiany nastawy. Wysokościomierz pokazuje ciągle to samo, a samolot jest coraz niżej. Dlatego kontroler podaje QNH, a pilot zawsze je powtarza.</p>`,
 key: ['Polska: TA 6500 ft, TL FL80 lub FL90.', '1 hPa ≈ 30 ft.', 'Niższe QNH = poziomy lotu leżą niżej.'] },
 
-{ id: 'atm3', module: 'atm', title: 'Separacja', min: 11, src: ['doc4444', 'atsreg', 'icao'], body: `
+{ id: 'atm3', module: 'atm', title: 'Separacja', min: 12, src: ['doc4444', 'atsreg', 'icao'], body: `
 <p>Separacja to minimalna odległość, której nie wolno naruszyć. Wystarczy jeden jej rodzaj: pionowa <em>albo</em> pozioma. Gdy jedną się traci, druga musi już być zapewniona.</p>
 ${d('separation')}
 <h2>Pionowa</h2>
@@ -141,6 +141,7 @@ ${d('separation')}
 ${table(['Leci pierwszy', 'Leci za nim', 'Odległość', 'Start z tego samego miejsca'], [
 ['SUPER (A380)', 'HEAVY', '5 NM', '2 min'], ['SUPER', 'MEDIUM', '7 NM', '3 min'], ['SUPER', 'LIGHT', '8 NM', '3 min'],
 ['HEAVY', 'HEAVY', '4 NM', '–'], ['HEAVY', 'MEDIUM', '5 NM', '2 min'], ['HEAVY', 'LIGHT', '6 NM', '2 min'], ['MEDIUM', 'LIGHT', '5 NM', '2 min']])}
+<p>Odległość z tabeli obowiązuje, gdy samolot leci dokładnie za cięższym na tej samej wysokości lub mniej niż 1000 ft niżej, a także gdy oba używają tej samej drogi. Gdy minimum radarowe jest inne, liczy się większa wartość. Załoga HEAVY dodaje w pierwszej łączności słowo „heavy”, a załoga A380 „super”.</p>
 <p>Przy starcie następnego samolotu ze środkowej części drogi dodaje się minutę. Na niektórych lotniskach działa dokładniejszy podział RECAT-EU, dlatego w pracy zawsze obowiązuje instrukcja operacyjna jednostki.</p>
 <h2>Na lotnisku</h2>
 <p>Podstawowa zasada brzmi: jedna droga startowa, jeden użytkownik. Zmniejszone minima są możliwe tylko w określonych warunkach.</p>`,
@@ -380,7 +381,7 @@ ${table(['Co', 'Kolor'], [['Krawędź drogi startowej', 'białe (na końcu żó�
 <p>Zasięg widzenia wzdłuż drogi mierzą transmisometry. Podaje się go, gdy widzialność lub RVR spada poniżej 1500 m. Procedury LVP chronią strefy ILS przed zakłóceniami od samolotów i pojazdów, więc odstępy rosną.</p>`,
 key: ['Pole manewrowe nie obejmuje płyt.', 'Drugi koniec drogi: ±18.', 'Czerwona poprzeczka: stop, zawsze.'] },
 
-{ id: 'adc2', module: 'adc', title: 'Praca wieży', min: 9, src: ['doc4444', 'icao'], body: `
+{ id: 'adc2', module: 'adc', title: 'Praca wieży', min: 10, src: ['doc4444', 'icao'], body: `
 <h2>Krąg nadlotniskowy</h2>
 ${d('circuit')}
 <p>Krąg jest standardowo lewy. Meldunki „downwind”, „base” i „final” pozwalają budować kolejkę bez radaru.</p>
@@ -392,6 +393,9 @@ ${d('circuit')}
 <h2>Zgoda na lądowanie</h2>
 <p>Doc 4444 stawia dwa warunki. Poprzedni lądujący przeciął już próg, a Ty masz uzasadnioną pewność, że droga będzie wolna, zanim następny samolot doleci do progu. Instrukcja jednostki może wymagać więcej, np. całkowicie wolnej drogi.</p>
 <p>Jeśli nie zdąży: „Go around”. Drugi krąg to normalny manewr, a nie porażka.</p>
+<h2>Ślad za lądującym</h2>
+<p>Bez pomiaru odległości stosujesz czas. LIGHT ląduje najwcześniej 3 minuty za HEAVY lub MEDIUM, a 4 minuty za SUPER. MEDIUM ląduje 2 minuty za HEAVY i 3 minuty za SUPER, a HEAVY 2 minuty za SUPER.</p>
+<p>Wobec lotu VFR nie musisz stosować tych minimów, ale musisz ostrzec: „caution wake turbulence”. Za odstęp odpowiada wtedy pilot. Tak samo jest przy podejściu z widocznością, gdy załoga widzi poprzednika i dostała polecenie utrzymywania własnej separacji.</p>
 <h2>Zgoda warunkowa</h2>
 <p class="rt"><span>LOT 3AB</span> <span>behind the landing Boeing 737</span> <span>line up runway 29 behind</span></p>
 <p>Warunek powtarza się na początku i na końcu, a samolot, którego dotyczy, musi być widoczny i dla kontrolera, i dla pilota, który dostaje zgodę. Musi to być też pierwszy samolot, który przed nim przejedzie lub przeleci.</p>
