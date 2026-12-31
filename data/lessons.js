@@ -407,9 +407,9 @@ key: ['Ciągłe zielone: ląduj lub startuj.', 'Zielone błyski: jeszcze nie ter
 <h2>Dwa słowa</h2>
 <ul><li><strong>MAYDAY</strong> (×3): poważne i bezpośrednie zagrożenie, potrzebna natychmiastowa pomoc.</li><li><strong>PAN PAN</strong> (×3): sytuacja pilna, bez potrzeby natychmiastowej pomocy.</li></ul>
 <h2>Reguła ASSIST</h2>
-<p>To ściągawka stosowana przez europejskie służby, a nie przepis ICAO.</p>
+<p>To ściągawka, którą EUROCONTROL proponuje kontrolerom, a nie przepis ICAO. Twoja jednostka może mieć własną listę kontrolną.</p>
 ${table(['Litera', 'Co robisz'], [
-['A – acknowledge', 'potwierdzasz, upewniasz się, że rozumiesz problem i że kod jest ustawiony'], ['S – separate', 'zapewniasz i utrzymujesz separację'], ['S – silence', 'uciszasz częstotliwość lub przenosisz resztę ruchu'], ['I – inform', 'informujesz kierownika, sąsiadów i służby'], ['S – support', 'pomagasz załodze: lotnisko, pogoda, długość drogi'], ['T – time', 'dajesz załodze czas na pracę']])}
+['A – acknowledge', 'potwierdzasz zgłoszenie i upewniasz się, że rozumiesz problem'], ['S – separate', 'separujesz samolot od reszty ruchu i dajesz mu miejsce na manewr'], ['S – silence', 'uciszasz częstotliwość: resztę ruchu przenosisz na inną albo dajesz załodze osobną'], ['I – inform', 'informujesz tych, którzy muszą wiedzieć, i tych, którzy mogą pomóc: kierownika, sąsiadów, służby'], ['S – support', 'pomagasz załodze: inna trasa, lotnisko, pogoda, długość drogi'], ['T – time', 'dajesz załodze czas na myślenie i nie zasypujesz jej pytaniami']])}
 <h2>Czego spodziewać się po samolocie</h2>
 ${table(['Problem', 'Prawdopodobne zachowanie'], [
 ['Awaria silnika', 'zejście z trasy, zniżanie, powrót lub lądowanie zapobiegawcze'], ['Dekompresja', 'szybkie zniżanie do około 10 000 ft, słabo zrozumiała mowa w masce'], ['Dym lub pożar', 'najbliższe lotnisko, jak najszybciej'], ['Hydraulika', 'większa prędkość lądowania, może zostać na drodze'], ['Zderzenie z ptakami', 'przerwany start lub powrót, kontrola drogi'], ['Mało paliwa', '„minimum fuel” to informacja, „MAYDAY FUEL” to niebezpieczeństwo']])}
