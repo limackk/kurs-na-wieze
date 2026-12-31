@@ -32,6 +32,8 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Prawo: uprawnienia kontrolera, klasy przestrzeni, pierwszeństwo, plan lotu, minima | rozporządzenia (UE) 2015/340 (tekst z 24.09.2026) i 923/2012 (SERA, tekst z 1.05.2025) |
 | Praca wieży: kolejność, wolna droga, kołowanie, pojazdy; światła i oznaczenia dróg | porównane z ICAO Doc 4444 (rozdział 7) i załącznikiem 14, tom I |
 | Fazy alarmowe, separacja odlotów, wektorowanie, przekazanie kontroli, ACAS | porównane z załącznikiem 11 (pkt 5.2) i ICAO Doc 4444 (pkt 5.3, 5.6, 8.6.5, 10.1.2 i 15.7.3) |
+| STCA, MSAW, TA, RA, TAWS/GPWS | porównane z ICAO Doc 4444 (pkt 12.3.1.2 i 15.7), Doc 8168 tom III (część o ACAS), załącznikiem 6 (pkt 6.15), załącznikiem 10 tom IV i SERA.11014 |
+| APW | nie ma w sprawdzonych tekstach ICAO; porównane z EUROCONTROL-GUID-161, część I |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 

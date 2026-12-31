@@ -194,16 +194,19 @@ key: ['Zgoda, readback, hearback, poprawka.', 'Cyfry osobno. Równe setki i tysi
 <p>Te momenty mogą się różnić. Dopóki nie masz kontroli, nie zmieniasz lotu bez zgody poprzedniego kontrolera („released for climb”, „released for descent”).</p>`,
 key: ['Znak, granica, trasa, poziom, reszta.', 'Najpierw koordynacja, potem przekazanie.', 'Łączność i odpowiedzialność przechodzą osobno.'] },
 
-{ id: 'atm6', module: 'atm', title: 'Sieci bezpieczeństwa', min: 7, src: ['doc4444', 'icao'], body: `
-<p>Sieć bezpieczeństwa to ostatnia bariera. Nie służy do codziennej separacji, tylko ostrzega, gdy coś już poszło źle.</p>
+{ id: 'atm6', module: 'atm', title: 'Sieci bezpieczeństwa', min: 8, src: ['doc4444', 'icao', 'sera', 'apw'], body: `
+<p>Sieć bezpieczeństwa to ostatnia bariera. Nie służy do codziennej separacji, tylko ostrzega, gdy rośnie ryzyko.</p>
 ${table(['System', 'Gdzie', 'Przed czym ostrzega'], [
-['STCA', 'u kontrolera', 'przed naruszeniem separacji'], ['MSAW', 'u kontrolera', 'przed zejściem poniżej bezpiecznej wysokości'], ['APW', 'u kontrolera', 'przed wlotem w strefę'], ['ACAS / TCAS II', 'na pokładzie', 'przed zderzeniem z innym samolotem'], ['TAWS / GPWS', 'na pokładzie', 'przed zderzeniem z ziemią']])}
+['STCA', 'u kontrolera', 'przed naruszeniem separacji, które grozi lub już trwa'], ['MSAW', 'u kontrolera', 'przed zejściem poniżej bezpiecznej wysokości'], ['APW', 'u kontrolera', 'przed wlotem bez zgody w chronioną przestrzeń'], ['ACAS / TCAS II', 'na pokładzie', 'przed zderzeniem z innym samolotem'], ['TAWS / GPWS', 'na pokładzie', 'przed niebezpiecznym zbliżeniem do ziemi']])}
+<p>GPWS ostrzega między innymi przed zbyt szybkim zniżaniem, utratą wysokości po starcie i lotem poniżej ścieżki. TAWS to GPWS, który patrzy też na teren przed samolotem.</p>
+<h2>Gdy alarm włączy się u Ciebie</h2>
+<ul><li><strong>STCA i APW:</strong> od razu oceniasz sytuację i w razie potrzeby działasz, żeby utrzymać lub przywrócić odstęp.</li><li><strong>MSAW, samolot wektorowany:</strong> każesz natychmiast się wznosić do bezpiecznej wysokości, a jeśli trzeba, dajesz nowy kurs.</li><li><strong>MSAW, inny samolot:</strong> ostrzegasz załogę i każesz sprawdzić wysokość: „low altitude warning, check your altitude immediately”, i podajesz QNH.</li></ul>
 <h2>TCAS krok po kroku</h2>
-<ul><li><strong>TA</strong> (traffic advisory): załoga szuka ruchu i przygotowuje się.</li><li><strong>RA</strong> (resolution advisory): pilot natychmiast wykonuje polecenie pionowe, np. „climb”, nawet wbrew instrukcji kontrolera.</li><li>Po zakończeniu: „Clear of conflict”, a samolot wraca do zezwolenia.</li></ul>
+<ul><li><strong>TA</strong> (traffic advisory): załoga szuka ruchu i przygotowuje się na RA. Z powodu samego TA nie wykonuje manewru.</li><li><strong>RA</strong> (resolution advisory): pilot natychmiast wykonuje polecenie pionowe, np. „climb”, nawet wbrew instrukcji kontrolera. RA może też tylko czegoś zabronić, np. zniżania. Wyjątek: gdy wykonanie RA zagroziłoby samolotowi. Ostrzeżenia o ziemi, przeciągnięciu i uskoku wiatru są ważniejsze niż TCAS.</li><li>Po zakończeniu: „Clear of conflict”, a samolot wraca do zezwolenia.</li></ul>
 <h2>Twoja rola podczas RA</h2>
-<p>Pilot mówi „TCAS RA”. Odpowiadasz „Roger” i <strong>nie wydajesz temu samolotowi instrukcji zmieniających lot</strong>, dopóki nie zgłosi „Clear of conflict”. Za separację odpowiadasz znowu, gdy potwierdzisz meldunek, że samolot wrócił do zezwolenia, albo gdy pilot potwierdzi nowe zezwolenie. Nad Überlingen w 2002 r. jedna załoga posłuchała kontrolera, a druga TCAS. Samoloty się zderzyły.</p>
+<p>Pilot mówi „TCAS RA”. Odpowiadasz „Roger” i <strong>nie wydajesz temu samolotowi instrukcji zmieniających lot</strong>, dopóki nie zgłosi „Clear of conflict”. Jeśli Twoje polecenie jest sprzeczne z RA, usłyszysz „unable, TCAS RA”. Za separację odpowiadasz znowu, gdy potwierdzisz meldunek, że samolot wrócił do zezwolenia, albo gdy pilot potwierdzi nowe zezwolenie. Nad Überlingen w 2002 r. jedna załoga posłuchała kontrolera, a druga TCAS. Samoloty się zderzyły.</p>
 <p>TCAS nie zmienia zwykłych zasad. Samolotom, które go mają, dajesz taką samą separację jak innym.</p>`,
-key: ['RA ma pierwszeństwo przed kontrolerem.', 'STCA: samoloty. MSAW: teren. APW: strefy.', 'Alarm oznacza działanie od razu, a nie diagnozę.'] },
+key: ['RA ma pierwszeństwo przed kontrolerem.', 'STCA: samoloty. MSAW: teren. APW: strefy.', 'Alarm: od razu oceń sytuację i w razie potrzeby działaj.'] },
 
 { id: 'met1', module: 'met', title: 'Atmosfera, ciśnienie i fronty', min: 9, src: ['atco'], body: `
 <h2>Atmosfera wzorcowa (ISA)</h2>
