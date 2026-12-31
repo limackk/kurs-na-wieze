@@ -265,7 +265,7 @@ key: ['VOR: radial. DME: odległość skośna. ILS: oś i ścieżka.', '300 ft n
 <p>3° na sekundę, czyli pełne koło w 2 minuty. Przy dużej prędkości samoloty skręcają wolniej, więc konflikt trzeba rozwiązywać wcześniej.</p>`,
 key: ['Przeciągnięcie to kwestia kąta, a nie prędkości.', 'Zwolnij albo zniż się, rzadko jedno i drugie naraz.', 'Zakręt standardowy: 3° na sekundę.'] },
 
-{ id: 'acft2', module: 'acft', title: 'Typy, kategorie i przyrządy', min: 8, src: ['doc4444', 'icao', 'airops'], body: `
+{ id: 'acft2', module: 'acft', title: 'Typy, kategorie i przyrządy', min: 9, src: ['doc4444', 'icao', 'airops'], body: `
 <h2>Kategorie turbulencji w śladzie</h2>
 ${table(['Kategoria', 'Masa startowa (MTOW)', 'Przykłady'], [['LIGHT (L)', 'do 7000 kg', 'C172, DA42'], ['MEDIUM (M)', 'ponad 7000 i poniżej 136 000 kg', 'A320, B738, E190, AT76'], ['HEAVY (H)', '136 000 kg i więcej', 'B77W, B788, A333'], ['SUPER (J)', 'według Doc 8643', 'A388']])}
 <h2>Kategorie podejścia</h2>
@@ -276,7 +276,8 @@ ${table(['Kat.', 'Prędkość nad progiem'], [['A', 'poniżej 91 kt'], ['B', '91
 <h2>Przyrządy i ich awarie</h2>
 <ul><li>Prędkościomierz: ciśnienie całkowite (Pitot) i statyczne.</li><li>Wysokościomierz i wariometr: tylko statyczne.</li><li>Zablokowany Pitot oznacza „unreliable airspeed”. Pomagasz, podając GS i dając spokój.</li></ul>
 <h2>Dekompresja</h2>
-<p>Załoga zniża się szybko, zwykle do około 10 000 ft, czasem z zakrętem. Może nie zdążyć uprzedzić ani ustawić kodu 7700. Zwalniasz przestrzeń pod samolotem i informujesz pozostałych.</p>`,
+<p>Załoga zniża się szybko, zwykle do około 10 000 ft, czasem z zakrętem. Może nie zdążyć uprzedzić ani ustawić kodu 7700. Zwalniasz przestrzeń pod samolotem, informujesz pozostałych i podajesz minimalną wysokość lotu oraz QNH.</p>
+<p>Skąd 10 000 ft? ICAO nie wyznacza poziomu, do którego trzeba się zniżyć. Załącznik 6 wymaga jednak zapasu tlenu na czas, gdy ciśnienie w kabinie jest niższe niż 700 hPa, a to odpowiada około 10 000 ft. Nad górami samolot może zatrzymać się wyżej.</p>`,
 key: ['Granice masy: 7 t i 136 t.', 'Kategorie A–E zależą od prędkości nad progiem.', 'Emergency descent: oczyść poziomy poniżej.'] },
 
 { id: 'hum1', module: 'hum', title: 'Człowiek, błąd i zmęczenie', min: 9, src: ['atco'], body: `
@@ -418,7 +419,7 @@ ${table(['Problem', 'Prawdopodobne zachowanie'], [
 ['Hamulce', 'prośba o najdłuższą drogę startową, pęknięta opona, zjechanie z drogi w bok lub poza jej koniec, zablokowana droga. Podaj długość i stan nawierzchni'],
 ['Oblodzenie', 'natychmiastowa zmiana poziomu lub kursu, ograniczone wznoszenie i zniżanie, większa prędkość. Unikaj oczekiwania w holdingu, a po starcie umożliw ciągłe wznoszenie'],
 ['Alarm bombowy', 'przerwane wznoszenie, prośba o natychmiastową zmianę poziomu, najbliższe odpowiednie lotnisko, wczesna konfiguracja do lądowania. Postój z dala od budynków i innych samolotów']])}
-<p class="note">Zachowania według wytycznych EUROCONTROL z 2003 r. Dwa wyjątki: poziom 10 000 ft to ogólna praktyka, a zwroty o paliwie są według aktualnego Doc 4444. Listy nie są wyczerpujące.</p>
+<p class="note">Zachowania według wytycznych EUROCONTROL z 2003 r. Dwa wyjątki: poziom 10 000 ft to praktyka związana z przepisami o tlenie (załącznik 6 ICAO), a zwroty o paliwie są według aktualnego Doc 4444. Listy nie są wyczerpujące.</p>
 <p>Przy alarmie bombowym Doc 4444 dodaje dwie zasady. Prośbę o zmianę poziomu, która ma wyrównać ciśnienie w kabinie, zatwierdzasz jak najszybciej. Nie doradzasz załodze, co zrobić z ładunkiem.</p>
 <h2>Pytania, gdy załoga ma chwilę</h2>
 <p>Zamiary, liczba osób na pokładzie, paliwo w minutach, materiały niebezpieczne. Pytasz raz i krótko.</p>

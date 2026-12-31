@@ -132,7 +132,7 @@ acft: [
 ['acft2','Który przyrząd korzysta z ciśnienia całkowitego i statycznego?',['Prędkościomierz','Wysokościomierz','Wariometr','Sztuczny horyzont'],'Prędkościomierz mierzy różnicę ciśnienia całkowitego (Pitot) i statycznego.'],
 ['acft2','Oznaczenie B738 to:',['Boeing 737-800','Boeing 787-8','Boeing 737-300','Boeing 747-8'],'Oznaczenia typów są w Doc 8643. B788 to Boeing 787-8.'],
 ['acft2','Zablokowana rurka Pitota powoduje błędne wskazania:',['Prędkości','Kursu magnetycznego','Ilości paliwa','Radiowysokościomierza'],'Pilot może zgłosić „unreliable airspeed”. Kontroler może pomóc, podając GS z radaru.'],
-['acft2','Hermetyzacja zawiodła na FL360. Czego spodziewa się kontroler?',['Natychmiastowego zniżania do około 10 000 ft','Wznoszenia na FL410','Utrzymania poziomu do lądowania','Wyłączenia transpondera'],'Załoga wykonuje emergency descent, zwykle do 10 000 ft lub minimalnej bezpiecznej wysokości.'],
+['acft2','Hermetyzacja zawiodła na FL360. Czego spodziewa się kontroler?',['Natychmiastowego zniżania do około 10 000 ft','Wznoszenia na FL410','Utrzymania poziomu do lądowania','Wyłączenia transpondera'],'Załoga wykonuje emergency descent, zwykle do około 10 000 ft, a nad górami do minimalnej bezpiecznej wysokości, jeśli jest wyższa. Poniżej około 10 000 ft przepisy nie wymagają już zapasu tlenu.'],
 ],
 hum: [
 ['hum1','Trzy poziomy świadomości sytuacyjnej to:',['Postrzeganie, rozumienie, przewidywanie','Patrzenie, słuchanie, mówienie','Planowanie, działanie, ocena','Uwaga, pamięć, reakcja'],'Model Endsley: dostrzegam elementy, rozumiem ich znaczenie, przewiduję rozwój sytuacji.'],

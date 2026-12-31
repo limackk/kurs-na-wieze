@@ -17,6 +17,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Teoria: przedmioty i próg 75% | rozporządzenie (UE) 2015/340 |
 | Teoria: 60 pytań, 75 minut, 4 odpowiedzi | założenie, brak publicznych danych |
 | Separacje, wake, sygnały świetlne, światła i znaki, readback, fazy alarmowe, SSR | porównane z tekstami ICAO: Doc 4444 (zmiana 13), załączniki 2, 3, 10, 11 i 14, stan na 31.12.2026 |
+| Zniżanie do około 10 000 ft po dekompresji | praktyka; ICAO nie podaje poziomu docelowego, próg tlenowy 700 hPa jest w załączniku 6, cz. I, pkt 4.3.9 |
 | Kody METAR: FG, BR, HZ, FEW–OVC, CAVOK, wiatr | porównane z PANS-MET (Doc 10157, wydanie 1 z 2025 r.) |
 | Reguła ASSIST | porównana z EUROCONTROL European Action Plan for Air Ground Communications Safety (2006), s. 31 |
 | Zachowanie samolotu przy awariach | porównane z wytycznymi EUROCONTROL HRS/TSP-004-GUI-05, wyd. 2.0 (2003), załącznik B, czytanymi z kopii w SlideShare |
