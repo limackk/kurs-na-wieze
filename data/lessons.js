@@ -61,7 +61,7 @@ ${table(['Organizacja', 'Rola'], [
 ${table(['Co', 'Jak długo'], [['Orzeczenie klasy 3 przed 40. rokiem życia', '24 miesiące'], ['Orzeczenie klasy 3 po 40. roku życia', '12 miesięcy'], ['Angielski, poziom 4', '3 lata'], ['Angielski, poziom 5', '6 lat'], ['Angielski, poziom 6', '9 lat']])}`,
 key: ['PAŻP szkoli, a licencję wydaje Prezes ULC.', 'Próg egzaminu teoretycznego: 75%.', 'Doc 4444 to podstawowa książka kontrolera, SERA to kodeks drogowy nieba.'] },
 
-{ id: 'law2', module: 'law', title: 'Klasy przestrzeni powietrznej', min: 9, src: ['sera', 'fis'], body: `
+{ id: 'law2', module: 'law', title: 'Klasy przestrzeni powietrznej', min: 9, src: ['sera', 'fis', 'asm'], body: `
 <p>Klasa przestrzeni mówi, kto może w niej latać, czy potrzebuje zezwolenia i od kogo jest separowany. SERA definiuje klasy od A do G. <strong>W Polsce używa się tylko C, D i G.</strong></p>
 ${d('airspace')}
 <h2>Kto od kogo jest separowany</h2>
@@ -356,8 +356,8 @@ key: ['Powiedziałaś, zapisz.', 'OLDI: dane między ośrodkami. AFTN: depesze.'
 <ul><li><strong>Linie lotnicze:</strong> liczy się czas i paliwo.</li><li><strong>Biznes i air taxi:</strong> nietypowe trasy, dużo zmian.</li><li><strong>General aviation:</strong> różne doświadczenie, często VFR. Mów wolniej i prościej.</li><li><strong>Szkoły:</strong> uczeń może nie zrozumieć za pierwszym razem.</li><li><strong>Wojsko:</strong> GAT według zasad cywilnych, OAT według własnych.</li><li><strong>Ratownictwo, policja, loty państwowe:</strong> pierwszeństwo.</li><li><strong>Bezzałogowce:</strong> coraz częściej, w wyznaczonych strefach.</li></ul>
 <h2>Elastyczne użytkowanie przestrzeni</h2>
 <p>Przestrzeń nie należy na stałe do cywilów ani wojska. Strefy, takie jak TSA i TRA, włącza się na zaplanowany czas.</p>
-<ul><li><strong>TRA (rezerwowana):</strong> inny ruch może przelecieć, ale tylko za zezwoleniem.</li><li><strong>TSA (wydzielona):</strong> tylko dla jednego użytkownika. Gdy jest aktywna, trzeba ją ominąć.</li></ul>
-<p>Działa to na trzech poziomach. Państwo ustala strefy (poziom 1), komórka zarządzania przestrzenią (AMC) przydziela je z dnia na dzień (poziom 2), a w dniu lotu włącza się je i zwalnia na bieżąco (poziom 3). Plan na dany dzień jest w AUP.</p>
+<ul><li><strong>TRA (rezerwowana):</strong> inny ruch może przelecieć, ale tylko za zezwoleniem. Wyznacza się ją, gdy ćwiczenia nie zawsze wymagają odizolowania.</li><li><strong>TSA (wydzielona):</strong> tylko dla jednego użytkownika. Gdy jest aktywna, trzeba ją ominąć.</li></ul>
+<p>Działa to na trzech poziomach. Państwo ustala strefy (poziom 1), komórka zarządzania przestrzenią (AMC) przydziela je z dnia na dzień (poziom 2), a w dniu lotu włącza się je i zwalnia na bieżąco (poziom 3). Plan na dany dzień jest w AUP, a późniejsze zmiany w UUP.</p>
 <h2>Środowisko</h2>
 <ul><li><strong>CDO i CCO:</strong> ciągłe zniżanie i wznoszenie, mniej paliwa i hałasu.</li><li><strong>Trasy antyhałasowe:</strong> omijają zabudowę.</li><li><strong>Skróty:</strong> „direct” oszczędza paliwo, o ile nie psuje pracy następnemu sektorowi.</li></ul>
 <p>Kolejność jest stała: bezpieczeństwo, potem płynność, a dopiero potem paliwo i hałas.</p>`,
