@@ -22,7 +22,8 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Reguła ASSIST | porównana z EUROCONTROL European Action Plan for Air Ground Communications Safety (2006), s. 31 |
 | Zachowanie samolotu przy awariach | porównane z wytycznymi EUROCONTROL HRS/TSP-004-GUI-05, wyd. 2.0 (2003), załącznik B, czytanymi z kopii w SlideShare |
 | Kategorie podejścia A–E | porównane z ICAO Doc 8168, tom I (wyd. 6), pkt 1.4.3 |
-| Okno CTOT (−5/+10 min), przedłużanie slotu | EUROCONTROL: ATFCM Operations Manual Wave 2.6 (1.12.2026) i ATFCM Users Manual (22.04.2026) |
+| Okno CTOT (−5/+10 min), przedłużanie slotu, także na lotniskach A-CDM | EUROCONTROL: ATFCM Operations Manual Wave 2.6 (1.12.2026), pkt 5.7.2.5, i ATFCM Users Manual (22.04.2026), pkt 8.4.3 |
+| Stan A-CDM na Lotnisku Chopina | EUROCONTROL LSSIP 2025 Polska (AOP05); do ponownego sprawdzenia, bo pełne wdrożenie planowano na koniec 2026 |
 | TSA i TRA | EUROCONTROL ERNIP część 3, wyd. 6.2 (2.07.2026), pkt 2.3.3 i słownik; polskie nazwy według PAŻP |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
