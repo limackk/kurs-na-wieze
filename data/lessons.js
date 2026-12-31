@@ -298,7 +298,7 @@ ${table(['Kat.', 'Prędkość nad progiem'], [['A', 'poniżej 91 kt'], ['B', '91
 <p>Skąd 10 000 ft? ICAO nie wyznacza poziomu, do którego trzeba się zniżyć. Załącznik 6 wymaga jednak zapasu tlenu na czas, gdy ciśnienie w kabinie jest niższe niż 700 hPa, a to odpowiada około 10 000 ft. Nad górami samolot może zatrzymać się wyżej.</p>`,
 key: ['Granice masy: 7 t i 136 t.', 'Kategorie A–E zależą od prędkości nad progiem.', 'Emergency descent: oczyść poziomy poniżej.'] },
 
-{ id: 'hum1', module: 'hum', title: 'Człowiek, błąd i zmęczenie', min: 9, src: ['atco'], body: `
+{ id: 'hum1', module: 'hum', title: 'Człowiek, błąd i zmęczenie', min: 10, src: ['atco', 'atsreg', 'zdarzenia'], body: `
 <h2>Świadomość sytuacyjna</h2>
 <ol><li><strong>Widzę:</strong> dwa samoloty na FL340.</li><li><strong>Rozumiem:</strong> ich tory się przecinają.</li><li><strong>Przewiduję:</strong> za 6 minut będą 2 NM od siebie.</li></ol>
 <p>Kontrolerzy nazywają to „obrazem”. Gdy czujesz, że go tracisz, powiedz o tym na głos i poproś o pomoc.</p>
@@ -307,18 +307,22 @@ key: ['Granice masy: 7 t i 136 t.', 'Kategorie A–E zależą od prędkości nad
 <h2>Ser szwajcarski</h2>
 <p>Każda bariera ma dziury: procedura, szkolenie, system, człowiek. Wypadek zdarza się, gdy dziury ustawią się w linii. Dlatego dokładasz barier, zamiast liczyć na bezbłędność.</p>
 <h2>Just culture</h2>
-<p>Za uczciwy błąd zgodny z wyszkoleniem się nie karze, a rażące zaniedbanie pociąga odpowiedzialność. Dzięki temu ludzie zgłaszają zdarzenia. Zdarzenia objęte obowiązkiem zgłasza się w ciągu 72 godzin (rozporządzenie 376/2014).</p>
+<p>Za uczciwy błąd zgodny z wyszkoleniem się nie karze, a rażące zaniedbanie pociąga odpowiedzialność. Dzięki temu ludzie zgłaszają zdarzenia. Zdarzenia objęte obowiązkiem zgłasza się w ciągu 72 godzin od chwili, gdy się o nich dowiesz (rozporządzenie 376/2014).</p>
 <h2>Stres i zmęczenie</h2>
-<ul><li>Wydajność jest najlepsza przy średnim obciążeniu. Nuda też jest groźna.</li><li>Najtrudniejsze godziny to 2–6 rano.</li><li>Sen przed nocną zmianą działa lepiej niż kawa po niej.</li><li>Leki, alkohol, choroba i kryzys osobisty to powody, żeby zgłosić niezdolność.</li></ul>`,
+<ul><li>Wydajność jest najlepsza przy średnim obciążeniu. Nuda też jest groźna.</li><li>Najtrudniejsze godziny to 2–6 rano.</li><li>Sen przed nocną zmianą działa lepiej niż kawa po niej.</li><li>Leki, alkohol, choroba i kryzys osobisty to powody, żeby zgłosić niezdolność.</li></ul>
+<p>Wystarczy jakakolwiek wątpliwość co do własnej zdolności: nie pracujesz i od razu powiadamiasz pracodawcę (ATCO.A.015). On z kolei musi ustalić w grafiku najdłuższy czas pracy bez przerwy, liczbę kolejnych nocy i minimalny odpoczynek (ATS.OR.320). Musi też mieć program pomocy po trudnych zdarzeniach.</p>`,
 key: ['Widzę, rozumiem, przewiduję.', 'Bariery są ważniejsze niż bezbłędność.', 'Zmęczenie leczy sen.'] },
 
-{ id: 'hum2', module: 'hum', title: 'Zespół i komunikacja', min: 7, src: ['atco'], body: `
+{ id: 'hum2', module: 'hum', title: 'Zespół i komunikacja', min: 8, src: ['atco'], body: `
 <h2>Dlaczego słyszymy to, czego oczekujemy</h2>
 <p>Mózg uzupełnia braki. Gdy spodziewasz się „flight level one hundred”, usłyszysz je nawet wtedy, gdy pilot powie „one one zero”. To bias potwierdzenia i najczęstsza przyczyna przeoczonych readbacków. Słuchaj liczb tak, jakbyś ich nie znała.</p>
 <h2>Podobne znaki wywoławcze</h2>
 <p>LOT 3AB i LOT 3AP na jednej częstotliwości to proszenie się o kłopot. Ostrzeż obie załogi, mów pełne znaki i akcentuj różnicę. ATC może też polecić czasową zmianę znaku.</p>
 <h2>Przekazanie stanowiska</h2>
 <ol><li>Pogoda i droga w użyciu.</li><li>Urządzenia i awarie.</li><li>Sytuacja: strefy, sektory, ograniczenia.</li><li>Ruch: każdy samolot, jego zezwolenie i konflikty.</li><li>Uzgodnienia z sąsiadami.</li><li>Jasne „przejmuję” i kilka minut wspólnej obserwacji.</li></ol>
+<p>Nie przekazuj stanowiska w środku konfliktu. Najpierw go rozwiąż.</p>
+<h2>Widzenie tunelowe</h2>
+<p>Trudny konflikt przyciąga cały wzrok, a w tym czasie coś innego dzieje się na drugim końcu sektora. Dlatego regularnie przeglądasz cały ekran, także pod presją.</p>
 <h2>Zasady TRM</h2>
 <ul><li>Zauważ przeciążenie u siebie i u innych.</li><li>Mów konkretnie: „Weź telefony, ja zostaję na radiu”.</li><li>Zgłaszaj wątpliwość, niezależnie od stażu.</li><li>Po trudnej zmianie porozmawiaj. Program CISM istnieje właśnie po to.</li></ul>
 <h2>Nauka z instruktorem</h2>

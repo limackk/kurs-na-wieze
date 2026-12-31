@@ -26,6 +26,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | Advanced ATC Tower | EUROCONTROL: ATFCM Operations Manual Wave 2.6, pkt 5.7.2.5, i European NOP 2026–2030, s. 27–28; plan dla lotnisk, nie potwierdzone wdrożenie |
 | Stan A-CDM na Lotnisku Chopina | EUROCONTROL LSSIP 2025 Polska (AOP05); do ponownego sprawdzenia, bo pełne wdrożenie planowano na koniec 2026 |
 | TSA i TRA | EUROCONTROL ERNIP część 3, wyd. 6.2 (2.07.2026), pkt 2.3.3 i słownik; polskie nazwy według PAŻP |
+| Czynnik ludzki: niezdolność, stres, grafik dyżurów, zgłaszanie zdarzeń | rozporządzenia (UE) 2015/340 (ATCO.A.015), 2017/373 (ATS.OR.310 i 320) i 376/2014 (art. 2 i 4) |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 
