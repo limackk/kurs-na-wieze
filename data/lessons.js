@@ -374,16 +374,21 @@ ${d('strip')}
 <p>Najpierw bezpieczeństwo: większe odstępy, ograniczenie dopływu ruchu, informacja dla sąsiadów i kierownika. Po awarii radaru przechodzi się na separację pionową i proceduralną. Dlatego uczysz się jej, choć na co dzień używasz ekranu. Po awarii radia od razu zawiadamiasz sąsiednie sektory: mogą przejąć część łączności i zatrzymać dopływ ruchu.</p>`,
 key: ['Powiedziałaś, zapisz.', 'OLDI: dane między ośrodkami. AFTN: depesze.', 'Awaria: większe odstępy i mniej ruchu.'] },
 
-{ id: 'pen1', module: 'pen', title: 'Użytkownicy nieba i środowisko', min: 6, src: ['fis', 'asm', 'ernip'], body: `
+{ id: 'pen1', module: 'pen', title: 'Użytkownicy nieba i środowisko', min: 9, src: ['atco', 'fis', 'asm', 'ernip', 'doc4444', 'icao'], body: `
 <h2>Kto lata w Twoim sektorze</h2>
-<ul><li><strong>Linie lotnicze:</strong> liczy się czas i paliwo.</li><li><strong>Biznes i air taxi:</strong> nietypowe trasy, dużo zmian.</li><li><strong>General aviation:</strong> różne doświadczenie, często VFR. Mów wolniej i prościej.</li><li><strong>Szkoły:</strong> uczeń może nie zrozumieć za pierwszym razem.</li><li><strong>Wojsko:</strong> GAT według zasad cywilnych, OAT według własnych.</li><li><strong>Ratownictwo, policja, loty państwowe:</strong> pierwszeństwo.</li><li><strong>Bezzałogowce:</strong> coraz częściej, w wyznaczonych strefach.</li></ul>
+<ul><li><strong>Linie lotnicze:</strong> liczy się czas i paliwo.</li><li><strong>Biznes i air taxi:</strong> nietypowe trasy, dużo zmian.</li><li><strong>General aviation:</strong> różne doświadczenie, często VFR. Mów wolniej i prościej.</li><li><strong>Szkoły:</strong> uczeń może nie zrozumieć za pierwszym razem.</li><li><strong>Szybowce i balony:</strong> szybowiec bez silnika nie odejdzie na drugi krąg, a balon nie poleci wskazanym kursem.</li><li><strong>Wojsko:</strong> GAT według zasad cywilnych, OAT według własnych.</li><li><strong>Ratownictwo, policja, loty państwowe:</strong> pierwszeństwo.</li><li><strong>Bezzałogowce:</strong> coraz częściej, w wyznaczonych strefach.</li></ul>
 <h2>Elastyczne użytkowanie przestrzeni</h2>
 <p>Przestrzeń nie należy na stałe do cywilów ani wojska. Strefy, takie jak TSA i TRA, włącza się na zaplanowany czas.</p>
 <ul><li><strong>TRA (rezerwowana):</strong> inny ruch może przelecieć, ale tylko za zezwoleniem. Wyznacza się ją, gdy ćwiczenia nie zawsze wymagają odizolowania.</li><li><strong>TSA (wydzielona):</strong> tylko dla jednego użytkownika. Gdy jest aktywna, trzeba ją ominąć.</li></ul>
 <p>Działa to na trzech poziomach. Państwo ustala strefy (poziom 1), komórka zarządzania przestrzenią (AMC) przydziela je z dnia na dzień (poziom 2), a w dniu lotu włącza się je i zwalnia na bieżąco (poziom 3). Plan na dany dzień jest w AUP, a późniejsze zmiany w UUP.</p>
 <h2>Środowisko</h2>
 <ul><li><strong>CDO i CCO:</strong> ciągłe zniżanie i wznoszenie, mniej paliwa i hałasu.</li><li><strong>Trasy antyhałasowe:</strong> omijają zabudowę.</li><li><strong>Skróty:</strong> „direct” oszczędza paliwo, o ile nie psuje pracy następnemu sektorowi.</li></ul>
-<p>Kolejność jest stała: bezpieczeństwo, potem płynność, a dopiero potem paliwo i hałas.</p>`,
+<p>Kolejność jest stała: bezpieczeństwo, potem płynność, a dopiero potem paliwo i hałas.</p>
+<h2>Kiedy hałas nie decyduje o wyborze drogi startowej</h2>
+<ul><li>Na drodze jest śnieg, lód, woda lub inne zanieczyszczenie.</li><li>Wiatr boczny przekracza 15 kt albo tylny 5 kt, razem z porywami.</li><li>Zgłoszono lub prognozuje się uskok wiatru albo burze w pobliżu.</li><li>Widzialność lub pułap są zbyt niskie.</li></ul>
+<p>Pilot może też sam odmówić takiej drogi ze względów bezpieczeństwa.</p>
+<h2>Lotnisko i klienci</h2>
+<ul><li><strong>Zarządzający lotniskiem</strong> odpowiada za stan dróg, odśnieżanie i usuwanie przedmiotów. Ty wstrzymujesz ruch i wpuszczasz pojazdy.</li><li><strong>Linie lotnicze</strong> mogą prosić o informacje o swoich lotach. Załodze krótko podajesz powód i długość opóźnienia.</li><li><strong>Wojsko</strong> dostaje dane o lotach cywilnych, żeby nie musiało ich przechwytywać.</li><li><strong>Media</strong> odsyłasz do rzecznika.</li></ul>`,
 key: ['Dopasuj tempo mówienia do pilota.', 'TRA można przeciąć za zgodą, TSA się omija.', 'Bezpieczeństwo, płynność, środowisko, w tej kolejności.'] },
 
 { id: 'adc1', module: 'adc', title: 'Lotnisko: drogi, światła, znaki', min: 9, src: ['atco', 'icao'], body: `

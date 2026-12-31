@@ -28,6 +28,7 @@ Darmowa strona do nauki dla osób, które chcą zostać kontrolerami ruchu lotni
 | TSA i TRA | EUROCONTROL ERNIP część 3, wyd. 6.2 (2.07.2026), pkt 2.3.3 i słownik; polskie nazwy według PAŻP |
 | Czynnik ludzki: niezdolność, stres, grafik dyżurów, zgłaszanie zdarzeń | rozporządzenia (UE) 2015/340 (ATCO.A.015), 2017/373 (ATS.OR.310 i 320) i 376/2014 (art. 2 i 4) |
 | Transponder, Mode C, CPDLC, nagrania, awarie radaru i radia, MSAW | porównane z ICAO Doc 4444 (pkt 8.5, 8.8, 12.4.3, 14.3 i 15.7) i załącznikiem 11 (pkt 6.1.1) |
+| Hałas a wybór drogi startowej, współpraca z wojskiem i przewoźnikami | porównane z ICAO Doc 4444 (pkt 7.2) i załącznikiem 11 (pkt 2.17 i 2.18) |
 | Treść pytań i nagrań | autorska |
 | Ćwiczenia w dziale Trening | autorskie, nie odtwarzają testu FEAST |
 
