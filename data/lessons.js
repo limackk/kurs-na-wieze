@@ -333,16 +333,18 @@ key: ['Słuchaj liczb, jakbyś ich nie znała.', 'Stanowisko przekazujesz wedłu
 <h2>VHF</h2>
 <ul><li>Pasmo 118–137 MHz, modulacja AM. Dzięki AM słychać, że dwie osoby nadają naraz.</li><li>Kanały co 8,33 kHz. Podaje się wszystkie sześć cyfr, np. „one three two decimal zero one zero”. Gdy dwie ostatnie to zera, wystarczą cztery cyfry.</li><li>Zasięg to linia widzenia: 1,23 × √wysokości w stopach. Na 10 000 ft około 123 NM.</li><li>121,500 MHz: częstotliwość alarmowa.</li></ul>
 <h2>Inne środki</h2>
-${table(['Środek', 'Do czego'], [['HF', 'oceany i tereny bez VHF'], ['UHF', 'lotnictwo wojskowe'], ['CPDLC', 'depesze tekstowe między kontrolerem a pilotem, wysoko nad Europą'], ['Telefon operacyjny', 'koordynacja między stanowiskami, zawsze nagrywana'], ['VDF', 'namiar na nadającą radiostację'], ['ATIS', 'nagrana lub cyfrowa informacja lotniskowa, oznaczana literą']])}
+${table(['Środek', 'Do czego'], [['HF', 'oceany i tereny bez VHF'], ['UHF', 'lotnictwo wojskowe'], ['CPDLC', 'depesze tekstowe między kontrolerem a pilotem, wysoko nad Europą; pilne polecenia wydaje się głosem'], ['Telefon operacyjny', 'koordynacja między stanowiskami, zawsze nagrywana'], ['VDF', 'namiar na nadającą radiostację'], ['ATIS', 'nagrana lub cyfrowa informacja lotniskowa, oznaczana literą']])}
 <h2>Dobre nawyki</h2>
 <ul><li>Posłuchaj, zanim naciśniesz przycisk. Zacznij mówić chwilę po naciśnięciu.</li><li>Stałe tempo, najwyżej 100 słów na minutę.</li><li>Nie łącz wielu poleceń. Trzy liczby w jednej wiadomości to granica.</li><li>Gdy dwie osoby nadały naraz, powiedz to i poproś o powtórzenie po kolei.</li></ul>
 <h2>Nadawanie na ślepo</h2>
 <p>Załoga, która nie może nawiązać łączności albo nie słyszy odpowiedzi, mówi „transmitting blind” i podaje, co zamierza zrobić. Ty możesz ją słyszeć, choć ona nie słyszy ciebie.</p>
+<h2>Nagrania</h2>
+<p>Łączność z pilotami jest nagrywana, a nagrania przechowuje się co najmniej 30 dni.</p>
 <h2>Zablokowana częstotliwość</h2>
 <p>Ktoś trzyma przycisk nadawania. Próbujesz innej radiostacji lub częstotliwości zapasowej, 121,5 i sąsiednich sektorów, a ruch, którego nie możesz przestawić, chroni separacja zaplanowana wcześniej.</p>`,
 key: ['VHF: 118–137 MHz, zasięg wzrokowy.', 'Alarmowa: 121,500.', 'Najwyżej trzy liczby w jednej wiadomości.'] },
 
-{ id: 'eqps2', module: 'eqps', title: 'Dozorowanie: radar, Mode S, ADS-B', min: 9, src: ['sera', 'icao'], body: `
+{ id: 'eqps2', module: 'eqps', title: 'Dozorowanie: radar, Mode S, ADS-B', min: 11, src: ['sera', 'icao', 'doc4444'], body: `
 ${table(['System', 'Jak działa', 'Co wymaga samolot', 'Słabość'], [
 ['PSR, pierwotny', 'odbicie fali od kadłuba', 'nic', 'brak wysokości i znaku, echa od pogody i ptaków'],
 ['SSR, wtórny', 'pytanie 1030, odpowiedź 1090 MHz', 'transponder', 'nie widzi samolotu bez transpondera'],
@@ -350,23 +352,26 @@ ${table(['System', 'Jak działa', 'Co wymaga samolot', 'Słabość'], [
 ['ADS-B', 'samolot sam nadaje pozycję', 'nadajnik i GNSS', 'wrażliwość na zakłócenia GNSS'],
 ['MLAT', 'różnica czasu odbioru w wielu stacjach', 'transponder', 'wymaga wielu odbiorników']])}
 <h2>Co transponder mówi</h2>
-<ul><li><strong>Mode A:</strong> czterocyfrowy kod, cyfry 0–7, razem 4096 kombinacji.</li><li><strong>Mode C:</strong> wysokość ciśnieniowa względem 1013.</li><li><strong>Mode S:</strong> stały adres 24-bitowy, znak lotu, a także wybrany poziom, kurs i prędkość.</li></ul>
+<ul><li><strong>Mode A:</strong> czterocyfrowy kod, cyfry 0–7, razem 4096 kombinacji.</li><li><strong>Mode C:</strong> wysokość ciśnieniowa zawsze względem 1013, bez względu na to, co ustawił pilot.</li><li><strong>Mode S:</strong> stały adres 24-bitowy, znak lotu, a także wybrany poziom, kurs i prędkość.</li></ul>
 <h2>Kody specjalne</h2>
 ${table(['Kod', 'Znaczenie'], [['7500', 'bezprawna ingerencja'], ['7600', 'utrata łączności'], ['7700', 'sytuacja awaryjna'], ['7000', 'brak służb ATS (VFR), o ile państwo nie ustali inaczej'], ['2000', 'brak instrukcji co do kodu']])}
 <h2>Zanim użyjesz separacji radarowej</h2>
-<p>Musisz <strong>zidentyfikować</strong> samolot: rozpoznać znak w etykiecie, widzieć ustawienie nadanego kodu albo IDENT, albo zmianę kursu na polecenie. Potem mówisz „identified” lub „radar contact”. Weryfikujesz też wskazanie Mode C: w przestrzeni RVSM różnica nie powinna przekraczać 200 ft, w pozostałej 300 ft.</p>`,
+<p>Musisz <strong>zidentyfikować</strong> samolot: rozpoznać znak w etykiecie, widzieć ustawienie nadanego kodu albo IDENT, albo zmianę kursu na polecenie. Potem mówisz „identified” lub „radar contact”. Weryfikujesz też wskazanie Mode C: w przestrzeni RVSM różnica nie powinna przekraczać 200 ft, w pozostałej 300 ft. Gdy jest większa, prosisz o sprawdzenie nastawy ciśnienia i potwierdzenie poziomu.</p>
+<p>Samolot zwolnił poziom, gdy Mode C pokazuje, że minął go o więcej niż 300 ft.</p>
+<h2>Polecenia dla transpondera</h2>
+<ul><li><strong>Squawk ident:</strong> naciśnij IDENT, etykieta na chwilę się wyróżni.</li><li><strong>Confirm squawk:</strong> potwierdź ustawiony kod.</li><li><strong>Squawk standby:</strong> na pewien czas wyłącz nadawanie.</li></ul>`,
 key: ['PSR odbija, SSR pyta, ADS-B samo nadaje.', '7500, 7600, 7700.', 'Bez identyfikacji nie ma separacji radarowej.'] },
 
-{ id: 'eqps3', module: 'eqps', title: 'Stanowisko pracy i systemy', min: 7, src: ['atco'], body: `
+{ id: 'eqps3', module: 'eqps', title: 'Stanowisko pracy i systemy', min: 8, src: ['atco', 'doc4444'], body: `
 <h2>Co masz przed sobą</h2>
 <ul><li><strong>Ekran sytuacji powietrznej</strong> z etykietami: znak, poziom, prędkość, punkt wyjścia.</li><li><strong>Paski postępu lotu</strong>, papierowe lub elektroniczne: plan i wydane zezwolenia.</li><li><strong>Radio i telefon</strong> z szybkim wybieraniem.</li><li><strong>Pogoda i dane lotniskowe:</strong> wiatr, RVR, QNH, ATIS, NOTAM.</li><li>Na wieży także: okna, lornetka, lampa sygnalizacyjna, panel świateł.</li></ul>
 ${d('strip')}
 <h2>Po co wciąż są paski</h2>
 <p>Pasek to pamięć zewnętrzna. Zapisujesz zezwolenie w chwili jego wydania. Ułożenie pasków pokazuje kolejność, a przesunięty pasek przypomina o konflikcie. Zasada brzmi: powiedziałaś, zapisz.</p>
 <h2>Systemy w tle</h2>
-<ul><li><strong>FDPS:</strong> przetwarza plany lotu.</li><li><strong>SDPS:</strong> łączy dane z wielu radarów w jeden ślad.</li><li><strong>OLDI:</strong> przekazuje dane koordynacyjne sąsiadom.</li><li><strong>AFTN / AMHS:</strong> przesyła plany lotu, NOTAM i depesze.</li><li><strong>A-SMGCS:</strong> pokazuje ruch na ziemi, ważny we mgle.</li></ul>
+<ul><li><strong>FDPS:</strong> przetwarza plany lotu.</li><li><strong>SDPS:</strong> łączy dane z wielu radarów w jeden ślad.</li><li><strong>OLDI:</strong> przekazuje dane koordynacyjne sąsiadom.</li><li><strong>AFTN / AMHS:</strong> przesyła plany lotu, NOTAM i depesze.</li><li><strong>A-SMGCS:</strong> pokazuje ruch na ziemi, ważny we mgle.</li><li><strong>STCA</strong> ostrzega o zbliżaniu się dwóch samolotów, a <strong>MSAW</strong> o zbyt małej wysokości nad terenem.</li></ul>
 <h2>Gdy coś przestaje działać</h2>
-<p>Najpierw bezpieczeństwo: większe odstępy, ograniczenie dopływu ruchu, informacja dla sąsiadów i kierownika. Po awarii radaru przechodzi się na separację pionową i proceduralną. Dlatego uczysz się jej, choć na co dzień używasz ekranu.</p>`,
+<p>Najpierw bezpieczeństwo: większe odstępy, ograniczenie dopływu ruchu, informacja dla sąsiadów i kierownika. Po awarii radaru przechodzi się na separację pionową i proceduralną. Dlatego uczysz się jej, choć na co dzień używasz ekranu. Po awarii radia od razu zawiadamiasz sąsiednie sektory: mogą przejąć część łączności i zatrzymać dopływ ruchu.</p>`,
 key: ['Powiedziałaś, zapisz.', 'OLDI: dane między ośrodkami. AFTN: depesze.', 'Awaria: większe odstępy i mniej ruchu.'] },
 
 { id: 'pen1', module: 'pen', title: 'Użytkownicy nieba i środowisko', min: 6, src: ['fis', 'asm', 'ernip'], body: `
