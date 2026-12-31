@@ -75,7 +75,7 @@ ${table(['Klasa', 'Loty', 'Separacja', 'Zezwolenie ATC'], [
 ['<strong>G</strong>', 'IFR i VFR', 'brak, dostępny FIS', 'nikt']])}
 <p>W klasach C i D każdy musi mieć łączność radiową. Poniżej 10 000 ft w klasach D–G obowiązuje ograniczenie do 250 kt IAS, a w klasie C dotyczy ono lotów VFR.</p>
 <h2>Skróty, które usłyszysz</h2>
-<ul><li><strong>CTR:</strong> strefa kontrolowana lotniska, zaczyna się od ziemi.</li><li><strong>TMA:</strong> rejon kontrolowany węzła, zaczyna się powyżej ziemi.</li><li><strong>TSA, TRA:</strong> strefy czasowo wydzielane, często dla wojska.</li><li><strong>EP R, EP P, EP D:</strong> strefy ograniczone, zakazane i niebezpieczne.</li></ul>`,
+<ul><li><strong>CTR:</strong> strefa kontrolowana lotniska, zaczyna się od ziemi.</li><li><strong>TMA:</strong> rejon kontrolowany węzła, zaczyna się powyżej ziemi.</li><li><strong>TSA:</strong> strefa czasowo wydzielona, na wyłączność jednego użytkownika, często wojska.</li><li><strong>TRA:</strong> strefa czasowo rezerwowana, inni mogą przelecieć za zgodą.</li><li><strong>EP R, EP P, EP D:</strong> strefy ograniczone, zakazane i niebezpieczne.</li></ul>`,
 key: ['Polska: C, D i G. Powyżej FL095 wszędzie C.', 'C separuje IFR od VFR, a D już nie.', 'CTR sięga ziemi, TMA nie.'] },
 
 { id: 'law3', module: 'law', title: 'Przepisy ruchu lotniczego', min: 10, src: ['sera'], body: `
@@ -346,11 +346,13 @@ ${d('strip')}
 <p>Najpierw bezpieczeństwo: większe odstępy, ograniczenie dopływu ruchu, informacja dla sąsiadów i kierownika. Po awarii radaru przechodzi się na separację pionową i proceduralną. Dlatego uczysz się jej, choć na co dzień używasz ekranu.</p>`,
 key: ['Powiedziałaś, zapisz.', 'OLDI: dane między ośrodkami. AFTN: depesze.', 'Awaria: większe odstępy i mniej ruchu.'] },
 
-{ id: 'pen1', module: 'pen', title: 'Użytkownicy nieba i środowisko', min: 6, src: ['fis', 'asm'], body: `
+{ id: 'pen1', module: 'pen', title: 'Użytkownicy nieba i środowisko', min: 6, src: ['fis', 'asm', 'ernip'], body: `
 <h2>Kto lata w Twoim sektorze</h2>
 <ul><li><strong>Linie lotnicze:</strong> liczy się czas i paliwo.</li><li><strong>Biznes i air taxi:</strong> nietypowe trasy, dużo zmian.</li><li><strong>General aviation:</strong> różne doświadczenie, często VFR. Mów wolniej i prościej.</li><li><strong>Szkoły:</strong> uczeń może nie zrozumieć za pierwszym razem.</li><li><strong>Wojsko:</strong> GAT według zasad cywilnych, OAT według własnych.</li><li><strong>Ratownictwo, policja, loty państwowe:</strong> pierwszeństwo.</li><li><strong>Bezzałogowce:</strong> coraz częściej, w wyznaczonych strefach.</li></ul>
 <h2>Elastyczne użytkowanie przestrzeni</h2>
-<p>Przestrzeń nie należy na stałe do cywilów ani wojska. Strefy, takie jak TSA i TRA, włącza się na zaplanowany czas. Przez aktywną TRA można przelecieć za wcześniejszą zgodą, a TSA trzeba ominąć.</p>
+<p>Przestrzeń nie należy na stałe do cywilów ani wojska. Strefy, takie jak TSA i TRA, włącza się na zaplanowany czas.</p>
+<ul><li><strong>TRA (rezerwowana):</strong> inny ruch może przelecieć, ale tylko za zezwoleniem.</li><li><strong>TSA (wydzielona):</strong> tylko dla jednego użytkownika. Gdy jest aktywna, trzeba ją ominąć.</li></ul>
+<p>Działa to na trzech poziomach. Państwo ustala strefy (poziom 1), komórka zarządzania przestrzenią (AMC) przydziela je z dnia na dzień (poziom 2), a w dniu lotu włącza się je i zwalnia na bieżąco (poziom 3). Plan na dany dzień jest w AUP.</p>
 <h2>Środowisko</h2>
 <ul><li><strong>CDO i CCO:</strong> ciągłe zniżanie i wznoszenie, mniej paliwa i hałasu.</li><li><strong>Trasy antyhałasowe:</strong> omijają zabudowę.</li><li><strong>Skróty:</strong> „direct” oszczędza paliwo, o ile nie psuje pracy następnemu sektorowi.</li></ul>
 <p>Kolejność jest stała: bezpieczeństwo, potem płynność, a dopiero potem paliwo i hałas.</p>`,
