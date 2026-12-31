@@ -48,7 +48,7 @@ Porównano z tekstami, które 31.12.2026 udostępniał szwajcarski urząd lotnic
 | Doc 8168, tom III | wyd. 1, zmiana 3 | zmiana 4 (26.11.2026) |
 | Doc 4444 | wyd. 16, zmiana 13 | zmiana 14 (26.11.2026) |
 
-Zmianę 14 do Doc 4444 sprawdzono pośrednio, w [projekcie filipińskiego urzędu lotnictwa](https://www.caap.gov.ph/wp-content/uploads/2026/09/NPRM-AANSOO-012-2026-AMDT-14-TO-PANS-ATM.pdf) z 22.09.2026, który przenosi ją do przepisów krajowych. Dotyczy głównie CPDLC i ADS-C. Usuwa też zwrot „radar contact” (zostaje „identified”). W projekcie nie ma zmian w separacji radarowej, turbulencji w śladzie, STCA, MSAW, ACAS ani pracy wieży.
+Zmianę 14 do Doc 4444 sprawdzono pośrednio, w [projekcie filipińskiego urzędu lotnictwa](https://www.caap.gov.ph/wp-content/uploads/2026/09/NPRM-AANSOO-012-2026-AMDT-14-TO-PANS-ATM.pdf) z 22.09.2026, który przenosi ją do przepisów krajowych. Dotyczy głównie CPDLC i ADS-C. Usuwa też zwrot „radar contact” (zostaje „identified”). Zwrot jest nadal w EASA AMC1 SERA.14001 (Easy Access Rules, sierpień 2025), w polskim Doc 4444 (obwieszczenie nr 22/2025 Prezesa ULC, zmiany 1–13) i w polskim Doc 9432, który zastrzega go dla organów korzystających z PSR lub SSR. W projekcie nie ma zmian w separacji radarowej, turbulencji w śladzie, STCA, MSAW, ACAS ani pracy wieży.
 
 W 2026 roku wyszły też zmiany do załączników 2 i 11 oraz szóste wydanie załącznika 10, tom IV.
 

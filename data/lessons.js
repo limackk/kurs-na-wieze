@@ -361,7 +361,7 @@ ${table(['Środek', 'Do czego'], [['HF', 'oceany i tereny bez VHF'], ['UHF', 'lo
 <p>Ktoś trzyma przycisk nadawania. Próbujesz innej radiostacji lub częstotliwości zapasowej, 121,5 i sąsiednich sektorów, a ruch, którego nie możesz przestawić, chroni separacja zaplanowana wcześniej.</p>`,
 key: ['VHF: 118–137 MHz, zasięg wzrokowy.', 'Alarmowa: 121,500.', 'Najwyżej trzy liczby w jednej wiadomości.'] },
 
-{ id: 'eqps2', module: 'eqps', title: 'Dozorowanie: radar, Mode S, ADS-B', min: 11, src: ['sera', 'icao', 'doc4444'], body: `
+{ id: 'eqps2', module: 'eqps', title: 'Dozorowanie: radar, Mode S, ADS-B', min: 11, src: ['sera', 'icao', 'doc4444', 'doc4444pl', 'easafraz'], body: `
 ${table(['System', 'Jak działa', 'Co wymaga samolot', 'Słabość'], [
 ['PSR, pierwotny', 'odbicie fali od kadłuba', 'nic', 'brak wysokości i znaku, echa od pogody i ptaków'],
 ['SSR, wtórny', 'pytanie 1030, odpowiedź 1090 MHz', 'transponder', 'nie widzi samolotu bez transpondera'],
@@ -373,7 +373,8 @@ ${table(['System', 'Jak działa', 'Co wymaga samolot', 'Słabość'], [
 <h2>Kody specjalne</h2>
 ${table(['Kod', 'Znaczenie'], [['7500', 'bezprawna ingerencja'], ['7600', 'utrata łączności'], ['7700', 'sytuacja awaryjna'], ['7000', 'brak służb ATS (VFR), o ile państwo nie ustali inaczej'], ['2000', 'brak instrukcji co do kodu']])}
 <h2>Zanim użyjesz separacji radarowej</h2>
-<p>Musisz <strong>zidentyfikować</strong> samolot: rozpoznać znak w etykiecie, widzieć ustawienie nadanego kodu albo IDENT, albo zmianę kursu na polecenie. Potem mówisz „identified”. Starszy zwrot „radar contact” ICAO usuwa zmianą 14 do Doc 4444, od 26.11.2026, ale możesz go jeszcze usłyszeć. Weryfikujesz też wskazanie Mode C: w przestrzeni RVSM różnica nie powinna przekraczać 200 ft, w pozostałej 300 ft. Gdy jest większa, prosisz o sprawdzenie nastawy ciśnienia i potwierdzenie poziomu.</p>
+<p>Musisz <strong>zidentyfikować</strong> samolot: rozpoznać znak w etykiecie, widzieć ustawienie nadanego kodu albo IDENT, albo zmianę kursu na polecenie. Potem mówisz „identified” („zidentyfikowany”) albo „radar contact” („kontakt radarowy”). Weryfikujesz też wskazanie Mode C: w przestrzeni RVSM różnica nie powinna przekraczać 200 ft, w pozostałej 300 ft. Gdy jest większa, prosisz o sprawdzenie nastawy ciśnienia i potwierdzenie poziomu.</p>
+<p>„Radar contact” mówi tylko organ, który korzysta z radaru: PSR lub SSR. ICAO usuwa ten zwrot z Doc 4444 od 26.11.2026, ale w tekstach EASA (sierpień 2025) i ULC (listopad 2025) nadal jest. „Identified” pasuje zawsze.</p>
 <p>Samolot zwolnił poziom, gdy Mode C pokazuje, że minął go o więcej niż 300 ft.</p>
 <h2>Polecenia dla transpondera</h2>
 <ul><li><strong>Squawk ident:</strong> naciśnij IDENT, etykieta na chwilę się wyróżni.</li><li><strong>Confirm squawk:</strong> potwierdź ustawiony kod.</li><li><strong>Squawk standby:</strong> na pewien czas wyłącz nadawanie.</li></ul>`,
