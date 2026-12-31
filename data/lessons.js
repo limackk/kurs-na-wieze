@@ -208,13 +208,13 @@ ${table(['Zjawisko', 'Dlaczego groźne', 'Co robi kontroler'], [
 <p>Pytasz o potrzebny kurs i odległość, sprawdzasz ruch i sąsiedni sektor, a potem wydajesz zgodę: „Deviation left approved, report clear of weather”. Jeśli nie możesz, proponujesz inną możliwość. Pilot widzi chmurę na radarze pogodowym, a Ty możesz jej nie widzieć.</p>`,
 key: ['CB oznacza wszystkie zagrożenia naraz.', 'Uskok wiatru przekazujesz natychmiast.', 'Oblodzenie: od 0 do −20°C w chmurze.'] },
 
-{ id: 'met3', module: 'met', title: 'METAR, TAF i SIGMET', min: 9, src: ['atco'], body: `
+{ id: 'met3', module: 'met', title: 'METAR, TAF i SIGMET', min: 9, src: ['atco', 'pansmet'], body: `
 <h2>Rozkodujmy razem</h2>
 <p class="code">EPWA 311200Z 24012G25KT 4000 -SNRA BKN008 OVC015 01/M00 Q0998</p>
 ${table(['Grupa', 'Znaczenie'], [
 ['EPWA', 'Warszawa, Lotnisko Chopina'], ['311200Z', '31. dzień miesiąca, 12:00 UTC'], ['24012G25KT', 'wiatr z 240°, 12 węzłów, w porywach 25'], ['4000', 'widzialność 4000 m'], ['-SNRA', 'słaby śnieg z deszczem'], ['BKN008', '5–7 oktantów na 800 ft'], ['OVC015', 'pełne pokrycie na 1500 ft'], ['01/M00', 'temperatura 1°C, punkt rosy nieco poniżej zera'], ['Q0998', 'QNH 998 hPa']])}
 <h2>Kody do zapamiętania</h2>
-<ul><li>FEW 1–2, SCT 3–4, BKN 5–7, OVC 8 oktantów.</li><li>FG mgła poniżej 1000 m, BR zamglenie 1000–5000 m, HZ zmętnienie.</li><li>RA deszcz, SN śnieg, DZ mżawka, GR grad, TS burza, SH przelotny, FZ marznący.</li><li>Minus słabe, plus silne, brak znaku umiarkowane.</li><li>CAVOK: co najmniej 10 km, bez istotnych chmur i pogody.</li></ul>
+<ul><li>FEW 1–2, SCT 3–4, BKN 5–7, OVC 8 oktantów.</li><li>FG mgła: widzialność poniżej 1000 m. BR zamglenie: od 1000 do 5000 m włącznie. HZ zmętnienie: 5000 m lub mniej, z cząstek stałych, a nie z kropel wody.</li><li>Wyjątek: MIFG (cienka, przy ziemi), BCFG (płaty), PRFG (na części lotniska) i VCFG (w pobliżu) można podać także przy widzialności 1000 m i większej.</li><li>RA deszcz, SN śnieg, DZ mżawka, GR grad, TS burza, SH przelotny, FZ marznący.</li><li>Minus słabe, plus silne, brak znaku umiarkowane.</li><li>CAVOK: co najmniej 10 km, bez istotnych chmur i pogody.</li></ul>
 <p>Pułap to najniższa warstwa BKN lub OVC. W przykładzie wynosi 800 ft.</p>
 <h2>Trzy depesze, trzy zadania</h2>
 <ul><li><strong>METAR / SPECI:</strong> co jest teraz.</li><li><strong>TAF:</strong> co będzie na lotnisku. BECMG to trwała zmiana, TEMPO przejściowa.</li><li><strong>SIGMET:</strong> groźne zjawiska w całym FIR.</li></ul>

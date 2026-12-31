@@ -91,7 +91,7 @@ met: [
 ['met3','Która depesza jest prognozą dla lotniska?',['TAF','METAR','SPECI','ATIS'],'METAR i SPECI to obserwacje, a TAF to prognoza.'],
 ['met3','CAVOK oznacza między innymi widzialność:',['10 km lub więcej','5 km lub więcej','8 km lub więcej','1500 m lub więcej'],'Do tego brak chmur o znaczeniu operacyjnym, brak CB i TCU oraz brak istotnej pogody.'],
 ['met3','Zapis „+TSRA” oznacza:',['Burzę z silnym deszczem','Słaby deszcz ze śniegiem','Burzę bez opadu','Silną mżawkę'],'Plus oznacza intensywność silną, TS burzę, a RA deszcz.'],
-['met3','Zapis FG stosuje się, gdy widzialność wynosi:',['Mniej niż 1000 m','Od 1000 do 5000 m','Mniej niż 5000 m','Mniej niż 1500 m'],'Mgła (FG): poniżej 1000 m. Zamglenie (BR): od 1000 do 5000 m.'],
+['met3','Zapis FG stosuje się, gdy widzialność wynosi:',['Mniej niż 1000 m','Od 1000 do 5000 m','Mniej niż 5000 m','Mniej niż 1500 m'],'Mgła (FG): poniżej 1000 m. Zamglenie (BR): od 1000 do 5000 m. Próg 1000 m nie dotyczy mgły z oznaczeniem MI, BC, PR lub VC.'],
 ],
 nav: [
 ['nav1','Ile metrów ma mila morska?',['1852 m','1609 m','1000 m','1582 m'],'Mila morska odpowiada w przybliżeniu jednej minucie szerokości geograficznej.'],
